@@ -1,4 +1,4 @@
-## Gameplay Summary
+# Gameplay Summary
 
 MechCommander: Legacy is a multiplayer-focused Real-Time Strategy (RTS) game pitting teams of 1-4 players against each other in the Battletech Universe. Players can choose one of the many factions in this universe, from the Successor States of the Inner Sphere to the remnants of the former Star League known as the Clans.
 

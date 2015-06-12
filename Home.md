@@ -72,3 +72,5 @@ List of Mechs
 List of Vehicles
 
 List of Weapons
+
+List of Equipment

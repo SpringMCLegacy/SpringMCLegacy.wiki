@@ -93,7 +93,7 @@ External components - that is, arms and legs - can also be destroyed by taking d
 
 Mechs can take damage, but can also be repaired. There are two primary methods of repairing a Mech: Either via a Support Unit like a Mobile Repair Truck, or a Nav Beacon Upgrade, the Mobile Mechbay. If a Mech can manage to survive long enough, it can receive repairs (and restocked ammo) from these facilities, returning it to brand-new status after a waiting period. Again, this is another aspect not inherent to the Battletech Tabletop game, but it is a necessary aspect for an RTS computer game.
 
-**Weapons**
+## Weapons
 
 There are a wide variety of weapons available to Battlemechs in the game, and each has their own unique aspects, pros and cons, strengths and weaknesses. Unfortunately, due to restrictions of the engine as well as design decisions, it is **not** possible to refit Mechs. They come as they are, with the weapons of each specific variant. We feel however that we've included enough units to offer any style to any Player.
 

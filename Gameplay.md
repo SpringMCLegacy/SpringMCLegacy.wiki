@@ -53,6 +53,21 @@ Battlemechs are unique in fictional warfare by their virtue of essentially being
 
 That said, most Mechs fall into a defined role on the battlefield - something they are better at than any other aspect. While a Mech may be equipped with a bank of Long-Ranged Missiles, it may be best suited to point-blank carnage, dealing obscene damage to targets with its close-ranged weapons. 
 
+Below is a list of Roles and summary of what they mean. We should point out that we've taken the liberty to clarify and merge some roles in order to create a more coherent and unified 'system'. Again, these roles are not binding and do not represent a Mech's limitations, only its strengths. They are, you could say, guidelines, not rules.
+
+* Scouts are Light Mechs that perform the very basic function of scouting the enemy. They rely almost exclusively on high speed, carrying very light weaponry and armor, and are not built for fighting. Often Scouts will have advanced sensors equipped to aid them in their reconnaissance duties.
+
+* Skirmishers are Mechs that are faster than most, but armed and armoured enough to pose a credible threat, unlike Scouts. Though still not intended for direct engagement with more powerful foes, Skirmishers are excellent ambushers and support units, able to move around the battlefield and engage unaware targets, particularly when supported by other Mechs. 
+
+* Strikers are Mechs that focus on mid to long-ranged weaponry and heavy armor. They are the "Mechs of the Line", often the most versatile designs able to deal damage over a wide variety of ranges and circumstances while having enough armor to protect them during engagements. Due to their focus on heavy weaponry and armor, Strikers are often not very fast. We should note that we essentially swapped the roles of Striker and Brawler from Battletech.
+
+* Brawlers are Mechs that, like Strikers, trade speed for heavy weaponry and armor. In contrast to Strikers, Brawlers are usually focused on extremely close-ranged engagements, carrying an assortment of heavy-hitting but short-ranged weapons - they are designed to literally brawl opponents up close and personal. Because of their lack of long-ranged weapons Brawlers are often at substantial risk of being caught out in the open by longer-ranged Mechs. Again we should note that the roles of Brawler and Striker were swapped from Classic Battletech. We felt that Brawler has come to symbolize an up-close-and-personal fist-fighter and so suited close-range Mechs the best, while Striker was more akin to hitting an enemy hard from a distance.
+
+* Snipers are most often Mechs not suited for direct confrontation, equipped with the longest-ranged weapons possible to engage targets from extreme distances while avoiding return fire. Snipers are usually, but not always, lightly protected by armor and lack effective defensive weaponry, making them very susceptible to ambushes by Skirmishers.
+
+* Missile Support Mechs are similar to Snipers in that they are designed to engage targets at extreme ranges, due in part to the minimum range inherent to LRMs. Like Snipers they are usually vulnerable to close-range Skirmishers that manage to catch them without support.
+
+* EWAR Support Mechs are those equipped with advanced Electronic Countermeasures (ECM). They help prevent friendly Mechs from being detected by enemy sensors.
 
 
 ## Battlemech Mechanics
@@ -93,7 +108,46 @@ External components - that is, arms and legs - can also be destroyed by taking d
 
 Mechs can take damage, but can also be repaired. There are two primary methods of repairing a Mech: Either via a Support Unit like a Mobile Repair Truck, or a Nav Beacon Upgrade, the Mobile Mechbay. If a Mech can manage to survive long enough, it can receive repairs (and restocked ammo) from these facilities, returning it to brand-new status after a waiting period. Again, this is another aspect not inherent to the Battletech Tabletop game, but it is a necessary aspect for an RTS computer game.
 
+**Electronic Coutermeasures (ECM)**
+
+Read here for info on ECM when we clarify it's role in the game.
+
+**TAG Laser**
+
+TAG, short for Target Acquisition Gear, is a piece of equipment similar to a conventional laser designator. It shoots a high-powered infrared beam at a target that guided missiles can use to improve their accuracy. It is also unaffected by ECM. 
+
+LRMs, SRMs and Arrow Missiles will have greatly improved tracking capability against targets being 'lit up' by a TAG Laser. This is particularly true for Arrow missiles, as their self-guidance systems are notoriously bad at hitting moving targets.
+
+**Narc Beacon**
+
+Narc Beacons act like TAG Lasers, but are permanently affixed to the target for a short period of time. They come in the form of a small missile that attaches a small beacon to the target when it impacts. This beacon only has enough battery life to transmit its high-frequency signals for about a minute, however, after which it will shut down. 
+
+This system has both advantages and disadvantages compared to the TAG Laser. The biggest disadvantage is that Narc Beacons are disrupted by ECM, and will not work within an enemy ECM field. However, unlike TAG Lasers which require constant application of a signal beam, a Narc Beacon can be launched at a target and will continue to transmit even if the target or the firer withdraws. 
+
+**Anti-Missile System (AMS)**
+
+AMS is a technology that is essentially the same as modern CIWS missile-defense systems. They are small automated weapons that fire tiny projectiles at extremely high rates to intercept incoming missiles. Its effectiveness in doing so could ultimately explain the prevalence for Battletech's "swarming" missiles that fire many small missiles rather than single large missiles, as in conventional weapons - it's much harder to shoot down 20 incoming small missiles than 1 large missile. 
+
+The AMS system does not offer complete and total protection from missiles as there are usually simply far too many to intercept them all. Instead, a single AMS system will destroy roughly 1/4 to 1/5th of incoming missiles, thereby moderately reducing the amount of damage the user takes from an attack by missiles.
+
+**Jump Jets**
+
+Jump jets are, as the name suggests, small thrusters or rockets that allow Mechs to make large jumps. While most Mechs do not have Jump Jets, those that do enjoy greatly increased mobility thanks to these devices. 
+
+Jump jets allow a Mech to make a jump through the air from one location to another. The range of this jump depends on the number of jumpjets, with some Mechs only able to jump a few meters while others are able to vault great distances. Jumping Mechs will clear all obstacles to get to their destination, making them excellent tools for jumping up or down cliffs, over hills, or making a quick getaway.
+
+**MASC**
+
+Short for Myomer Accelerator Signal Circuitry, MASC is an upgrade of a Mech's mobility actuators that allows them brief bursts of increased speed. When activated, MASC will boost a Mech's maximum speed by roughly 50% for several seconds, allowing them to quickly escape harm or quickly close the distance to a target.
+
 ## Weapons
 
 There are a wide variety of weapons available to Battlemechs in the game, and each has their own unique aspects, pros and cons, strengths and weaknesses. Unfortunately, due to restrictions of the engine as well as design decisions, it is **not** possible to refit Mechs. They come as they are, with the weapons of each specific variant. We feel however that we've included enough units to offer any style to any Player.
 
+[[List of Weapons|List-of-Weapons]]
+
+**Ammunition**
+
+Heat, as described above, is a system that primarily serves as a balancing factor for energy-based weapons. These weapons, like Lasers and PPCs, do not have ammunition, but do generate enough Heat that most Mechs are unable to continuously fire them. This is a trade off; ammunition-based weapons, which are primarily ballistic weapons like Autocannons and Gauss Rifles and Missiles, generate far less heat but also can run out of ammo in the middle of a firefight. 
+
+The ammunition system is simple. Autocannons, Gauss Rifles and Missiles all require ammunition to function, and Mechs equipped with these weapons will have at least several shots for them. Ammo levels are shown in the Unit Info Card for each applicable weapon. When that ammo runs out, the weapon will no longer work, and the Mech will need to resupply. This is done via the same facilities as Repairing -- either a Repair Truck support unit or a Mobile Mechbay Upgrade.

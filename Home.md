@@ -17,7 +17,7 @@ you may find useful:
 
 ## [[Gameplay|Gameplay]]
 
-Mechanics/Systems:
+[[Mechanics/Systems:|Gameplay#mechanicssystems]]
 
 * Dropzone/Dropship & Mech Purchasing
 

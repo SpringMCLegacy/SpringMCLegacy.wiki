@@ -8,13 +8,21 @@ Our project runs on the SpringRTS engine, a very versatile, free and slightly da
 
 Without further adieu, here are some pages you may find useful:
 
+
 Gameplay Summary
+
 Mechanics/Systems:
+
 * Dropzone/Dropship & Mech Purchasing
+
 * Nav Beacons and Strategic Points
+
 * Units
+
 * Battlemech Mechanics
+
 * Battlemech Abilities
+
 * Weapons
 * Perks
 
@@ -23,21 +31,33 @@ The Battletech Universe
 **Factions:**
 
 The Inner Sphere
+
 Federated Suns
+
 Lyran Alliance
+
 Draconis Combine
+
 Capellan Confederation
+
 Free Worlds League
 
 The Clans
+
 Clan Wolf
+
 Clan Jade Falcon
+
 Clan Smoke Jaguar
+
 Clan Ghost Bear
+
 Clan Hell's Horses
 
 **Lists of Stuff:**
 
 List of Mechs
+
 List of Vehicles
+
 List of Weapons

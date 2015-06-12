@@ -1,4 +1,4 @@
-Welcome to the SpringMCLegacy wiki!
+### Welcome to the SpringMCLegacy wiki!
 
 I have no idea how to build Wikis, but hopefully this will be a useful place to find information about the MechCommander: Legacy project for Spring RTS. 
 
@@ -9,7 +9,7 @@ Our project runs on the SpringRTS engine, a very versatile, free and slightly da
 Without further adieu, here are some pages you may find useful:
 
 
-Gameplay Summary
+## Gameplay Summary
 
 Mechanics/Systems:
 
@@ -26,11 +26,11 @@ Mechanics/Systems:
 * Weapons
 * Perks
 
-The Battletech Universe
+## The Battletech Universe
 
-**Factions:**
+###**Factions:**
 
-The Inner Sphere
+**The Inner Sphere**
 
 Federated Suns
 
@@ -42,7 +42,7 @@ Capellan Confederation
 
 Free Worlds League
 
-The Clans
+**The Clans**
 
 Clan Wolf
 
@@ -54,7 +54,7 @@ Clan Ghost Bear
 
 Clan Hell's Horses
 
-**Lists of Stuff:**
+## **Lists of Stuff:**
 
 List of Mechs
 

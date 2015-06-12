@@ -37,11 +37,11 @@ Mechanics/Systems:
 
 ## [[The Battletech Universe]]
 
-* History
+* [[History|The-Battletech-Universe#history]]
 
-###**Factions:**
+###**[[Factions|The-Battletech-Universe#factions]]**
 
-**The Inner Sphere**
+**[[The Inner Sphere|The-Battletech-Universe#inner-sphere-successor-states]]**
 
 Federated Suns
 
@@ -53,7 +53,7 @@ Capellan Confederation
 
 Free Worlds League
 
-**The Clans**
+**[[The Clans|The-Battletech-Universe#clans]]**
 
 Clan Wolf
 

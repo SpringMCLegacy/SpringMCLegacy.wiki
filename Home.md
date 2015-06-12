@@ -35,7 +35,7 @@ Mechanics/Systems:
 
 * [[Perks|Gameplay#perks]] (Unlockable bonuses based on Experience)
 
-## The Battletech Universe
+## [[The Battletech Universe]]
 
 * History
 

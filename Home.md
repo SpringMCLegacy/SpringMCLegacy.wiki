@@ -37,7 +37,7 @@ Mechanics/Systems:
 
 ## [[The Battletech Universe]]
 
-* [[History|The-Battletech-Universe#history]]
+###[[History|The-Battletech-Universe#history]]
 
 ###**[[Factions|The-Battletech-Universe#factions]]**
 

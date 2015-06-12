@@ -47,7 +47,7 @@ There are a number of different types of Unit in the game, though as already sta
 
 Other more limited types of units include VTOLs - essentially helicopters - and Aerofighters. Aerofighters are atmospheric craft analogous to modern fighter jets. They are the only unit type other than Battlemechs (besides direct support vehicles) that Players will have limited control over, in the form of calling in Attack Missions (aka Sorties) which will deploy Aerofighters to your battlefield for a limited time. These missions will range from destructive carpet-bombing missions, to pin-point strike missions against specific targets, to air superiority and interception. Though you can designate a target for these missions, once the Aerofighters arrive you will not be able to give them commands. They will perform their mission and then return to base on their own (if they survive).
 
-[[List of Battlemechs]]
+[[List of Battlemechs]]  
 [[List of Non-Battlemech Units]]
 
 ## Roles

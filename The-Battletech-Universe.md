@@ -57,6 +57,8 @@ As of the first writing of this page, there are 10 factions present in MCL. Thes
 
 ### Inner Sphere Successor States
 
+![The Inner Sphere in 3062](http://www.sarna.net/wiki/images/7/72/Inner-sphere-3062.jpg)
+
 *Federated Suns*
 
 The Federated Suns, also known as the Federated Commonwealth, are perhaps the most "conventional" of each of the Great Houses, as well as the most powerful, and in many ways draws comparisons to the USA. It is the largest and most technologically advanced state by the time of the Clan invasion, boasting hundreds of worlds. In all respects the Federated Suns represents the status quo of Inner Sphere states, against which all others are measured. The Commonwealth came into being after a union of the Federated Suns and Lyran Commonwealth in a process that began in 3020 and was formalized in 3055, including marriage between the two Great Houses of each, House Davion of the Federated Suns and House Steiner of the Lyran Commonwealth. In 3057, the Lyran half of the Commonwealth seceded from the Union, creating the Lyran Alliance. It wasn't until 3067 that the Federated Commonwealth finally returned its name to Federated Suns, but for the purposes of our game, we refer to it as simply the Federated Suns.

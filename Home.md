@@ -21,18 +21,19 @@ Mechanics/Systems:
 
 * [[Dropzone/Dropship & Mech Purchasing|Gameplay#dropzones-mech-purchasing--economy]]
 
-* Nav Beacons and Strategic Points
+* [[Nav Beacons and Strategic Points|Gameplay#nav-beacons--strategic-points]]
 
-* Units
+* [[Units|Gameplay#units]]
 
-* Roles
+* [[Roles|Gameplay#roles]]
 
-* Battlemech Mechanics
+* [[Battlemech Mechanics|Gameplay#battlemech-mechanics]]
 
-* Battlemech Abilities
+* [[Battlemech Abilities|Gameplay#battlemech-abilities]]
 
-* Weapons
-* Perks
+* [[Weapons|Gameplay#weapons]]
+
+* [[Perks|Gameplay#perks]]
 
 ## The Battletech Universe
 

@@ -59,6 +59,8 @@ As of the first writing of this page, there are 10 factions present in MCL. Thes
 
 ### Inner Sphere Successor States
 
+___
+
 **Federated Suns**
 
 ![Federated Suns Logo](http://www.sarna.net/wiki/images/6/65/Federated_Suns_Logo.png)

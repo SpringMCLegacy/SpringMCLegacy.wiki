@@ -49,7 +49,9 @@ As the Clan invasion wore on, ComStar was satisfied with remaining a neutral obs
 
 Rather than deploy its forces to the front lines, ComStar negotiated with the Clans to hold a proxy battle on a planet inside the invasion corridor. The Clans, who had evolved a keen sense of duty and honour as well as traditions and philosophy that embraced such competitive dealings, agreed; the Clans would battle ComGuard over the planet Tukayyid. If the Clans won, ComStar would surrender Terra to the invadors without a fight. If ComStar won, the Clans agreed to halt their invasion for no less than 15 years.
 
-In the end, ComGuard surprised everyone by defeating the Clans on Tukayyid, ensuring at least several years of peace in the process. And that is where we are today, in our game. 
+In the end, ComGuard surprised everyone by defeating the Clans on Tukayyid, ensuring at least several years of peace in the process. And that is where we are today, in our game, which takes place *roughly* around 3062, on the eve of the FedCom Civil War.
+
+![The Inner Sphere in 3062](![The Inner Sphere in 3062](http://www.sarna.net/wiki/images/7/72/Inner-sphere-3062.jpg))
 
 ## Factions
 
@@ -57,9 +59,9 @@ As of the first writing of this page, there are 10 factions present in MCL. Thes
 
 ### Inner Sphere Successor States
 
-![The Inner Sphere in 3062](http://www.sarna.net/wiki/images/7/72/Inner-sphere-3062.jpg)
-
 **Federated Suns**
+
+![Federated Suns Logo](http://www.sarna.net/wiki/images/6/65/Federated_Suns_Logo.png)
 
 The Federated Suns, also known as the Federated Commonwealth, are perhaps the most "conventional" of each of the Great Houses, as well as the most powerful, and in many ways draws comparisons to the USA. It is the largest and most technologically advanced state by the time of the Clan invasion, boasting hundreds of worlds. In all respects the Federated Suns represents the status quo of Inner Sphere states, against which all others are measured. The Commonwealth came into being after a union of the Federated Suns and Lyran Commonwealth in a process that began in 3020 and was formalized in 3055, including marriage between the two Great Houses of each, House Davion of the Federated Suns and House Steiner of the Lyran Commonwealth. In 3057, the Lyran half of the Commonwealth seceded from the Union, creating the Lyran Alliance. It wasn't until 3067 that the Federated Commonwealth finally returned its name to Federated Suns, but for the purposes of our game, we refer to it as simply the Federated Suns.
 
@@ -67,11 +69,15 @@ In-game, the Federated Suns is a typical faction, having a large number of all t
 
 **Lyran Alliance**
 
+![Lyran Alliance Logo](http://www.sarna.net/wiki/images/0/01/Lyran_Alliance_Logo.png)
+
 The Lyran Alliance was born out of the former House Steiner holdings of the Lyran Commonwealth, after seceding from the Federated Suns/Lyran Commonwealth union. The Lyran state represents a typically German-dominated European nation, including its close relationship with the Federated Suns (the USA). Like the Federated Suns, the Lyran Alliance is one of the most highly advanced Successor State and enjoys relatively high technological levels.
 
 In game terms, the Lyrans are very similar to the Federated Suns, enjoying large numbers of Heavy and Assault Mechs. They are partial to Gauss Rifles, and invented the Heavy Gauss, one of the most powerful and effective weapons available.
 
 **Draconis Combine**
+
+![Draconis Combine Logo](http://www.sarna.net/wiki/images/6/6f/Draccombine.gif)
 
 A traditionally Japanese and east-Asian culture, the Combine is ruled by House Kurita, a Japanese noble family. They are a very warrior-minded people who have embraced many of the samurai traditions of ancient Japanese history, and were greatly respected by the Clan invaders. They successfully held back a full-scale invasion of their homeworld of Luthien during the Clan invasion, further cementing their military prowess. 
 
@@ -79,11 +85,15 @@ The Combine often utilizes PPCs as their favoured weapon of war, and invented th
 
 **Capellan Confederation**
 
+![Capellan Confederation Logo](http://www.sarna.net/wiki/images/a/a1/Capellan_Confederation_Logo_New.png)
+
 The Confederation is very Chinese traditionally, though also contains large numbers of Indian and Muslim descendants. House Liao maintains dominance over the Confederation, and like Kuritans, have an honour and warrior-minded philosophy, though it is not not as widespread as in the Draconis Combine. The Confederation is the smallest of the Successor States, a fact which has in part forced them to adopt a more militaristic philosophy.
 
 The Capellans enjoy use of all types of weapons but seem especially keen towards LB-X Autocannons, a weapon they acquired from the Federated Suns in one way or another. But their most cherished possessions are ECM and Stealth Armor. In 3045 the Confederation 'rediscovered' the technology behind Guardian ECM, though they were inclined to sell or give up the technology to the other States and it has since become commonplace. The other is Stealth Armour, a special type of protection that equals that of Standard battlemech armour, but has the added bonus of hiding the Mech from enemy sensors. The development of these technologies was probably prompted by the Confederation's vulnerable status compared to the other States.
 
 **Free Worlds League**
+
+![Free Worlds League Logo](http://www.sarna.net/wiki/images/6/63/Fwl.gif)
 
 The domain of House Marik, the Free Worlds League is the oldest successor state in the Inner Sphere. Despite this, they are relatively under-developed, thanks in part to a series of conflicts in the decades before the Clan invasion, and their more open political nature. However the invasion proved beneficial to the League; far from the invasion corridor, their economy grew immensely as they helped the other states maintain and rebuild their forces as they sat back in relative peace and security. 
 

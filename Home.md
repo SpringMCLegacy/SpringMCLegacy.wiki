@@ -19,21 +19,21 @@ you may find useful:
 
 Mechanics/Systems:
 
-* [[Dropzone/Dropship & Mech Purchasing|Gameplay#dropzones-mech-purchasing--economy]]
+* [[Dropzone/Dropship & Mech Purchasing|Gameplay#dropzones-mech-purchasing--economy]] (How the Economy works, how to buy Mechs, etc)
 
-* [[Nav Beacons and Strategic Points|Gameplay#nav-beacons--strategic-points]]
+* [[Nav Beacons and Strategic Points|Gameplay#nav-beacons--strategic-points]] (Including Beacon Upgrades)
 
-* [[Units|Gameplay#units]]
+* [[Units|Gameplay#units]] (Battlemechs, Ground Vehicles, VTOLs and Aerofighters)
 
-* [[Roles|Gameplay#roles]]
+* [[Roles|Gameplay#roles]] (Scouts, Skirmishers, Strikers, Brawlers, Snipers... oh my!)
 
-* [[Battlemech Mechanics|Gameplay#battlemech-mechanics]]
+* [[Battlemech Mechanics|Gameplay#battlemech-mechanics]] (Heat System, Armor & Component Damage, Repairing)
 
-* [[Battlemech Abilities|Gameplay#battlemech-abilities]]
+* [[Battlemech Abilities|Gameplay#battlemech-abilities]] (Jumping, Running, etc)
 
-* [[Weapons|Gameplay#weapons]]
+* [[Weapons & Equipment|Gameplay#weapons--equipment]] (From Guns to ECM to Jumpjets and beyond)
 
-* [[Perks|Gameplay#perks]]
+* [[Perks|Gameplay#perks]] (Unlockable bonuses based on Experience)
 
 ## The Battletech Universe
 

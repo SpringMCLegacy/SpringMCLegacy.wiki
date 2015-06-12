@@ -17,8 +17,6 @@ you may find useful:
 
 ## [Gameplay](https://github.com/SpringMCLegacy/SpringMCLegacy/wiki/Gameplay)
 
-Summary
-
 Mechanics/Systems:
 
 * Dropzone/Dropship & Mech Purchasing

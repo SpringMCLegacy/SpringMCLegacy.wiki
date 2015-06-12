@@ -67,10 +67,12 @@ Clan Hell's Horses
 
 ## **Lists of Stuff:**
 
-List of Mechs
+[[List of Mechs]]
 
-List of Vehicles
+[[List of Vehicles]]
 
-List of Weapons
+[[List of Weapons]]
 
-List of Equipment
+[[List of Equipment]]
+
+[[List of Nav Beacon Upgrades]]

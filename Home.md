@@ -15,7 +15,7 @@ Without further adieu, here are some pages
 you may find useful:
 
 
-## [Gameplay](https://github.com/SpringMCLegacy/SpringMCLegacy/wiki/Gameplay)
+## [[Gameplay|Gameplay]]
 
 Mechanics/Systems:
 

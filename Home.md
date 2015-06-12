@@ -53,7 +53,7 @@ Capellan Confederation
 
 Free Worlds League
 
-**[[The Clans|The-Battletech-Universe#clans]]**
+**[[The Clans|The-Battletech-Universe#the-clans]]**
 
 Clan Wolf
 

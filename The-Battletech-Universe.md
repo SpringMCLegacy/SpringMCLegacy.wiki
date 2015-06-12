@@ -100,3 +100,5 @@ ___
 The domain of House Marik, the Free Worlds League is the oldest successor state in the Inner Sphere. Despite this, they are relatively under-developed, thanks in part to a series of conflicts in the decades before the Clan invasion, and their more open political nature. However the invasion proved beneficial to the League; far from the invasion corridor, their economy grew immensely as they helped the other states maintain and rebuild their forces as they sat back in relative peace and security. 
 
 The Free Worlds League has the most extensive non-Mech ground forces owing to their lessened ability to maintain Battlemechs, especially larger ones. They have the fewest Heavy and Assault Mechs. They have a predilection for LRMs and invented the Light Gauss.
+
+### The Clans

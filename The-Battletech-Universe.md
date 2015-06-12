@@ -55,10 +55,10 @@ In the end, ComGuard surprised everyone by defeating the Clans on Tukayyid, ensu
 
 As of the first writing of this page, there are 10 factions present in MCL. These include 5 Inner Sphere Successor States and 5 invading Clans. 
 
-### Inner Sphere Successor States
-
 ![The Inner Sphere in 3062](http://www.sarna.net/wiki/images/7/72/Inner-sphere-3062.jpg)  
 *Map of the Inner Sphere roughly around the time our game takes place.*
+
+### Inner Sphere Successor States
 ___
 
 **Federated Suns**

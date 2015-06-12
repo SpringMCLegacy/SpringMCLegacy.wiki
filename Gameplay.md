@@ -108,37 +108,9 @@ External components - that is, arms and legs - can also be destroyed by taking d
 
 Mechs can take damage, but can also be repaired. There are two primary methods of repairing a Mech: Either via a Support Unit like a Mobile Repair Truck, or a Nav Beacon Upgrade, the Mobile Mechbay. If a Mech can manage to survive long enough, it can receive repairs (and restocked ammo) from these facilities, returning it to brand-new status after a waiting period. Again, this is another aspect not inherent to the Battletech Tabletop game, but it is a necessary aspect for an RTS computer game.
 
-**Electronic Coutermeasures (ECM)**
+## Battlemech Abilities
 
-Read here for info on ECM when we clarify it's role in the game.
 
-**TAG Laser**
-
-TAG, short for Target Acquisition Gear, is a piece of equipment similar to a conventional laser designator. It shoots a high-powered infrared beam at a target that guided missiles can use to improve their accuracy. It is also unaffected by ECM. 
-
-LRMs, SRMs and Arrow Missiles will have greatly improved tracking capability against targets being 'lit up' by a TAG Laser. This is particularly true for Arrow missiles, as their self-guidance systems are notoriously bad at hitting moving targets.
-
-**Narc Beacon**
-
-Narc Beacons act like TAG Lasers, but are permanently affixed to the target for a short period of time. They come in the form of a small missile that attaches a small beacon to the target when it impacts. This beacon only has enough battery life to transmit its high-frequency signals for about a minute, however, after which it will shut down. 
-
-This system has both advantages and disadvantages compared to the TAG Laser. The biggest disadvantage is that Narc Beacons are disrupted by ECM, and will not work within an enemy ECM field. However, unlike TAG Lasers which require constant application of a signal beam, a Narc Beacon can be launched at a target and will continue to transmit even if the target or the firer withdraws. 
-
-**Anti-Missile System (AMS)**
-
-AMS is a technology that is essentially the same as modern CIWS missile-defense systems. They are small automated weapons that fire tiny projectiles at extremely high rates to intercept incoming missiles. Its effectiveness in doing so could ultimately explain the prevalence for Battletech's "swarming" missiles that fire many small missiles rather than single large missiles, as in conventional weapons - it's much harder to shoot down 20 incoming small missiles than 1 large missile. 
-
-The AMS system does not offer complete and total protection from missiles as there are usually simply far too many to intercept them all. Instead, a single AMS system will destroy roughly 1/4 to 1/5th of incoming missiles, thereby moderately reducing the amount of damage the user takes from an attack by missiles.
-
-**Jump Jets**
-
-Jump jets are, as the name suggests, small thrusters or rockets that allow Mechs to make large jumps. While most Mechs do not have Jump Jets, those that do enjoy greatly increased mobility thanks to these devices. 
-
-Jump jets allow a Mech to make a jump through the air from one location to another. The range of this jump depends on the number of jumpjets, with some Mechs only able to jump a few meters while others are able to vault great distances. Jumping Mechs will clear all obstacles to get to their destination, making them excellent tools for jumping up or down cliffs, over hills, or making a quick getaway.
-
-**MASC**
-
-Short for Myomer Accelerator Signal Circuitry, MASC is an upgrade of a Mech's mobility actuators that allows them brief bursts of increased speed. When activated, MASC will boost a Mech's maximum speed by roughly 50% for several seconds, allowing them to quickly escape harm or quickly close the distance to a target.
 
 ## Weapons
 

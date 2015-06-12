@@ -51,14 +51,14 @@ Rather than deploy its forces to the front lines, ComStar negotiated with the Cl
 
 In the end, ComGuard surprised everyone by defeating the Clans on Tukayyid, ensuring at least several years of peace in the process. And that is where we are today, in our game, which takes place *roughly* around 3062, on the eve of the FedCom Civil War.
 
-![The Inner Sphere in 3062](http://www.sarna.net/wiki/images/7/72/Inner-sphere-3062.jpg)
-
 ## Factions
 
 As of the first writing of this page, there are 10 factions present in MCL. These include 5 Inner Sphere Successor States and 5 invading Clans. 
 
 ### Inner Sphere Successor States
 
+![The Inner Sphere in 3062](http://www.sarna.net/wiki/images/7/72/Inner-sphere-3062.jpg)  
+*Map of the Inner Sphere roughly around the time our game takes place.*
 ___
 
 **Federated Suns**

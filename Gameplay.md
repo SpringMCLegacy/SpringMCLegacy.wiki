@@ -14,3 +14,9 @@ While the goal of the game is simple, the route there is anything but; there are
 
 
 # Mechanics/Systems
+
+There are many different mechanics and gameplay systems present in MechCommander Legacy. While we strive to create an intuitive experience that is as easy as possible for Players to understand, it will always be more educating to learn in-depth about the different aspects of the game.
+
+### Dropzone, Dropships, and Mech Purchasing
+
+When a match starts, each Player will have control of a single Strategic Marker located at his start position. 

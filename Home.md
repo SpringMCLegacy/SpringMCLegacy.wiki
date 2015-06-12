@@ -25,6 +25,8 @@ Mechanics/Systems:
 
 * Units
 
+* Roles
+
 * Battlemech Mechanics
 
 * Battlemech Abilities

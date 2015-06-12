@@ -9,7 +9,7 @@ Our project runs on the SpringRTS engine, a very versatile, free and slightly da
 Without further adieu, here are some pages you may find useful:
 
 
-## Gameplay
+## [Gameplay](https://github.com/SpringMCLegacy/SpringMCLegacy/wiki/Gameplay)
 
 Summary
 

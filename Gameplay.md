@@ -9,3 +9,6 @@ As the name of the game suggests, Players control a number of Battlemechs in gam
 There are two primary goals in matches of MCL: To destroy your enemy's forces, and to take possession of critical Strategic Points on the map. Each map will have from two to as many as 10 Strategic Points placed on the Map, marked by Nav Beacons, that players must capture and hold. When a Player controls more Points than his opponent, he will cause the opponent to bleed tickets at a rate depending on how many Points he controls. When a Player's tickets reach 0, the game is over, and he has lost. Of course, it's entirely possible to win simply by seizing all Strategic Points away from the enemy and destroying all of his Mechs (in other words, tabling your opponent by completely wiping him out). 
 
 While the goal of the game is simple, the route there is anything but; there are many aspects of the game that make matches both tactically and strategically engrossing. 
+
+
+# Mechanics/Systems

@@ -115,9 +115,9 @@ Mechs can take damage, but can also be repaired. There are two primary methods o
 
 ## Battlemech Abilities
 
+Battlemechs have an interesting assortment of 
 
-
-## Weapons
+## Weapons & Equipment
 
 There are a wide variety of weapons available to Battlemechs in the game, and each has their own unique aspects, pros and cons, strengths and weaknesses. Unfortunately, due to restrictions of the engine as well as design decisions, it is **not** possible to refit Mechs. They come as they are, with the weapons of each specific variant. We feel however that we've included enough units to offer any style to any Player.
 
@@ -128,3 +128,11 @@ There are a wide variety of weapons available to Battlemechs in the game, and ea
 Heat, as described above, is a system that primarily serves as a balancing factor for energy-based weapons. These weapons, like Lasers and PPCs, do not have ammunition, but do generate enough Heat that most Mechs are unable to continuously fire them. This is a trade off; ammunition-based weapons, which are primarily ballistic weapons like Autocannons and Gauss Rifles and Missiles, generate far less heat but also can run out of ammo in the middle of a firefight. 
 
 The ammunition system is simple. Autocannons, Gauss Rifles and Missiles all require ammunition to function, and Mechs equipped with these weapons will have at least several shots for them. Ammo levels are shown in the Unit Info Card for each applicable weapon. When that ammo runs out, the weapon will no longer work, and the Mech will need to resupply. This is done via the same facilities as Repairing -- either a Repair Truck support unit or a Mobile Mechbay Upgrade.
+
+**Equipment**
+
+Battlemechs (and vehicles) are also equipped with a wide variety of equipment that expand their existing capabilities, add entirely new abilities, or otherwise improve them in one way or another. These range from ECM to Narc Launchers, MASC and Anti-Missile Systems. 
+
+[[List of Equipment]]
+
+## Perks

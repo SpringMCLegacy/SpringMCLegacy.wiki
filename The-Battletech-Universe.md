@@ -59,8 +59,8 @@ As of the first writing of this page, there are 10 factions present in MCL. Thes
 *Map of the Inner Sphere roughly around the time our game takes place.*
 
 ### Inner Sphere Successor States
-___
 
+___
 **Federated Suns**
 
 ![Federated Suns Logo](http://www.sarna.net/wiki/images/6/65/Federated_Suns_Logo.png)
@@ -102,3 +102,35 @@ The domain of House Marik, the Free Worlds League is the oldest successor state 
 The Free Worlds League has the most extensive non-Mech ground forces owing to their lessened ability to maintain Battlemechs, especially larger ones. They have the fewest Heavy and Assault Mechs. They have a predilection for LRMs and invented the Light Gauss.
 
 ### The Clans
+
+___
+Clan Wolf
+
+![Clan Wolf Logo](http://www.sarna.net/wiki/images/thumb/c/c4/ClanWolf.gif/279px-ClanWolf.gif.png)
+
+Text.
+___
+Clan Jade Falcon
+
+![Clan Jade Falcon Logo](http://www.sarna.net/wiki/images/thumb/8/85/Clan_Jade_Falcon.jpg/279px-Clan_Jade_Falcon.jpg.png)
+
+Text.
+___
+Clan Smoke Jaguar
+
+![Clan Smoke Jaguar Logo](http://www.sarna.net/wiki/images/thumb/5/57/SmokeJaguar.jpg/191px-SmokeJaguar.jpg.png)
+
+Text.
+___
+Clan Ghost Bear
+
+![Clan Ghost Bear Logo](http://www.sarna.net/wiki/images/thumb/d/d8/Clan_Ghost_Bear_.jpg/230px-Clan_Ghost_Bear_.jpg)
+
+Text.
+___
+Clan Hell's Horses
+
+![Clan Hell's Horses Logo](http://www.sarna.net/wiki/images/6/63/Clan_Hell%27s_Horses.jpg)
+
+Text.
+___

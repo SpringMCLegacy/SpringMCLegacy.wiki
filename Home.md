@@ -17,9 +17,9 @@ you may find useful:
 
 ## [[Gameplay|Gameplay]]
 
-[[Mechanics/Systems:|Gameplay#mechanicssystems]]
+Mechanics/Systems:
 
-* Dropzone/Dropship & Mech Purchasing
+* [[Dropzone/Dropship & Mech Purchasing|Gameplay#dropzones-mech-purchasing--economy]]
 
 * Nav Beacons and Strategic Points
 

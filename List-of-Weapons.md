@@ -41,9 +41,6 @@ Machineguns still have a roll a thousand years in the future. Though ineffective
 
 Missiles, like Ballistic weapons, also depend on ammunition stores. They are varied in their specific abilities and uses, but share common naming conventions: Missile Systems are named based on their type and the number of tubes in each launcher. For example, an LRM-5 is a Long-Ranged Missile system with 5 tubes, while an LRM-20 is the same system but with 20 tubes. When firing, missiles will launch all tubes at once (or in very quick succession).
 
-**Artemis Systems**  
-*Artemis* is a missile guidance system that improves the accuracy of missiles it is attached to by roughly 25%. It only affects SRMs and LRMs (ATMs have it by default, MRMs are unguided, and SSRMs have an incompatible tracking system).
-
 **TAG Laser**  
 LRMs, ATMs and Arrow Missiles can take advantage of a TAG Laser applied to a target, and will have improved tracking abilities against it. This is especially useful for the Arrow as it is incapable of tracking moving targets without it. Missile systems using Artemis will NOT recieve this bonus.
 
@@ -62,6 +59,9 @@ The standard long-range support weapon of the Inner Sphere (and Clans) for centu
 
 **Advanced Tactical Missiles (ATM)**  
 A system exclusive to the Clans, ATMs are an upgrade of LRM systems that utilize a built-in Artemis system for greatly improved tracking abilities, but a shallower firing arc, limiting the height of intervening terrain they can fire over. They are equipped with a special warhead that will deal more damage at closer ranges but less at long ranges, as the relative power of the warhead's explosives and the missile's fuel changes. At long range the missiles will deal the same damage as LRMs, but at closer ranges will deal the damage of an SRM. Like LRMs, ATMs have a minimum range.
+
+**Artemis System**  
+Artemis is an advanced fire control system applicable to LRMs and SRMs. Weapons with these systems have an A prefix (ie A.LRM-20 or A.SRM-4). Artemis greatly improves the tracking ability of these missiles, but only if they are in LOS range of the firing unit.
 
 **Arrow Missile**  
 The Arrow system is most like a modern conventional missile system; rather than fire swarms of smaller missiles, the Arrow launches a single massive missile that can cripple most Mechs with one or two hits. They have enormous ranges, but are by default practically unguided. This changes however if the target is being marked by a TAG Laser; this massively improves the ability of the Arrow to track the target and will almost always result in a guaranteed hit.

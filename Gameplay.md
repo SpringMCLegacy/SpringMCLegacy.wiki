@@ -142,3 +142,11 @@ For detailed information on what all this different equipment does, see:
 [[List of Equipment]]
 
 ## Perks
+
+As Mechs do battle with enemies, score kills and do damage, the pilots inside will earn experience. This experience can be used to unlock "Perks" for that unit, and represent the pilot becoming a better mechwarrior.
+
+Most of these Perks are stat boosts that improve the efficiency of the Mechs themselves, their weapons and their equipment (and thus abilities). They can gain slight bonuses to their weapons' range, or the duration of their MASC sprint ability, or their heat efficiency, and so on and so forth. A Mech will only have access to Perks that are actually relevant to them; a Mech with no autocannons will not be able to unlock an Autocannon Range Perk, for example.
+
+Currently these Perks are selected in a unit's command menu, but eventually they will be placed on the Unit Card for easier access. To see more information on what Perks are, check out this page:
+
+[[List of Perks]]

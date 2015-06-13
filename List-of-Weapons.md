@@ -41,10 +41,6 @@ Machineguns still have a roll a thousand years in the future. Though ineffective
 
 Missiles, like Ballistic weapons, also depend on ammunition stores. They are varied in their specific abilities and uses, but share common naming conventions: Missile Systems are named based on their type and the number of tubes in each launcher. For example, an LRM-5 is a Long-Ranged Missile system with 5 tubes, while an LRM-20 is the same system but with 20 tubes. When firing, missiles will launch all tubes at once (or in very quick succession).
 
-**TAG Laser**  
-LRMs, ATMs and Arrow Missiles can take advantage of a TAG Laser applied to a target, and will have improved tracking abilities against it. This is especially useful for the Arrow as it is incapable of tracking moving targets without it. Missile systems using Artemis will NOT recieve this bonus.
-
-
 **Short-Range Missiles (SRM)**  
 SRMs are the shortest-ranged missile, but also the most powerful, and are a common sight on Brawler Mechs. Ranging in size from 2-barrelled to 6-barrelled versions, they have only very limited guidance and are notoriously inaccurate; they are best used at point-blank range to ensure all missiles hit. 
 

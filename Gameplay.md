@@ -115,7 +115,11 @@ Mechs can take damage, but can also be repaired. There are two primary methods o
 
 ## Battlemech Abilities
 
-Battlemechs have an interesting assortment of 
+All Battlemechs can walk around and shoot their weapons, but there are other abilities Mechs can perform in the game. These include using jumpjets to launch themselves through the air to clear obstacles or reach different terrain heights, as well as using MASC to attain a temporary boost of running speed. Mechs, or more accurately, their pilots, can also gain experience and unlock various stat boosts that can improve the performance of their Mech, weapons or equipment.
+
+Most abilities are tied to specific pieces of equipment. You can check out more details about them at:
+
+[[List of Equipment]]
 
 ## Weapons & Equipment
 

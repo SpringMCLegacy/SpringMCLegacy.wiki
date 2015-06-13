@@ -1,3 +1,5 @@
+![Image by Shimmering-Sword @ DeviantArt](http://i.imgur.com/2VqTu99.jpg)
+
 ### Welcome to the SpringMCLegacy wiki!
 
 I have no idea how to build Wikis, but hopefully this will be a useful place to find information about the MechCommander: Legacy project for Spring RTS. 

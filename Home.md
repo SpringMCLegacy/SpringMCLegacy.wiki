@@ -41,28 +41,18 @@ Mechanics/Systems:
 
 ###**[[Factions|The-Battletech-Universe#factions]]**
 
-**[[The Inner Sphere|The-Battletech-Universe#inner-sphere-successor-states]]**
-
-Federated Suns
-
-Lyran Alliance
-
-Draconis Combine
-
-Capellan Confederation
-
+**[[The Inner Sphere|The-Battletech-Universe#inner-sphere-successor-states]]**  
+Federated Suns  
+Lyran Alliance  
+Draconis Combine  
+Capellan Confederation  
 Free Worlds League
 
-**[[The Clans|The-Battletech-Universe#the-clans]]**
-
-Clan Wolf
-
-Clan Jade Falcon
-
-Clan Smoke Jaguar
-
-Clan Ghost Bear
-
+**[[The Clans|The-Battletech-Universe#the-clans]]**  
+Clan Wolf  
+Clan Jade Falcon  
+Clan Smoke Jaguar  
+Clan Ghost Bear  
 Clan Hell's Horses
 
 ## **Lists of Stuff:**

@@ -121,6 +121,7 @@ Battlemechs have an interesting assortment of
 
 There are a wide variety of weapons available to Battlemechs in the game, and each has their own unique aspects, pros and cons, strengths and weaknesses. Unfortunately, due to restrictions of the engine as well as design decisions, it is **not** possible to refit Mechs. They come as they are, with the weapons of each specific variant. We feel however that we've included enough units to offer any style to any Player.
 
+For detailed information on the different weapon types, see below:
 [[List of Weapons|List-of-Weapons]]
 
 **Ammunition**
@@ -133,6 +134,7 @@ The ammunition system is simple. Autocannons, Gauss Rifles and Missiles all requ
 
 Battlemechs (and vehicles) are also equipped with a wide variety of equipment that expand their existing capabilities, add entirely new abilities, or otherwise improve them in one way or another. These range from ECM to Narc Launchers, MASC and Anti-Missile Systems. 
 
+For detailed information on what all this different equipment does, see:
 [[List of Equipment]]
 
 ## Perks

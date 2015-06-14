@@ -67,9 +67,9 @@ Also, please make the unitname text there smaller!
 
 
 
-### Minor addendums, ideas and superfluous things
+### Additional things not covered in the mockup
 
-Just some very basic ideas here.
+**Range Circles display for Weapons when moused over in Unit Card**. Simply put, when a player mouses over a weapon in the Unit Card, it should show a range circle around the Mech showing the range of that weapon, including any minimum range (applicable to PPCs and LRMs).
 
 **Flash Weapon button when weapon fires**. Might be cool to see when weapons fire by flashing the button. Lasers would use beamtime to keep the button highlighted, while single-shot weapons would just flash for a split-second. *Possibly* even some sort of reload display. For example, when a weapon fires it's button turns grey, and as it reloads, fills up from left to right with colour. 
 

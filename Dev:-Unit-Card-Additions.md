@@ -43,6 +43,10 @@ These include ECM Jamming, TAG, Narc and PPC hits, which cause temporary effects
 
 A button to toggle all weapons on/off. This should be overriding and universal and not comparative? By this I mean regardless of their individual states, clicking the Toggle off should result in ALL Weapons being off, and clicking it on should result in ALL weapons being turned on. This is to avoid situations like if one weapon is turned off already and the Toggle is pressed, resulting in all other weapons turning off while that weapon is turned on. 
 
+### Sell Button
+
+When Mechs are at their Dropzone they can be sold. Have this button here, somewhere off to the side on its own but noticeable.
+
 ### MASC Bar
 
 We don't need an XP bar if we're going to include a Perk Panel with Perk Point display. This isn't an RPG and players don't need to know the EXACT XP level of their Mechs, only when they've unlocked a new Perk.
@@ -60,3 +64,12 @@ I don't think any more than 12 slots is needed. Any more is ridiculous.
 I like the mouseover highlight effect on this, but we need a selection highlight as well to show which of these Mechs are selected. Perhaps make the current mouseover highlight into this, or have a different colour of highlight for mouseovers and selection.
 
 Also, please make the unitname text there smaller!
+
+
+
+### Minor addendums, ideas and superfluous things
+
+Just some very basic ideas here.
+
+**Flash Weapon button when weapon fires**. Might be cool to see when weapons fire by flashing the button. Lasers would use beamtime to keep the button highlighted, while single-shot weapons would just flash for a split-second. *Possibly* even some sort of reload display. For example, when a weapon fires it's button turns grey, and as it reloads, fills up from left to right with colour. 
+

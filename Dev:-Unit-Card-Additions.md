@@ -4,40 +4,59 @@ My overriding goal is to get rid of the legacy TA command panel and replace it w
 
 Here is a mockup I drew up that will eradicate most if not all legacy command panel functions and integrate them into the Unit Card, at least as far as Units are concerned:
 
-![Hello](http://i.imgur.com/doRAgh9.jpg)  
+![Hello](http://i.imgur.com/bhDLAa0.jpg)  
 *Right-click to view image in new tab*
 
-### Step 1
+To start with, the height of the Unit Card needs to increase slightly in order to accommodate the new Command and Ability buttons.
 
-The Mech profile picture will probably need to be made smaller to accomodate the new buttons and displays. I'd rather not make the Unit Cards much bigger if possible, but I did enlarge it at the top to bring the unitname up to make room underneath.
+### Command & Ability Buttons
 
-**Special Ability Icons**  
-These signify if a Mech has ECM, Beagle Active Probe (BAP), MASC or Jumpjets via obvious visual icons. Generic cellphone reception bars for ECM, an Eye for BAP, running legs for MASC and an arcing arrow for jumpjets. These icons are not interactive, they simply show what equipment the Mech has. 
+There are 5 basic commands, each with their own cursor in the /anims/ folder:
 
-**Command Buttons**  
-I squeezed these to the right of the Mech armor pic but they can also fit underneath it (and that might look better?). I may be missing some, but I could only think of 6: Move, Fight-Move, Attack, Patrol, Defend, and Turn. Originally I thought of having the first letter in the buttons (A for Attack, F for Fight etc) but realized we have new cursors I made for these, that I think look pretty spiffy, so maybe you can just plop a pic of the applicable cursor onto the button (use _1 as _0 tend to be the largest anim frame). Turn doesn't have it's own cursor, it uses Patrol. I could probably rectify this.
+* Move
+* Turn (uses Patrol cursor)
+* Fight
+* Attack
+* Defend
 
-It goes without saying that the function of these buttons will be identical to their originals on the legacy TA command panel, so that people can click a command. I don't know if people even still do this in 2015, pretty much everything has a keybind.
+As far as I see it, all others don't need buttons (or need to exist at all). These Command buttons can go in a nice little row underneath the Mech's name in the Unit Card (or alternatively, could be placed underneath the Armour Profile view?). And underneath *them* are the Special Ability buttons. These include:
 
-**Toggle All Weapons**  
-A button to toggle all weapons on/off, but universally applied. By this I mean this button should do one of two things when pressed: Turn all weapons On or turn all weapons Off, *not* simply switch all weapons to the opposite of what they currently are. So for example, if a unit already has a PPC turned off and I press the Toggle button, the PPC should remain off and all other weapons turned off with it -- rather than the Toggle turning off all other weapons and turning the PPC on. I hope you understand what I mean because I can't quite think of the proper words to communicate at the moment.
+* MASC (here symbolized by running legs);
+* Jump (here symbolized by an arcing arrow-line from one point to another);
+* Coolant Flush (here symbolized by a C);
 
-### Perk Panel
+These symbols I just threw together, we don't currently have any for them.
 
-This is the biggest addition. It consists of a 'sliding' panel 'hidden' underneath the Unit Card. In default view only a small sliver of the panel is visible, with small preview pics of the Mech's unlocked Perks, an Arrow to expand the panel, and a Number for how many Perk points the unit currently has (if 0, don't display anything, so players can notice the sudden appearance of a number there).
+**Note: I would like to include a Beagle Active Probe "Active Scan" ability and an ECM "Jamming Attack" ability as abilities in the game.** This would mean each having an additional Ability Button in this row. I feel that not only would it be better to have these special abilities actually require player input, but it'd be very cool to have all special abilities shown in this bar.
 
-When the Arrow button is pressed the Panel expands into its full mode, showing full-sized preview pics of each available Perk. 12 slots should be enough, I don't foresee many Mechs even coming close to this amount let alone surpassing it. 
+ALL Mechs will of course have all 5 basic commands, but not all Mechs will have the Special Abilities, so those will need to only appear when relavent.
 
-If the unit has no Perk points to unlock Perks with, they should be greyed or darkened out. There should be a number of available Perk Points on the expanded panel as well. Already-unlocked Perks should have a border or highlight of some sort showing they're bought. 
+### Radar Status Display/Toggle Button
 
-**ALSO: Since the # of available Perk Points will be placed on the Unit Card, we should remove the XP Bar located in the bar window. This can be replaced with something else - MASC. See last section on this page.**
+We need a small radar status display/toggle button. This shows if a unit's radar is working properly, and should be green by default, and red when being messed with by enemy ECM. Though personally I don't like the ability to turn a unit's radar off (this makes it harder to see), for the moment I can't get Flozi to budge on this, so this should also have the ability to turn the radar off manually (greying it out). But have that toggle part easily removed ;)
 
-### Lance/Formation Card
+### Status Effects
 
-A couple of requests for this. First, smaller font for the Mech names please!
+These include ECM Jamming, TAG, Narc and PPC hits, which cause temporary effects and should be displayed somewhere small and out of the way - we'll be including actual FX on the units as well.
 
-Second, I like this mouseover highlight effect but I would like to request it be changed to a selection toggle, ie this highlight shows for any Mechs in the Lance that are selected, rather than it simply being a mouseover thing. Or you can do both, with the mouseover highlight being a different colour than the selected highlight. But the important thing is highlighting which Mechs you have selected.
+### Weapon Toggle
 
-# I FORGOT SOMETHING, PLEASE READ THIS
+A button to toggle all weapons on/off. This should be overriding and universal and not comparative? By this I mean regardless of their individual states, clicking the Toggle off should result in ALL Weapons being off, and clicking it on should result in ALL weapons being turned on. This is to avoid situations like if one weapon is turned off already and the Toggle is pressed, resulting in all other weapons turning off while that weapon is turned on. 
 
-The bars underneath the Mech image in the Unit Card needs an addition for MASC. This is already implemented as an over-unit bar, but needs portrayal on the Unit Card. As mentioned above, I suggest replacing the XP bar with MASC if Perk Point # are going to be displayed. Players don't really need to see the minutia of what exact XP level their Mech is at, having a noticeable number showing this is fine. 
+### MASC Bar
+
+We don't need an XP bar if we're going to include a Perk Panel with Perk Point display. This isn't an RPG and players don't need to know the EXACT XP level of their Mechs, only when they've unlocked a new Perk.
+
+## Perk Panel
+
+The biggest addition, I'd like to see a Perk Panel included off the side of the Unit Card. By default the panel will be minimized with only a bit showing, containing an Expand arrow button, an indicator of # of Perk Points available, and a small preview of what Perks the unit already has. There doesn't need to be room for more than 5-6 perks. 
+
+When expanded the Perk Panel will show each Perk in full detail, with their associated picture and if necessary preview text. Unlocked Perks should have a highlight showing they're already purchased. 
+
+I don't think any more than 12 slots is needed. Any more is ridiculous.
+
+### Lance/Formation Card Selection Highlight
+
+I like the mouseover highlight effect on this, but we need a selection highlight as well to show which of these Mechs are selected. Perhaps make the current mouseover highlight into this, or have a different colour of highlight for mouseovers and selection.
+
+Also, please make the unitname text there smaller!

@@ -27,7 +27,7 @@ As far as I see it, all others don't need buttons (or need to exist at all). The
 
 These symbols I just threw together, we don't currently have any for them. (flozi: coolant flush symbol should be a toilet)
 
-**Note: I would like to include a Beagle Active Probe "Active Scan" ability and an ECM "Jamming Attack" ability as abilities in the game.** This would mean each having an additional Ability Button in this row. I feel that not only would it be better to have these special abilities actually require player input, but it'd be very cool to have all special abilities shown in this bar.
+**Note: I would like to include a Beagle Active Probe "Active Scan" and an ECM "Jamming Attack" as abilities in the game.** This would mean each having an additional Ability Button in this row. I feel that not only would it be better to have these special abilities actually require player input, but it'd be very cool to have all special abilities shown in this bar.
 
 ALL Mechs will of course have all 5 basic commands, but not all Mechs will have the Special Abilities, so those will need to only appear when relavent.
 

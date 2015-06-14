@@ -4,7 +4,8 @@ My overriding goal is to get rid of the legacy TA command panel and replace it w
 
 Here is a mockup I drew up that will eradicate most if not all legacy command panel functions and integrate them into the Unit Card, at least as far as Units are concerned:
 
-![Hello](http://i.imgur.com/doRAgh9.jpg)
+![Hello](http://i.imgur.com/doRAgh9.jpg)  
+*Right-click to view image in new tab*
 
 ### Step 1
 

@@ -8,7 +8,9 @@ These are weapons that rely on an ammunition supply stored inside the Mech. They
 ### Ballistic Weapons
 
 **Autocannons**  
-Autocannons are basic, primitive but very reliable weapons that fire a low velocity, high-explosive armour-piercing (HEAP) shell; it's damage does not change regardless of range. They generate moderate amounts of Heat.
+Autocannons are basic, primitive but very reliable weapons that fire a low velocity, high-explosive armour-piercing (HEAP) shell - a projectile with an explosive warhead designed to penetrate armor. As the projectile has an explosive warhead, it's damage is uniform regardless of range.
+
+The 'auto' in Autocannon comes from it's auto-loading nature. They can range in size from 20mm to 200mm or more.
 
 There are 4 sizes of Autocannon, denoted by approximate caliber in centimetres: **AC/2, AC/5, AC/10** and **AC/20**. Generally speaking, the larger an Autocannon is, the more damage it will do per shot, but with slower rates of fire and at *shorter* ranges than smaller Autocannons.
 

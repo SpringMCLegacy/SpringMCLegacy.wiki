@@ -44,10 +44,13 @@ Machineguns still have a roll a thousand years in the future. Though ineffective
 Missiles, like Ballistic weapons, also depend on ammunition stores. They are varied in their specific abilities and uses, but share common naming conventions: Missile Systems are named based on their type and the number of tubes in each launcher. For example, an LRM-5 is a Long-Ranged Missile system with 5 tubes, while an LRM-20 is the same system but with 20 tubes. When firing, missiles will launch all tubes at once (or in very quick succession).
 
 **Short-Range Missiles (SRM)**  
-SRMs are the shortest-ranged missile, but also the most powerful, and are a common sight on Brawler Mechs. Ranging in size from 2-barrelled to 6-barrelled versions, they have only very limited guidance and are notoriously inaccurate; they are best used at point-blank range to ensure all missiles hit. 
+SRMs are the shortest-ranged missile, but also the most powerful, and are a common sight on Brawler Mechs. Ranging in size from 2-barrelled to 6-barrelled versions, they have only very limited guidance and are notoriously inaccurate; they are best used at point-blank range to ensure most missiles hit.
+
+**Artemis SRM (ASRM)**
+This are standard SRM's fitted with a more advanced Artemis IV Fire Control System which slightly improves the tracking of each missile fired.
 
 **Streak SRMs (SSRM)**  
-The *Streak* system is an advanced targeting upgrade for SRMs. Functionally it is still an SRM, but with drastically improved guidance to ensure more missiles hit their target.
+The *Streak* system is an advanced targeting upgrade for SRMs similar to Artemis but providing far more tracking and guidance capability and ensuring a nearly 100% hit rate for missiles. Unlike Artemis however, the Streak system can be jammed by ECM, rendering it completely inoperable.
 
 **Medium-Range Missiles (MRM)**  
 MRMs are missiles that fire in a near-straight line (as opposed to an arc like LRMs) under their own guidance, but lack any sort of tracking system. They are often noted as being a cross between SRMs and LRMs, having a moderate range somewhere between the two systems. Though each individual missile does half the damage of an SRM, its unsophisticated design allows for launchers with massive numbers of barrels, anywhere from 10 to 40. Like SRMs, they will deal more damage at closer range simply due to more missiles hitting the target.
@@ -55,11 +58,11 @@ MRMs are missiles that fire in a near-straight line (as opposed to an arc like L
 **Long-Range Missiles (LRM)**  
 The standard long-range support weapon of the Inner Sphere (and Clans) for centuries, LRMs are active-guidance weapons systems with extremely long ranges. They fire in an upwards arc, allowing each barrage to fly over intervening terrain in order to hit a target. They have two primary limitations, however. The first is that unless utilizing TAG systems or Narc Beacons, the system will only be able to lock onto targets in visual range of the firer. The second is that the missiles themselves have a fairly lengthy arming period, giving them a large minimum range which an enemy can take advantage of.
 
+**Artemis Long-Range Missiles (ALRM)**
+Artemis IV FCS functions for LRMs the same way it does for SRMs, slightly improving missile guidance. 
+
 **Advanced Tactical Missiles (ATM)**  
 A system exclusive to the Clans, ATMs are an upgrade of LRM systems that utilize a built-in Artemis system for greatly improved tracking abilities, but a shallower firing arc, limiting the height of intervening terrain they can fire over. They are equipped with a special warhead that will deal more damage at closer ranges but less at long ranges, as the relative power of the warhead's explosives and the missile's fuel changes. At long range the missiles will deal the same damage as LRMs, but at closer ranges will deal the damage of an SRM. Like LRMs, ATMs have a minimum range.
-
-**Artemis System**  
-Artemis is an advanced fire control system applicable to LRMs and SRMs. Weapons with these systems have an A prefix (ie A.LRM-20 or A.SRM-4). Artemis greatly improves the tracking ability of these missiles, but only if they are in LOS range of the firing unit.
 
 **Arrow Missile**  
 The Arrow system is most like a modern conventional missile system; rather than fire swarms of smaller missiles, the Arrow launches a single massive missile that can cripple most Mechs with one or two hits. They have enormous ranges, but are by default practically unguided. This changes however if the target is being marked by a TAG Laser; this massively improves the ability of the Arrow to track the target and will almost always result in a guaranteed hit.

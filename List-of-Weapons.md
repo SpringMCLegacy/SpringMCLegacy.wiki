@@ -63,3 +63,7 @@ Artemis is an advanced fire control system applicable to LRMs and SRMs. Weapons 
 
 **Arrow Missile**  
 The Arrow system is most like a modern conventional missile system; rather than fire swarms of smaller missiles, the Arrow launches a single massive missile that can cripple most Mechs with one or two hits. They have enormous ranges, but are by default practically unguided. This changes however if the target is being marked by a TAG Laser; this massively improves the ability of the Arrow to track the target and will almost always result in a guaranteed hit.
+
+## Energy-Based Weapons
+
+These weapons do not use ammunition and so take up less space in a Battlemech, allowing more to be equipped. However they generate much higher heat levels than ammunition-based weapons.

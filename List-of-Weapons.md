@@ -47,7 +47,7 @@ Missiles, like Ballistic weapons, also depend on ammunition stores. They are var
 SRMs are the shortest-ranged missile, but also the most powerful, and are a common sight on Brawler Mechs. Ranging in size from 2-barrelled to 6-barrelled versions, they have only very limited guidance and are notoriously inaccurate; they are best used at point-blank range to ensure all missiles hit. 
 
 **Streak SRMs (SSRM)**  
-The *Streak* system is an advanced targeting upgrade for SRMs that essentially turn them into completely different weapons. Heavier than standard SRMs, the Streak system has drastically improved tracking abilities -- so much so that it is uncommon for any missiles to actually miss their targets.
+The *Streak* system is an advanced targeting upgrade for SRMs. Functionally it is still an SRM, but with drastically improved guidance to ensure more missiles hit their target.
 
 **Medium-Range Missiles (MRM)**  
 MRMs are missiles that fire in a near-straight line (as opposed to an arc like LRMs) under their own guidance, but lack any sort of tracking system. They are often noted as being a cross between SRMs and LRMs, having a moderate range somewhere between the two systems. Though each individual missile does half the damage of an SRM, its unsophisticated design allows for launchers with massive numbers of barrels, anywhere from 10 to 40. Like SRMs, they will deal more damage at closer range simply due to more missiles hitting the target.

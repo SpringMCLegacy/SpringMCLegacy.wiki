@@ -67,8 +67,6 @@ ___
 The Federated Suns, also known as the Federated Commonwealth, are perhaps the most "conventional" of each of the Great Houses, as well as the most powerful, and in many ways draws comparisons to the USA. It is the largest and most technologically advanced state by the time of the Clan invasion, boasting hundreds of worlds. In all respects the Federated Suns represents the status quo of Inner Sphere states, against which all others are measured. The Commonwealth came into being after a union of the Federated Suns and Lyran Commonwealth in a process that began in 3020 and was formalized in 3055, including marriage between the two Great Houses of each, House Davion of the Federated Suns and House Steiner of the Lyran Commonwealth. In 3057, the Lyran half of the Commonwealth seceded from the union, creating the Lyran Alliance and sparking off years of violence known as the FedCom Civil War, but the state kept the name Federated Commonwealth for another 10 years before officially returning its name to the Federated Suns.
 
 Though once a partner and ally of the Lyran Commonwealth, the Lyran succession has led to open warfare between these states. The Suns also hold a bitter rivalry with the Draconis Combine and especially Capellan Confederation, the latter of whom bore the brunt of the newfound Federated Commonwealth's imperial aspirations.
-
-In-game, the Federated Suns is a typical faction, having a large number of all types of Battlemechs and Vehicles, particularly Heavy and Assault-class. Davion forces have long-since favoured autocannons as their primary weapon of choice, and invented the Rotary Autocannon and LB-X Autocannon, with which they are well-equipped.
 ___
 **Lyran Alliance**
 
@@ -77,8 +75,6 @@ ___
 The Lyran Alliance was born out of the former House Steiner holdings of the Lyran Commonwealth, after seceding from the Federated Suns/Lyran Commonwealth union. The Lyran state represents a typically German-dominated European nation, including its close relationship with the Federated Suns (the USA). Like the Federated Suns, the Lyran Alliance is one of the most highly advanced Successor State and enjoys relatively high technological levels.
 
 Though once a close ally with the Federated Suns, the Alliance is now at a state of open war with them. Historically they have often been enemies of the Draconis Combine and Free Worlds League.
-
-In game terms, the Lyrans are very similar to the Federated Suns, enjoying large numbers of Heavy and Assault Mechs. They are partial to Gauss Rifles, and invented the Heavy Gauss, one of the most powerful and effective weapons available.
 ___
 **Draconis Combine**
 
@@ -87,8 +83,6 @@ ___
 A traditionally Japanese and east-Asian culture, the Combine is ruled by House Kurita, a Japanese noble family. They are a very warrior-minded people who have embraced many of the samurai traditions of ancient Japanese history, and were greatly respected by the Clan invaders. They successfully held back a full-scale invasion of their homeworld of Luthien during the Clan invasion, further cementing their military prowess. 
 
 House Kurita is one of the more antagonistic in the Inner Sphere and has rarely shied away from openly stating their belief that the Draconis Combine should dominate the Inner Sphere. Their only historic allies are ComStar, and even then the relationship was more of mutual benefit. Otherwise the Combine is happy to hold others at arms length.
-
-The Combine often utilizes PPCs as their favoured weapon of war, and invented the Light and Heavy variants of it. They also invented the C3 Network and Angel ECM Suite. They have more or less equal numbers of Mechs as the Federated Suns and Lyran Alliance, but with a slight preference for Lights and Mediums.
 ___
 **Capellan Confederation**
 
@@ -98,7 +92,6 @@ The Confederation is very Chinese traditionally, though also contains large numb
 
 The Confederation enjoys a good relationship with their neighbours the Free Worlds League, and has formed an alliance, called the Trinity Alliance, with two neighbouring periphery realms. This has elevated House Liao's status greatly, and though technologically trailing behind the other states, their military might is almost equal. Joining the Free Worlds League on an attack against the Federated Commonwealth in 3057, the Capellans were largely responsible for the ensuing Lyran succession and resulting FedCom Civil War.
 
-The Capellans enjoy use of all types of weapons but seem especially keen towards LB-X Autocannons, a weapon they acquired from the Federated Suns in one way or another. But their most cherished possessions are ECM and Stealth Armor. In 3045 the Confederation 'rediscovered' the technology behind Guardian ECM, though they were inclined to sell or give up the technology to the other States and it has since become commonplace. The other is Stealth Armour, a special type of protection that equals that of Standard battlemech armour, but has the added bonus of hiding the Mech from enemy sensors. The development of these technologies was probably prompted by the Confederation's vulnerable status compared to the other States.
 ___
 **Free Worlds League**
 
@@ -107,8 +100,6 @@ ___
 The domain of House Marik, the Free Worlds League is the oldest successor state in the Inner Sphere. Despite this, they are relatively under-developed, thanks in part to a series of conflicts in the decades before the Clan invasion, and their more open political nature. However the invasion proved beneficial to the League; far from the invasion corridor, their economy grew immensely as they helped the other states maintain and rebuild their forces as they sat back in relative peace and security. 
 
 The Free Worlds League prides itself for maintaining the spirit and legacy of the Star League, and is one of the more ethical states. Frequently at odds with the Lyran Commonwealth and their Federated Suns former allies, they maintain a strong relationship with the Capellan Confederation, with whom they launched a coordinated attack against the Federated Commonwealth in 3057. The assault paved the way for the Lyran succession and resulting FedCom Civil War.
-
-The Free Worlds League has the most extensive non-Mech ground forces owing to their lessened ability to maintain Battlemechs, especially larger ones. They have the fewest Heavy and Assault Mechs. They have a predilection for LRMs and invented the Light Gauss.
 
 ### The Clans
 

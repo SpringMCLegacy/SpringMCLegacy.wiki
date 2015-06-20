@@ -1,10 +1,13 @@
 Here you will find a comprehensive list of Battlemechs that are included in Mechcommander: Legacy.
 
+
+[[Federated Suns]]
+[[Lyran Alliance]]
 [[Skip to Clan Mechs|List-of-Mechs#clan-mechs]]
 
-# Inner Sphere Mechs
+# Inner Sphere
 
-### Federated Suns  
+### Federated Suns Mechs
 *The Federated Suns are characterized by their affinity for Jump jets and Autocannons, fast Light Mechs, large number of Medium, and Heavy and Assault Mechs. Powerful Rotary Autocannons are exclusive to their forces. They also favour Beam Lasers to a lesser extent.*
 
 **Locust LCT-3D**  
@@ -582,7 +585,7 @@ Cost: 9,530 C-Bills
 
 ### Draconis Combine Mechs
 
-###Capellan Confederation Mechs
+### Capellan Confederation Mechs
 
 ### Free Worlds League Mechs
 

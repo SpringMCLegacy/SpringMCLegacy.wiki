@@ -5,13 +5,13 @@ There are many different types of weapons in Mechcommander Legacy, each of which
 [[Missile Systems|list-of-weapons#missile-systems]]  
 [[Energy Weapons|list-of-weapons#energy weapons]]
 
-## Ammunition-Based and Energy-based Weapons
+**Ammunition-Based and Energy-based Weapons**
 
 Ammunition-based weapons are those that rely on an ammunition supply stored inside the Mech. They generally produce less Heat than Energy-based weapons, making them more reliable for sustained fire, but require some method of ammo re-stocking when they run out. The specific amount of ammo available for a weapon depends on the weapon; some, like the AC/20 and Gauss Rifle, usually carry only a handful of shells due to the sheer size of the weapon; others, like smaller Autocannons and most missiles, usually have a lot of ammo to depend on. 
 
 Energy-based weapons operate by drawing power from a Mech's fusion engine and energy capacitors inside the Mech, and so can never run out of ammunition. However, these weapons tend to generate copious amounts of Heat when they fire, often requiring a Mech to pause to cooldown after several consecutive shots. 
 
-### Ballistic Weapons
+## Ballistic Weapons
 
 **Autocannons**  
 Autocannons are basic, primitive but very reliable weapons that fire a low velocity, high-explosive armour-piercing (HEAP) shell - a projectile with an explosive warhead designed to penetrate armor. As the projectile has an explosive warhead, it's damage is uniform regardless of range.
@@ -45,7 +45,7 @@ There are two sub-types of Gauss rifles, Heavy and Light. Heavy Gauss Rifles wer
 **Machineguns**  
 Machineguns still have a roll a thousand years in the future. Though ineffective at defeating armour, they are capable of damaging internal components of targets that have had their armour stripped off in combat. Coupled with their effectiveness against Battle Armor, they are still a common sight in the Battletech Universe. For the purposes of simplification we have not made Machineguns depend on ammo.
 
-### Missile Systems
+## Missile Systems
 
 Missiles, like Ballistic weapons, also depend on ammunition stores. They are varied in their specific abilities and uses, but share common naming conventions: Missile Systems are named based on their type and the number of tubes in each launcher. For example, an LRM-5 is a Long-Ranged Missile system with 5 tubes, while an LRM-20 is the same system but with 20 tubes. When firing, missiles will launch all tubes at once (or in very quick succession).
 

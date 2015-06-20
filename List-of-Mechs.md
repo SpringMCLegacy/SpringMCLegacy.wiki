@@ -576,7 +576,7 @@ Max Speed: 80 kph
 Armor: 4 tons Ferro-Fibrous  
 Weapons: 1 x Gauss Rifle  
 Cost: 9,530 C-Bills  
-*Lightly armoured and with zero short-range weapons, this Hollander variant - the original - is the penultimate example of a Sniper Mech. Inspired by the Guass-armed variant of the Clan *Kit Fox*, the Lyrans attempted to create a Light-class platform for their beloved Gauss rifle. Though an excellent Sniper, the Hollander clearly lacks any way to defend itself against fast skirmishers, and will require a good amount of luck to survive an encounter with an enemy Scout.*
+*Lightly armoured and with zero short-range weapons, this Hollander variant - the original - is the penultimate example of a Sniper Mech. Inspired by the Guass-armed variant of the Clan Kit Fox, the Lyrans attempted to create a Light-class platform for their beloved Gauss rifle. Though an excellent Sniper, the Hollander clearly lacks any way to defend itself against fast skirmishers, and will require a good amount of luck to survive an encounter with an enemy Scout.*
 
 ### Draconis Combine Mechs
 

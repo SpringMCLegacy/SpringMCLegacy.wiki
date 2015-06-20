@@ -1,9 +1,15 @@
 
 There are many different types of weapons in Mechcommander Legacy, each of which has its own quirks, behaviour, strengths and weaknesses. These can *generally* be split into the two categories of ammunition-based and energy-based weapons, though there are many different kinds of each.
 
-## Ammunition-Based Weapons
+[[Ballistic Weapons|list-of-weapons#ballistic-weapons]]  
+[[Missile Systems|list-of-weapons#missile-systems]]  
+[[Energy Weapons|list-of-weapons#energy weapons]]
 
-These are weapons that rely on an ammunition supply stored inside the Mech. They generally produce less Heat than energy-based weapons, making them more reliable for sustained fire, but require some method of ammo re-stocking when they run out. The specific amount of ammo available for a weapon depends on the weapon; some, like the AC/20 and Gauss Rifle, usually carry only a handful of shells due to the sheer size of the weapon; others, like smaller Autocannons and most missiles, usually have a lot of ammo to depend on. 
+## Ammunition-Based and Energy-based Weapons
+
+Ammunition-based weapons are those that rely on an ammunition supply stored inside the Mech. They generally produce less Heat than Energy-based weapons, making them more reliable for sustained fire, but require some method of ammo re-stocking when they run out. The specific amount of ammo available for a weapon depends on the weapon; some, like the AC/20 and Gauss Rifle, usually carry only a handful of shells due to the sheer size of the weapon; others, like smaller Autocannons and most missiles, usually have a lot of ammo to depend on. 
+
+Energy-based weapons operate by drawing power from a Mech's fusion engine and energy capacitors inside the Mech, and so can never run out of ammunition. However, these weapons tend to generate copious amounts of Heat when they fire, often requiring a Mech to pause to cooldown after several consecutive shots. 
 
 ### Ballistic Weapons
 
@@ -67,6 +73,6 @@ A system exclusive to the Clans, ATMs are an upgrade of LRM systems that utilize
 **Arrow Missile**  
 The Arrow system is most like a modern conventional missile system; rather than fire swarms of smaller missiles, the Arrow launches a single massive missile that can cripple most Mechs with one or two hits. They have enormous ranges, but are by default practically unguided. This changes however if the target is being marked by a TAG Laser; this massively improves the ability of the Arrow to track the target and will almost always result in a guaranteed hit.
 
-## Energy-Based Weapons
+## Energy Weapons
 
 These weapons do not use ammunition and so take up less space in a Battlemech, allowing more to be equipped. However they generate much higher heat levels than ammunition-based weapons.

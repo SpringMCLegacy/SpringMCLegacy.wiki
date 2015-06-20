@@ -18,10 +18,10 @@ Skip Ahead:
 
 ___
 
-### Federated Suns Mechs
+## Federated Suns Mechs
 *The Federated Suns are characterized by their affinity for Jump jets and Autocannons, fast Light Mechs, large number of Medium, and Heavy and Assault Mechs. Powerful Rotary Autocannons are exclusive to their forces. They also favour Beam Lasers to a lesser extent.*
 
-**Locust LCT-3D**  
+### **Locust LCT-3D**  
 *Light Skirmisher/Missile Support*  
 Weight: 20 tons  
 Max Speed: 120kph  

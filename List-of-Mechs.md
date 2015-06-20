@@ -18,6 +18,10 @@ The Clans with their psuedo-socialism and Warrior Caste-dominated society have a
 
 So while it is not unheard of for Clan Mechs to be used by a number of different Clans, this is far less common than in the Inner Sphere.
 
+All told, what this means is that you may face an enemy Battlemech during games which appears to be the same type as your own, but in reality may have completely different weapons, roles, strengths or weaknesses.
+
+Now without further ado, here are the Mechs:
+
 **Federated Suns**  
 *Light Mechs*  
 [[Locust LCT-3D|List-of-mechs#locust-lct-3d]]  

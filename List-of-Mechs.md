@@ -1,7 +1,7 @@
 Here you will find a comprehensive list of Battlemechs that are included in Mechcommander: Legacy.
 
 Skip Ahead:  
-[[Federated Suns|List-of-Mechs#federated-suns-mechs]]:  
+**Federated Suns** 
 [[Locust LCT-3D|List-of-mechs#locust-lct-3d]]  
 [[Lyran Alliance|List-of-Mechs#lyran-alliance-mechs]]  
 [[Draconis Combine|List-of-Mechs#draconis-combine-mechs]]  

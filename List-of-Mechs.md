@@ -70,7 +70,7 @@ Cost: 7,240 C-Bills
 Weight: 35 tons  
 Max Speed: 80 kph  
 Armor: 6 tons Ferro-Fibrous  
-Weapons: 1 x LRM-10, 1 x Medium Pulse Laser  
+Weapons: 1 x Artemis LRM-10, 1 x Medium Pulse Laser  
 Equipment: Jump Jets (5), Artemis FCS  
 Cost: 8,070 C-Bills  
 *The Valkyrie is the Suns' premier Light-class LRM Mech. Though it fires the same number of missiles as the Locust, the Artemis-enhanced missiles are far more accurate. It is backed up by a Medium Pulse Laser to defend itself against close-range threats, and 5 Jump jets give it decent mobility and an easy method of escape.*
@@ -207,11 +207,376 @@ Cost: 16,780 C-Bills
 Weight: 55 tons  
 Max Speed: 80 kph  
 Armor: 10.5 tons Standard  
-Weapons: 2 x LRM-15, 4 x ER Medium Beam Laser  
+Weapons: 2 x Artemis LRM-15, 4 x ER Medium Beam Laser  
+Equipment: Jump Jets (5)  
 Cost: 17,650 C-Bills  
 *The Dervish is possibly the best Medium-class Missile Support Mech in the game. With its amazing armour and Artemis-enhanced dual LRM-15s it is a match for most Heavy-class LRM Mechs, while it's quad ER Medium Beam Lasers give it great defence at closer ranges. It is, however, the most expensive Medium in the Federated Suns arsenal.*
 
+___
+
+**Argus AGS-4D**  
+*Heavy Skirmisher*  
+Weight: 60 tons  
+Max Speed: 80kph  
+Armor: 12 tons Standard  
+Weapons: 1 x RAC/5, 1 x LRM-10, 1 x ER Medium Beam Laser, 1 x Machinegun  
+Equipment: Beagle Active Probe  
+Cost: 16,380 C-Bills  
+*The Argus is fast for a Heavy, and suitably armed for medium range combat. It's RAC packs a punch but has only limited ammunition, making the Argus extremely reliant on resupplies.*
+
+**Rifleman RFL-5D**  
+*Heavy Sniper*  
+Weight: 60 tons  
+Max Speed: 60 kph  
+Armor: 9 tons Standard  
+Weapons: 2 x ER PPC, 2 x Large Beam Laser, 2 x Medium Beam Laser    
+Cost: 13,950 C-Bills  
+*The Rifleman -5D is an attempt to create a long-range fire platform that is not reliant upon ammunition like most Davion designs. It's dual ER PPCs give it excellent range and punch, but its slow speed and underwhelming armor means it should avoid direct combat.*
+
+**Rifleman RFL-6X**  
+*Heavy Brawler*  
+Weight: 60 tons  
+Max Speed: 80 kph  
+Armor: 11.5 tons Standard  
+Weapons: 2 x LBX-10, 2 x ER Medium Beam Laser, 2 x ER Small Beam Laser   
+Cost: 14,640 C-Bills  
+*Based on a more traditional approach to the Rifleman, the -6X boasts an advanced engine that brings its top speed up to 80kph, a pair of heavy LBX-10s, and excellent armour, making it a very capable Heavy-class brawler.*
+
+**Catapult CPLT-C2**  
+*Heavy Missile Support*  
+Weight: 65 tons  
+Max Speed: 60 kph  
+Armor: 11.5 tons Standard  
+Weapons: 2 x Artemis LRM-15, 2 x AC/2   
+Equipment: Jump Jets (4)  
+Cost: 13,460  
+*The Davion variant of this widespread Mech boasts a pair of AC/2 autocannons as secondary weapons, as well as an Artemis IV FCS for increased missile accuracy. Though it boasts less overall firepower than the Medium-class Dervish, the Catapult is meant to engage at extreme ranges where it can pepper targets with its AC/2s in addition to its LRMs.*
+
+**Warhammer WHM-6D**  
+*Heavy Striker*  
+Weight: 70 tons  
+Max Speed: 60 kph  
+Armor: 14 tons Standard  
+Weapons: 2 x PPC, 2 x Medium Beam Laser, 2 x Small Beam Laser  
+Cost: 14,710 C-Bills  
+*Another widespread Mech design, this Federated Suns variant gets rid of the common SRM secondary weapons in favour of greatly increased armour compared to other Warhammer variants.*
+
+**Jagermech JM6-DD**  
+*Heavy Sniper*  
+Weight: 65 tons  
+Max Speed: 60 kph  
+Armor: 6.5 tons Ferro-Fibrous  
+Weapons: 2 x UAC/5, 2 x AC/2, 2 x Medium Pulse Laser    
+Cost: 9,650 C-Bills  
+*Yet another widespread design, the JM6-DD is a very basic Heavy fire support Mech with a heavily ammunition-reliant loadout. It's cheap pricetag keeps it in service with many factions, and although it lacks the range of most Mechs that take up the Sniper role, it's lackluster armor requires avoiding direct combat as much as possible.*
+
+**Jagermech JM7-D**  
+*Heavy Striker*  
+Weight: 70 tons  
+Max Speed: 60 kph  
+Armor: 11 tons Ferro-Fibrous  
+Weapons: 2 x UAC/5, 2 x ER Large Beam Laser, 2 x Medium Pulse Laser    
+Cost: 15,000 C-Bills  
+*The JM7 series of the Jagermech increases the overall weight of the Mech by 5 tons over the JM6, almost all of which goes to additional armour. Now protected just as well as most other Heavies, the JM7, while more expensive, is a much more capable Mech. It trades the pair of AC/2s for a pair of ER Large Beam Lasers but is otherwise identically armed.*
+
+**Jagermech JM7-F**  
+*Heavy Striker*  
+Weight: 70 tons  
+Max Speed: 60 kph  
+Armor: 11 tons Ferro-Fibrous  
+Weapons: 2 x RAC/5, 2 x Medium Pulse Laser  
+Equipment: Guardian ECM  
+Cost: 17,740 C-Bills  
+*A unique Federated Suns variant, it trades the UAC/5 and ER Large Beam Laser in each arm with a pair of Rotary AC/5s, giving it much more damage output for short periods until the RACs run out of ammo.*
+
+**Archer ARC-2R**  
+*Heavy Missile Support*  
+Weight: 70 tons  
+Max Speed: 60 kph  
+Armor: 13 tons Standard  
+Weapons: 2 x Artemis LRM-20, 4 x Medium Beam Laser  
+Cost: 14,770 C-Bills  
+*A staple Heavy-class LRM support Mech, the Archer has larger launchers than the Catapult and Dervish though its secondary weapons compare to the latter. Like all LRM Support Mechs it requires protection and support against close-range harassers, but is one of the more capable Missile Support Mechs in service.*
+
+**Cataphract CTF-3D**  
+*Heavy Striker*  
+Weight: 70 tons  
+Max Speed: 60 kph  
+Armor: 11 tons Standard  
+Weapons: 1 x LBX-10, 1 x UAC/5, 4 x Medium Beam Laser  
+Equipment: Jump Jets (4)  
+Cost: 13,250 C-Bills  
+*The Cataphract was originally a Capellan design that began production in the early 31st century before its main production lines were captured by the Federated Suns. As was common during the Succession Wars, the Suns decided to maintain production of the Mech, with some modifications, and added it to their arsenal.*
+
+**Caesar CES-3R**  
+*Heavy Sniper*  
+Weight: 70 tons  
+Max Speed: 60 kph  
+Armor: 10.5 tons Standard  
+Weapons: 1 x Gauss Rifle, 1 x ER PPC, 4 x Medium Pulse Laser    
+Cost: 15,780 C-Bills  
+*Unsatisfied with some aspects of the Cataphract, the Suns decided to reverse-engineer the design to create an entirely new through closely related Mech. Replacing the Davion-esque Autocannons with a less conventional (for the Suns) loadout, the Caesar is a very capable long-range fire support Mech, though it lacks the Jump jets of the original Cataphract.*
+
+**Falconer FLC-8R**  
+*Heavy Sniper*  
+Weight: 75 tons  
+Max Speed: 80 kph  
+Armor: 11.5 tons Standard  
+Weapons: 1 x ER PPC, 1 x Gauss Rifle, 4 x Medium Beam Laser  
+Equipment: Jump Jets (5)  
+Cost: 22,310 C-Bills  
+*A more recent design, the Falconer was intended to be an advanced Heavy that could match Clan Heavies in one-on-one combat. Though with virtually the same loadout as the Caesar, the Falconer is exceptionally fast for a Mech of its weight, and along with its 5 Jump Jets is capable of outmaneuvering most Heavies.*
+
+**Hammerhans HMH-5D**  
+*Heavy Striker*  
+Weight: 75 tons  
+Max Speed: 50 kph  
+Armor: 10.5 tons Ferro-Fibrous  
+Weapons: 2 x AC/10, 2 x ER Medium Beam Laser  
+Equipment: Jump Jets (5)  
+Cost: 14,960 C-Bills  
+*This very old Mech design influenced the development of the Warhammer. Long since retired, the Federated Suns decided to resume production on an updated version in the 3060s, making a very capable and hard-hitting medium-range Striker. Though very slow even for a Heavy, its Jump Jets give it added mobility.*
+
+**Penetrator PTR-4D**  
+*Heavy Brawler*  
+Weight: 75 tons  
+Max Speed: 60 kph  
+Armor: 13 tons Standard  
+Weapons: 2 x ER Large Beam Lasers, 6 x Medium Pulse Laser  
+Equipment: Jump Jets (4), Anti-Missile System
+Cost: 16,870 C-Bills  
+*A post-invasion design heavily influenced the Clan *Nova* Battlemech, the Penetrator boasts an all-energy loadout that allows it to operate independent of supply lines. It's powerful armament is perfect for brawling though it can also provide long-range fire support with its pair of ER Large Beam Lasers.*
+
+**Thanatos THS-4S**  
+*Heavy Skirmisher*  
+Weight: 75 tons  
+Max Speed: 80 kph  
+Armor: 13 tons Standard  
+Weapons: 1 x ER Large Beam Laser, 2 x ER Medium Beam Laser, 1 x MRM-20, 1 x Medium Pulse Laser  
+Equipment: Jump Jets (5), Guardian ECM
+Cost: 18,440 C-Bills  
+*Like the Chimera, the Thanatos is a cooperative design that borrows technologies from a wide array of sources, notably the Draconis Combine for its MRM system. Based on the Clan *Thor* OmniMech, the Thanatos is very fast for a Mech this size, though it is comparitively lightly armed.*
+
+**Marauder MAD-5D**  
+*Heavy Striker*  
+Weight: 75 tons  
+Max Speed: 60 kph  
+Armor: 14 tons Standard  
+Weapons: 2 x ER PPC, 1 x Large Pulse Laser, 2 x Medium Pulse Laser, 1 x SSRM-2  
+Equipment: Jump Jets (4)
+Cost: 17,870 C-Bills  
+*The Marauder is another widespread and common Mech design seen among most factions of the Inner Sphere. The Federated Suns variant is as unique as any other, its pair of ER PPCs giving it excellent damage output at range while it's Pulse Lasers deal with any targets that get too close.*
+
+___
+
+**Victor VTR-10D**  
+*Assault Brawler*  
+Weight: 80 tons  
+Max Speed: 60 kph  
+Armor: 13 tons Standard  
+Weapons: 1 x UAC/20, 2 x ER Medium Beam Laser, 1 x SSRM-4  
+Equipment: Jump Jets (4)
+Cost: 18,940 C-Bills  
+*A staple Suns design, this Victor variant is meant for close range combat with its Ultra AC/20 providing a very potent close-range punch. Using its jump jets it can get the drop on most targets, though it has rather lackluster armour for an Assault-class Mech.*
+
+**Victor VTR-11D**  
+*Heavy Striker*  
+Weight: 80 tons  
+Max Speed: 60 kph  
+Armor: 14.5 tons Standard  
+Weapons: 1 x RAC/5, 2 x ER Large Beam Laser, 1 x SSRM-4  
+Equipment: Jump Jets (4)
+Cost: 20,210 C-Bills  
+*Though it keeps the SSRM-4 of the -10D, this Victor variant utilizes a powerful RAC/5 and dual ER Large Beam Lasers to focus on medium to long-range combat. It also alleviates some of the criticisms of weak armour protection.*
+
+**Awesome AWS-8Q**  
+*Assault Sniper*  
+Weight: 80 tons  
+Max Speed: 50 kph  
+Armor: 15 tons Standard  
+Weapons: 3 x PPC, 1 x Small Beam Laser  
+Cost: 16,050 C-Bills  
+*With only a Small Beam Laser for close-range defense, the Awesome is intended exclusively for long-range combat. Its all-energy loadout creates a lot of heat problems however, and Awesomes have a tendency to require babysitting to operate optimally. This variant is common throughout the Inner Sphere outside of the Free Worlds League.*
+
+**Longbow LGB-7V**  
+*Assault Missile Support*
+Weight: 85 tons  
+Max Speed: 50 kph  
+Armor: 16 tons Standard  
+Weapons: 2 x Artemis LRM-20, 2 x Artemis LRM-5, 2 x Medium Beam Laser  
+Cost: 18,160 C-Bills  
+*The Longbow is a staple of the Inner Sphere, serving as primary Assault-class LRM boat of most Successor States. With an Artemis-enhanced loadout it is an exceptional missile support Mech, though like most LRM boats is cripplingly vulnerable to close-range attackers with only a pair of Medium Beam Lasers to protect it.*
+
+**Longbow LGB-8V**  
+*Assault Missile Support (Artillery)*  
+Weight: 85 tons  
+Max Speed: 50 kph  
+Armor: 16 tons Standard  
+Weapons: 2 x Arrow Missile Launchers, 1 x Small Pulse Laser  
+Cost: 17,530 C-Bills  
+*Also fielded by most successor states, this variant of the Longbow has even less close-range protection, but carries a pair of heavy Arrow artillery missile launchers. Used in conjunction with TAG Laser spotters the Arrow is capable of dealing enormous damage to targets from almost any range. Even without a TAG guiding it into a moving target, the Arrow is effective at subduing static targets like Beacon Upgrades.*
+
+**Stalker STK-7D**  
+*Assault Sniper*  
+Weight: 85 tons  
+Max Speed: 50 kph  
+Armor: 13.5 tons Standard  
+Weapons: 2 x ER PPC, 2 x SSRM-4, 4 x Medium Pulse Laser  
+Cost: 18,720 C-Bills  
+*The Federated Suns take on the Stalker is to produce a Mech that is very effective as a long-range sniper, but can also prove devastating to targets that try to get under it's guns, making it a very reliable Mech. It's only downside is it will usually be outgunned at medium ranges.*
+
+**Highlander HGN-733**  
+*Assault Striker*  
+Weight: 90 tons  
+Max Speed: 50 kph  
+Armor: 17.5 tons Standard  
+Weapons: 1 x UAC/10, 1 x LRM-20, 1 x SRM-6, 2 x Medium Beam Laser  
+Cost: 18,010 C-Bills  
+Equipment: Jump Jets (3)  
+*With a similar loadout as the Atlas, the Highlander's jump jets and UAC/10 give it slightly more flexibility, though less raw firepower. It is a very capable line Mech able to excel at a variety of roles and ranges thanks to its varied loadout.*
+
+**Sagittaire SGT-8R**  
+*Assault Brawler*  
+Weight: 95 tons  
+Max Speed: 50 kph  
+Armor: 18 tons Standard  
+Weapons: 2 x Large Pulse Laser, 1 x ER PPC, 5 x Medium Pulse Laser, 1 x Small Pulse Laser  
+Equipment: Jump Jets (3)
+Cost: 21,790 C-Bills  
+*This all-energy Brawler was designed to operate independent of resupply. It's vast array of Pulse Lasers give it incredibly close-range punch, while an ER PPC gives it some recourse against enemy long-range Mechs.*
+
+**Sagittaire SGT-9D**  
+*Assault Brawler*  
+Weight: 95 tons  
+Max Speed: 50 kph  
+Armor: 18 tons Standard  
+Weapons: 2 x LBX-10, 1 x ER PPC, 4 x Medium Beam Laser, 1 x Small Pulse Laser  
+Equipment: Jump jets (3)
+Cost: 21,790 C-Bills  
+*This variant attempts to provide more flexibility while abandoning the all-energy approach. A pair of LBX-10s give it increased close-range punch as well as long-range firepower, while it's Medium Pulse Lasers are replaced by Beam Lasers, evening out its engagement range profile.*
+
+**Devastator DVS-2**  
+*Assault Striker*  
+Weight: 100 tons  
+Max Speed: 50 kph  
+Armor: 18.5 tons Standard  
+Weapons: 2 x Gauss Rifle, 2 x PPC, 4 x Medium Beam Laser  
+Cost: 20,880 C-Bills  
+*The Devastator's simple armament and impressive armour protection has made it one of the Federated Suns most widely-used Assaults. It excels at long-range combat, able to stand toe-to-toe with almost any Mech at medium to long range.*
+
+**Atlas AS7-D**  
+*Assault Brawler*  
+Weight: 100 tons  
+Max Speed: 50 kph  
+Armor: 19 tons Standard  
+Weapons: 1 x AC/20, 1 x LRM-20, 1 x SRM-6, 4 x Medium Beam Laser  
+Cost: 18,970 C-Bills  
+*The Atlas is perhaps the most celebrated Mech in the Inner Sphere. The penultimate Brawler, the Atlas is the stick to which all other Brawlers are measured. Able to engage at most ranges, very few Mechs can match the Atlas at brawling range.*
+
 ### Lyran Alliance Mechs
+
+**Locust LCT-3S**  
+*Light Scout*  
+Weight: 20 tons  
+Max Speed: 120 kph  
+Armor: 2.5 tons Ferro-Fibrous  
+Weapons: 1 x Medium Beam Laser, 2 x SSRM-2  
+Cost: 4,830 C-Bills  
+*The Lyran variant of the popular Locust maintains the Medium Beam Laser while utilizing SSRMs in the arms. It is a fast and capable, and popular, Scout.*
+
+**Dart DRT-4S**  
+*Light Scout*  
+Weight: 25 tons  
+Max Speed: 140 kph  
+Armor: 3.5 tons Standard  
+Weapons: 3 x Medium Beam Laser  
+Cost: 6,560 C-Bills  
+*The Dart is the Lyran's attempt at creating an extremely fast Scout, and is their fastest Mech. Lyran's aren't known for their speed however, and the Dart is the slowest of the "ultrafast Scouts" fielded by any of the Successor States (though the Draconis Combine don't even *have* an ultrafast Scout). In combat however the Dart compares favourably to Mechs like the Fireball and can hold it's own on the battlefield.*
+
+**Commando COM-5S**  
+*Light Skirmisher*  
+Weight: 25 tons  
+Max Speed: 90 kph  
+Armor: 3 tons Ferro-Fibrous  
+Weapons: 1 x Artemis SRM-6, 1 x SSRM-2, 1 x Medium Beam Laser  
+Cost: 5,570 C-Bills  
+*The Commando is the Alliance's most widely-used Light-class Mech. Though not particularly fast and rather weakly armoured, the Commando's powerful SRM-based armament, enhanced by Artemis for increased accuracy, makes it more than a match for other Mechs of its caliber such as the Javelin.*
+
+**Battle Hawk BH-K305**  
+*Light Brawler*  
+Weight: 30 tons  
+Max Speed: 80 kph  
+Armor: 5.5 tons Ferro-Fibrous  
+Weapons: 3 x Medium Pulse Laser, 1 x SSRM-2  
+Equipment: Jump Jets (5)
+Cost: 7,710 C-Bills  
+*Though not particularly fast, well-armed or heavily armoured, the Battle Hawk is a reliable and mobile Light-class Brawler thanks to it's jumpjets.*
+
+**Razorback RZK-9S**  
+*Light Striker*  
+Weight: 30 tons  
+Max Speed: 90 kph  
+Armor: 6 tons Ferro-Fibrous  
+Weapons: 1 x ER Large Beam Laser, 1 x SSRM-4, 4 x Machinegun  
+Cost: 8,550 C-Bills  
+*Though it fills the role of a long-range Striker, the Razorback truly shines as a Battle Armor hunter, where it's lock-on SSRM-4 and quad Machineguns allow it to tear apart pesky Clan Elementals.*
+
+**Firestarter FS9-S**  
+*Light Skirmisher*  
+Weight: 35 tons  
+Max Speed: 90 kph  
+Armor: 5.5 tons Standard  
+Weapons: 4 x Flamers, 2 x Medium Beam Laser, 1 x Small Beam Laser  
+Equipment: Jump Jets (6), Beagle Active Probe, Anti-Missile System
+Cost: 7,540 C-Bills   
+*The Firestarter is an excellent and mobile support Mech, providing Anti-Missile and long-range sensors, as well as the unique Flamer-focused armament. Though it lacks raw damage output, its bank of Flamers allow it to quickly overheat opponents as well as incinerate pesky Battle Armor. *
+
+**Wolfhound WLF-2**  
+*Light Striker*  
+Weight: 35 tons  
+Max Speed: 90 kph  
+Armor: 7.5 tons Standard  
+Weapons: 1 x ER Large Beam Laser, 4 x Medium Beam Laser  
+Cost: 10,610 C-Bills  
+*The Wolfhound is a very capable, well-armoured Striker that serves the Lyrans well on the field.*
+
+**Stiletto STO-4A**  
+*Light Skirmisher*  
+Weight: 35 tons  
+Max Speed: 120 kph  
+Armor: 6 tons Ferro-Fibrous  
+Weapons: 2 x SSRM-2, 1 x LRM-5  
+Equipment: Guardian ECM
+Cost: 8,590   
+*One of Steiner's few truly fast Mechs, the Stiletto is protected by a Guardian ECM suite that gives it added protection while it peppers opponents with LRMs from afar. It is also armed with a pair of SSRM-2 launchers to give it reliable punch at close range.*
+
+**Night Hawk NTK-2S**  
+*Light EWAR Support*  
+Weight: 35 tons  
+Max Speed: 90 kph  
+Armor: 7 tons Standard  
+Weapons: 1 x ER Large Beam Laser, 1 x Large Beam Laser  
+Equipment: Guardian ECM, Beagle Active Probe
+Cost: 10,170 C-Bills  
+*Despite the strange armament, the Night Hawk is a decent Light EWAR Support Mech able to detect enemies from afar with it's BAP, while disrupting enemy sensors with its ECM. Its armament, though somewhat off-balance, is meant for keeping range from targets.*
+
+**Talon TLN-5W**  
+*Light Sniper*  
+Weight: 35 tons  
+Max Speed: 120 kph  
+Armor: 7.5 tons Standard  
+Weapons: 1 x ER PPC, 2 x Medium Beam Laser  
+Cost: 11,750 C-Bills  
+*Though well protected for a Sniper, the Talon's lackluster support weapons (and minimum range on its ER PPC) mean it can be relatively easily countered by a close-range skirmisher - though it's high speed ensures only the fastest, and thus lightly-armoured enemies can get that close.*
+
+**Hollander BZK-F3**  
+*Light Sniper*  
+Weight: 35 tons  
+Max Speed: 80 kph  
+Armor: 4 tons Ferro-Fibrous  
+Weapons: 1 x Gauss Rifle  
+Cost: 9,530 C-Bills  
+*Lightly armoured and with zero short-range weapons, this Hollander variant - the original - is the penultimate example of a Sniper Mech. Inspired by the Guass-armed variant of the Clan *Kit Fox*, the Lyrans attempted to create a Light-class platform for their beloved Gauss rifle. Though an excellent Sniper, the Hollander clearly lacks any way to defend itself against fast skirmishers, and will require a good amount of luck to survive an encounter with an enemy Scout.*
 
 ### Draconis Combine Mechs
 

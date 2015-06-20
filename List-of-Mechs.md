@@ -1,12 +1,18 @@
 Here you will find a comprehensive list of Battlemechs that are included in Mechcommander: Legacy.
 
-
+Skip Ahead:  
 [[Federated Suns|List-of-Mechs#federated-suns-mechs]]  
 [[Lyran Alliance|List-of-Mechs#lyran-alliance-mechs]]  
 [[Draconis Combine|List-of-Mechs#draconis-combine-mechs]]  
 [[Capellan Confederation|List-of-Mechs#capellan-confederation-mechs]]  
 [[Free Worlds League|List-of-Mechs#free-worlds-league-mechs]]  
-[[Skip to Clan Mechs|List-of-Mechs#clan-mechs]]
+
+[[Skip to Clan Mechs|List-of-Mechs#clan-mechs]]  
+[[Clan Wolf|List-of-Mechs#clan-wolf-mechs]]  
+[[Clan Jade Falcon|List-of-Mechs#clan-jade-falcon-mechs]]  
+[[Clan Smoke Jaguar|List-of-Mechs#clan-smoke-jaguar-mechs]]  
+[[Clan Ghost Bear|List-of-Mechs#clan-ghost-bear-mechs]]  
+[[Clan Hell's Horses|List-of-Mechs#clan-hells-horses-mechs]]  
 
 # Inner Sphere
 

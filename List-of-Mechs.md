@@ -59,7 +59,7 @@ ___
 **Lyran Alliance**  
 [[Locust LCT-3S|List-of-mechs#locust-lct-3s]]  
 [[Dart DRT-4S|List-of-mechs#dart-drt-4s]]  
-[Commando COM-5S[|List-of-mechs#commando-com-5s]]  
+[[Commando COM-5S|List-of-mechs#commando-com-5s]]  
 [[Battle Hawk BH-K305|List-of-mechs#battle-hawk-bh-k305]]  
 [[Razorback RZK-9S|List-of-mechs#razorback-rzk-9s]]  
 [[Firestarter FS9-S|List-of-mechs#firestarter-fs9-s]]  

@@ -110,3 +110,11 @@ Another Combine invention, the Light PPC produces half the heat of a normal PPC 
 **Snub-Nose PPC**
 
 The third Combine re-engineering of the PPC, the Snub-Nose has shorter range than standard PPCs, and its damage will reduce the longer the projectile travels. It is lighter than the standard PPC however, but more importantly, has no minimum range. It generates the same amount of Heat as a regular PPC.
+
+**Flamer/Flamethrower**
+
+The Flamer is to Energy weapons what the Machinegun is to Ballistic Weapons; the smallest, seemingly most inconsequential weapon in their respective categories. Like the Machinegun the Flamer has a very short range and is very effective against infantry and Battle Armor. Unlike Machineguns, Flamers are weapons that draw excess radiation and heat from a Mech's reactors and unleashes them as ultrahot jets of superheat plasma.
+
+**Plasma Rifle**
+
+This Capellan invention is like an ultra-flamer; using the same fusion engine-based energy, it projects a more sustained and powerful stream of superheated plasma at much, much greater ranges than Flamers. In other words, it is almost exactly like the Flamer but at much longer ranges.

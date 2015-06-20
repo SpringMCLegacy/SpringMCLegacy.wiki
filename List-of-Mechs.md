@@ -16,6 +16,8 @@ Skip Ahead:
 
 # Inner Sphere
 
+___
+
 ### Federated Suns Mechs
 *The Federated Suns are characterized by their affinity for Jump jets and Autocannons, fast Light Mechs, large number of Medium, and Heavy and Assault Mechs. Powerful Rotary Autocannons are exclusive to their forces. They also favour Beam Lasers to a lesser extent.*
 
@@ -104,8 +106,6 @@ Armor: 6 tons Ferro-Fibrous
 Weapons: 1 x LBX-10 AC, 2 x Medium Beam Laser  
 Cost: 8,730 C-Bills  
 *A design with Lyran origins, the Suns' -G1 variant drops the Gauss Rifle of Steiner's design in favour of an LBX-10 Autocannon and two Medium Lasers, making it an excellent mid to close-range brawler. As with all LBX weapons, it has the most damage potential at point-blank range, and with the Hollander's slow speed it will find it difficult to close in with most Lights. It's best role on the battlefield is when used in tandem with other Mechs to distract the enemy while it closes in.*
-
-___
 
 **Sentinel STN-4D**  
 *Medium Striker*  
@@ -223,8 +223,6 @@ Weapons: 2 x Artemis LRM-15, 4 x ER Medium Beam Laser
 Equipment: Jump Jets (5)  
 Cost: 17,650 C-Bills  
 *The Dervish is possibly the best Medium-class Missile Support Mech in the game. With its amazing armour and Artemis-enhanced dual LRM-15s it is a match for most Heavy-class LRM Mechs, while it's quad ER Medium Beam Lasers give it great defence at closer ranges. It is, however, the most expensive Medium in the Federated Suns arsenal.*
-
-___
 
 **Argus AGS-4D**  
 *Heavy Skirmisher*  
@@ -379,8 +377,6 @@ Equipment: Jump Jets (4)
 Cost: 17,870 C-Bills  
 *The Marauder is another widespread and common Mech design seen among most factions of the Inner Sphere. The Federated Suns variant is as unique as any other, its pair of ER PPCs giving it excellent damage output at range while it's Pulse Lasers deal with any targets that get too close.*
 
-___
-
 **Victor VTR-10D**  
 *Assault Brawler*  
 Weight: 80 tons  
@@ -484,6 +480,8 @@ Armor: 19 tons Standard
 Weapons: 1 x AC/20, 1 x LRM-20, 1 x SRM-6, 4 x Medium Beam Laser  
 Cost: 18,970 C-Bills  
 *The Atlas is perhaps the most celebrated Mech in the Inner Sphere. The penultimate Brawler, the Atlas is the stick to which all other Brawlers are measured. Able to engage at most ranges, very few Mechs can match the Atlas at brawling range.*
+
+___
 
 ### Lyran Alliance Mechs
 
@@ -592,36 +590,56 @@ Weapons: 1 x Gauss Rifle
 Cost: 9,530 C-Bills  
 *Lightly armoured and with zero short-range weapons, this Hollander variant - the original - is the penultimate example of a Sniper Mech. Inspired by the Guass-armed variant of the Clan Kit Fox, the Lyrans attempted to create a Light-class platform for their beloved Gauss rifle. Though an excellent Sniper, the Hollander clearly lacks any way to defend itself against fast skirmishers, and will require a good amount of luck to survive an encounter with an enemy Scout.*
 
+___
+
 ### Draconis Combine Mechs
 
 *Coming soon!*
+
+___
 
 ### Capellan Confederation Mechs
 
 *Coming soon!*
 
+___
+
 ### Free Worlds League Mechs
 
 *Coming soon!*
 
+___
+
 # Clan Mechs
+
+___
 
 ### Clan Wolf Mechs
 
 *Coming soon!*
 
+___
+
 ### Clan Jade Falcon Mechs
 
 *Coming soon!*
+
+___
 
 ### Clan Smoke Jaguar Mechs
 
 *Coming soon!*
 
+___
+
 ### Clan Ghost Bear Mechs
 
 *Coming soon!*
 
+___
+
 ### Clan Hell's Horses Mechs
 
 *Coming soon!*
+
+___

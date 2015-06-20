@@ -1,8 +1,7 @@
 Here you will find a comprehensive list of Battlemechs that are included in Mechcommander: Legacy.
 
 
-[[Federated Suns Mechs]]
-[[Lyran Alliance Mechs]]
+[[Federated Suns|List-of-Mechs#federated-suns-mechs]]
 [[Skip to Clan Mechs|List-of-Mechs#clan-mechs]]
 
 # Inner Sphere

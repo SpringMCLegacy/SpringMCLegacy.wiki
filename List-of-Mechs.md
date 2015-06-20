@@ -1,6 +1,7 @@
 Here you will find a comprehensive list of Battlemechs that are included in Mechcommander: Legacy.
 
 **Federated Suns**  
+*Light Mechs*  
 [[Locust LCT-3D|List-of-mechs#locust-lct-3d]]  
 [[Fireball ALM-9D|List-of-mechs#fireball-alm-9d]]  
 [[Javelin JVN-11B|List-of-mechs#javelin-jvn-11b]]  
@@ -10,6 +11,7 @@ Here you will find a comprehensive list of Battlemechs that are included in Mech
 [[Valkyrie VLK-QD|List-of-mechs#valkyrie-vlk-qd]]  
 [[Talon TLN-5Z|List-of-mechs#talon-tln-5z]]  
 [[Hollander BZK-G1|List-of-mechs#hollander-bzk-g1]]  
+*Medium Mechs*  
 [[Sentinel STN-4D|List-of-mechs#sentinel-stn-4d]]  
 [[Chimera CMA-1S|List-of-mechs#chimera-cma-1s]]  
 [[Hellspawn HSN-7D|List-of-mechs#hellspawn-hsn-7d]]  
@@ -22,6 +24,7 @@ Here you will find a comprehensive list of Battlemechs that are included in Mech
 [[Hunchback HBK-4P|List-of-mechs#hunchback-hbk-4p]]  
 [[Shadow Hawk SHD-5D|List-of-mechs#shadow-hawk-shd-5d]]  
 [[Dervish DV-8D|List-of-mechs#dervish-dv-8d]]  
+*Heavy Mechs*  
 [[Argus AGS-4D|List-of-mechs#argus-agd-4d]]  
 [[Rifleman RFL-5D|List-of-mechs#rifleman-rfl-5d]]  
 [[Rifleman RFL-6X|List-of-mechs#rifleman-rfl-6x]]  
@@ -38,6 +41,7 @@ Here you will find a comprehensive list of Battlemechs that are included in Mech
 [[Penetrator PTR-4D|List-of-mechs#penetrator-ptr-4d]]  
 [[Thanatos THS-4S|List-of-mechs#thanatos-ths-4s]]  
 [[Marauder MAD-5D|List-of-mechs#marauder-mad-5d]]  
+*Assault Mechs*  
 [[Victor VTR-10D|List-of-mechs#victor-vtr-10d]]  
 [[Victor VTR-11D|List-of-mechs#victor-vtr-11d]]  
 [[Awesome AQS-8Q|List-of-mechs#awesome-aws-8q]]  

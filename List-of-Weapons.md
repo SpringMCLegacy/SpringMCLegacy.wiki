@@ -75,4 +75,38 @@ The Arrow system is most like a modern conventional missile system; rather than 
 
 ## Energy Weapons
 
-These weapons do not use ammunition and so take up less space in a Battlemech, allowing more to be equipped. However they generate much higher heat levels than ammunition-based weapons.
+**Beam Lasers**
+
+Beam Lasers are weapons that emit light based on the stimulated emission of electromagnetic radiation (thanks Wikipedia!) with strong enough optical amplification that it causes damage to anything it hits. They emit a beam for up to a second, dealing damage for as long as the beam is held on its target. In BattleTech terminology the "Beam" part of the name is never mentioned and weapons are simply called "Medium Laser" and so on, but we figured it would be best to differentiate Beam and Pulse Lasers clearly.
+
+Beam Lasers come in 3 sizes: Small, Medium and Large, with each size increase also including increased damage and range.
+
+**Extended Range (ER) Beam Lasers**
+
+Technological advances allowed the Inner Sphere to develop ER versions of Beam Lasers, which are effective out to much longer ranges but generate more Heat. All Clan versions of Beam Lasers are ER; they stopped producing basic Beam Lasers centuries ago.
+
+**Pulse Lasers**
+
+Pulse Lasers differ from Beam Lasers in that they apply damage through a quick succession of very powerful pulses, rather than a continuous beam. While each individual pulse is less powerful, the high number of pulses in every "shot" and their greatly-improved accuracy over Beam Lasers makes them far more potent weapons -- though at much shorter ranges, and with greater Heat generation.
+
+Clan Pulse Lasers are both longer-ranged and more powerful than their Inner Sphere counterparts. The range of the Clan's Large Pulse Laser is actually very similar to the range of the Inner Sphere standard Large Beam Laser.
+
+**Particle Projector Cannon (PPC)**
+
+PPCs fire streams of highly charged particles that deal damage both through kinetic and thermal energy. They are very potent weapons, with excellent range and damage output, but generate a lot of Heat. They also have the side effect of applying slight amounts of Heat to any target they hit, as well as temporarily disrupting advanced electronics like ECM. Because of this, they are very popular weapons despite their relative complexity and cost. The one primary weakness of the PPC is its hard-wired minimum range; because proximity to a PPC blast can damage the electronics of the PPC itself, they have a short minimum range under which they can not fire.
+
+**Extended Range (ER) PPC**
+
+Like the ER Beam Lasers, ER PPCs have greater effective ranges at the cost of increased Heat generation. Also like ER Beam Lasers, all Clan PPCs are ER PPCs, and do 33% more damage than their Inner Sphere Counterparts. ER PPCs, both Clan and IS, have half the minimum range of a regular PPC.
+
+**Heavy PPC**
+
+A Draconis Combine invention, the Heavy PPC was an attempt to create a weapon that matched the Clan's advanced ER PPCs. While the Heavy PPC matches the Clan weapon in damage output, it has the same range as a regular PPC.
+
+**Light PPC**
+
+Another Combine invention, the Light PPC produces half the heat of a normal PPC but also deals half the damage, though at the same range. 
+
+**Snub-Nose PPC**
+
+The third Combine re-engineering of the PPC, the Snub-Nose has shorter range than standard PPCs, and its damage will reduce the longer the projectile travels. It is lighter than the standard PPC however, but more importantly, has no minimum range. It generates the same amount of Heat as a regular PPC.

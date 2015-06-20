@@ -52,6 +52,9 @@ Very rarely seen on Mechs, which tend to use the Arrow Missile artillery system 
 
 Missiles, like Ballistic weapons, also depend on ammunition stores. They are varied in their specific abilities and uses, but share common naming conventions: Missile Systems are named based on their type and the number of tubes in each launcher. For example, an LRM-5 is a Long-Ranged Missile system with 5 tubes, while an LRM-20 is the same system but with 20 tubes. When firing, missiles will launch all tubes at once (or in very quick succession).
 
+**Narc Missile Beacon**  
+The Narc Missile is not an offensive system, and they do no damage. Instead, the Narc Missile contains a magnetic beacon for a warhead which attaches to targets and transmits targeting information for a period of time. When a Narc Beacon attaches to a unit, that unit will be visible regardless of line-of-sight or radar coverage for as long as the Narc Beacon lasts. It also operates like a TAG Laser, allowing Arrow Missiles (and FWL LRMs) to track targets more accurately than normal.
+
 **Short-Range Missiles (SRM)**  
 SRMs are the shortest-ranged missile, but also the most powerful, and are a common sight on Brawler Mechs. Ranging in size from 2-barrelled to 6-barrelled versions, they have only very limited guidance and are notoriously inaccurate; they are best used at point-blank range to ensure most missiles hit.
 
@@ -77,6 +80,9 @@ A system exclusive to the Clans, ATMs are an upgrade of LRM systems that utilize
 The Arrow system is most like a modern conventional missile system; rather than fire swarms of smaller missiles, the Arrow launches a single massive missile that can cripple most Mechs with one or two hits. They have enormous ranges, but are by default practically unguided. This changes however if the target is being marked by a TAG Laser; this massively improves the ability of the Arrow to track the target and will almost always result in a guaranteed hit.
 
 ## Energy Weapons
+
+**TAG Laser**  
+TAG (short for Target Acquisition Gear) acts similarly to a conventional laser designator, providing Arrow Missiles a live target on which to come down on. They do no damage, existing solely for guiding Arrow missiles (and FWL LRMs) onto targets accurately.
 
 **Beam Lasers**
 

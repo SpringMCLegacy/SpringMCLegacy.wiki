@@ -54,8 +54,36 @@ Here you will find a comprehensive list of Battlemechs that are included in Mech
 [[Devastator DVS-2|List-of-mechs#devastator-dv2]]  
 [[Atlas AS7-D|List-of-mechs#atlas-as7-d]]  
 
+___
 
-[[Lyran Alliance|List-of-Mechs#lyran-alliance-mechs]]  
+**Lyran Alliance**  
+[[Locust LCT-3S|List-of-mechs#locust-lct-3s]]  
+[[Dart DRT-4S|List-of-mechs#dart-drt-4s]]  
+[Commando COM-5S[|List-of-mechs#commando-com-5s]]  
+[[Battle Hawk BH-K305|List-of-mechs#battle-hawk-bh-k305]]  
+[[Razorback RZK-9S|List-of-mechs#razorback-rzk-9s]]  
+[[Firestarter FS9-S|List-of-mechs#firestarter-fs9-s]]  
+[[Wolfhound WLF-2|List-of-mechs#wolfhound-wlf-2]]  
+[[Stiletto STO-4A|List-of-mechs#stiletto-sto-4a]]  
+[[Night Hawk NTK-2S|List-of-mechs#nighthawk-ntk-2s]]  
+[[Talon TLN-5W|List-of-mechs#talon-tln-5w]]  
+[[Hollander BZK-F3|List-of-mechs#hollander-bzk-f3]]  
+[[|List-of-mechs#]]  
+[[|List-of-mechs#]]  
+[[|List-of-mechs#]]  
+[[|List-of-mechs#]]  
+[[|List-of-mechs#]]  
+[[|List-of-mechs#]]  
+[[|List-of-mechs#]]  
+[[|List-of-mechs#]]  
+[[|List-of-mechs#]]  
+[[|List-of-mechs#]]  
+[[|List-of-mechs#]]  
+[[|List-of-mechs#]]  
+[[|List-of-mechs#]]  
+[[|List-of-mechs#]]  
+
+
 [[Draconis Combine|List-of-Mechs#draconis-combine-mechs]]  
 [[Capellan Confederation|List-of-Mechs#capellan-confederation-mechs]]  
 [[Free Worlds League|List-of-Mechs#free-worlds-league-mechs]]  

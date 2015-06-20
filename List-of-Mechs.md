@@ -1,6 +1,5 @@
 Here you will find a comprehensive list of Battlemechs that are included in Mechcommander: Legacy.
 
-Skip Ahead:  
 **Federated Suns**  
 [[Locust LCT-3D|List-of-mechs#locust-lct-3d]]  
 [[Fireball ALM-9D|List-of-mechs#fireball-alm-9d]]  

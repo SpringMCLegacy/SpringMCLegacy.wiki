@@ -5,7 +5,7 @@ Here you will find a comprehensive list of Battlemechs that are included in Mech
 # Inner Sphere Mechs
 
 ### Federated Suns  
-*The Federated Suns are characterized by their affinity for Jump jets and Autocannons. Powerful Rotary Autocannons are exclusive to their forces.
+*The Federated Suns are characterized by their affinity for Jump jets and Autocannons. Powerful Rotary Autocannons are exclusive to their forces.*
 
 **Locust LCT-3D**  
 *Light Skirmisher/Missile Support*  
@@ -345,7 +345,7 @@ Armor: 13 tons Standard
 Weapons: 2 x ER Large Beam Lasers, 6 x Medium Pulse Laser  
 Equipment: Jump Jets (4), Anti-Missile System
 Cost: 16,870 C-Bills  
-*A post-invasion design heavily influenced the Clan *Nova* Battlemech, the Penetrator boasts an all-energy loadout that allows it to operate independent of supply lines. It's powerful armament is perfect for brawling though it can also provide long-range fire support with its pair of ER Large Beam Lasers.*
+*A post-invasion design heavily influenced the Clan Nova Battlemech, the Penetrator boasts an all-energy loadout that allows it to operate independent of supply lines. It's powerful armament is perfect for brawling though it can also provide long-range fire support with its pair of ER Large Beam Lasers.*
 
 **Thanatos THS-4S**  
 *Heavy Skirmisher*  
@@ -355,7 +355,7 @@ Armor: 13 tons Standard
 Weapons: 1 x ER Large Beam Laser, 2 x ER Medium Beam Laser, 1 x MRM-20, 1 x Medium Pulse Laser  
 Equipment: Jump Jets (5), Guardian ECM
 Cost: 18,440 C-Bills  
-*Like the Chimera, the Thanatos is a cooperative design that borrows technologies from a wide array of sources, notably the Draconis Combine for its MRM system. Based on the Clan *Thor* OmniMech, the Thanatos is very fast for a Mech this size, though it is comparitively lightly armed.*
+*Like the Chimera, the Thanatos is a cooperative design that borrows technologies from a wide array of sources, notably the Draconis Combine for its MRM system. Based on the Clan Thor OmniMech, the Thanatos is very fast for a Mech this size, though it is comparitively lightly armed.*
 
 **Marauder MAD-5D**  
 *Heavy Striker*  

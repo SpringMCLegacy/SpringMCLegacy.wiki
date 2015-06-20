@@ -2,7 +2,9 @@ Here you will find a comprehensive list of Battlemechs that are included in Mech
 
 Skip Ahead:  
 **Federated Suns**  
-[[Locust LCT-3D|List-of-mechs#locust-lct-3d]]  
+[[Locust LCT-3D|List-of-mechs#locust-lct-3d]]
+[[Fireball ALM-9D|List-of-mechs#fireball-alm-9d]]
+
 [[Lyran Alliance|List-of-Mechs#lyran-alliance-mechs]]  
 [[Draconis Combine|List-of-Mechs#draconis-combine-mechs]]  
 [[Capellan Confederation|List-of-Mechs#capellan-confederation-mechs]]  
@@ -22,7 +24,7 @@ ___
 ## Federated Suns Mechs
 *The Federated Suns are characterized by their affinity for Jump jets and Autocannons, fast Light Mechs, large number of Medium, and Heavy and Assault Mechs. Powerful Rotary Autocannons are exclusive to their forces. They also favour Beam Lasers to a lesser extent.*
 
-### **Locust LCT-3D**  
+### Locust LCT-3D 
 *Light Skirmisher/Missile Support*  
 Weight: 20 tons  
 Max Speed: 120kph  
@@ -31,7 +33,7 @@ Weapons: 2 x LRM-5
 Cost: 4,360 C-Bills  
 *House Davion's take on the popular Locust is to develop it into a dedicated LRM Harasser, using its speed to keep from harm while peppering enemies with LRMs. With only 1 ton of ammo this Locust will need to resupply often.*
 
-**Fireball ALM-9D**  
+### **Fireball ALM-9D**  
 *Light Scout*  
 Weight: 20 tons  
 Max Speed: 170kph  
@@ -40,7 +42,7 @@ Weapons: 1 x Medium Beam Laser, 1 x Streak SRM-2
 Cost: 5,270 C-Bills  
 *Its insane top speed, among the highest ever, make it an excellent fast Scout. Though well armoured its light weapon loadout will leave it disadvantaged against most enemies.*
 
-**Javelin JVN-11B**  
+### **Javelin JVN-11B**  
 *Light Ewar Support*  
 Weight: 30 tons  
 Max Speed: 90 kph  

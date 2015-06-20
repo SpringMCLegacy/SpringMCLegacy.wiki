@@ -5,7 +5,7 @@ Here you will find a comprehensive list of Battlemechs that are included in Mech
 # Inner Sphere Mechs
 
 ### Federated Suns  
-*The Federated Suns are characterized by their affinity for Jump jets and Autocannons. Powerful Rotary Autocannons are exclusive to their forces.*
+*The Federated Suns are characterized by their affinity for Jump jets and Autocannons, fast Light Mechs, large number of Medium, and Heavy and Assault Mechs. Powerful Rotary Autocannons are exclusive to their forces. They also favour Beam Lasers to a lesser extent.*
 
 **Locust LCT-3D**  
 *Light Skirmisher/Missile Support*  
@@ -474,6 +474,8 @@ Cost: 18,970 C-Bills
 *The Atlas is perhaps the most celebrated Mech in the Inner Sphere. The penultimate Brawler, the Atlas is the stick to which all other Brawlers are measured. Able to engage at most ranges, very few Mechs can match the Atlas at brawling range.*
 
 ### Lyran Alliance Mechs
+
+*The Lyran Alliance favours Gauss Rifles and to a lesser extent Jump Jets and PPCs. They are the exclusive users of the Heavy Gauss Rifle, and have the fewest number of Heavy-class Mechs. Their Lights and Mediums tend to embody armour and weaponry rather than speed. They have very few "cheap" units.*
 
 **Locust LCT-3S**  
 *Light Scout*  

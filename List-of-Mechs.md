@@ -531,7 +531,7 @@ Armor: 5.5 tons Standard
 Weapons: 4 x Flamers, 2 x Medium Beam Laser, 1 x Small Beam Laser  
 Equipment: Jump Jets (6), Beagle Active Probe, Anti-Missile System  
 Cost: 7,540 C-Bills  
-*The Firestarter is an excellent and mobile support Mech, providing Anti-Missile and long-range sensors, as well as the unique Flamer-focused armament. Though it lacks raw damage output, its bank of Flamers allow it to quickly overheat opponents as well as incinerate pesky Battle Armor. *
+*The Firestarter is an excellent and mobile support Mech, providing Anti-Missile and long-range sensors, as well as the unique Flamer-focused armament. Though it lacks raw damage output, its bank of Flamers allow it to quickly overheat opponents as well as incinerate pesky Battle Armor.*
 
 **Wolfhound WLF-2**  
 *Light Striker*  

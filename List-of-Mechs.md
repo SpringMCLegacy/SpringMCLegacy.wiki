@@ -387,7 +387,7 @@ Equipment: Jump Jets (5)
 Cost: 22,310 C-Bills  
 *A more recent design, the Falconer was intended to be an advanced Heavy that could match Clan Heavies in one-on-one combat. Though with virtually the same loadout as the Caesar, the Falconer is exceptionally fast for a Mech of its weight, and along with its 5 Jump Jets is capable of outmaneuvering most Heavies.*
 
-### **Hammerhans HMH-5D**  
+### **Hammerhands HMH-5D**  
 *Heavy Striker*  
 Weight: 75 tons  
 Max Speed: 50 kph  
@@ -395,7 +395,7 @@ Armor: 10.5 tons Ferro-Fibrous
 Weapons: 2 x AC/10, 2 x ER Medium Beam Laser  
 Equipment: Jump Jets (5)  
 Cost: 14,960 C-Bills  
-*This very old Mech design influenced the development of the Warhammer. Long since retired, the Federated Suns decided to resume production on an updated version in the 3060s, making a very capable and hard-hitting medium-range Striker. Though very slow even for a Heavy, its Jump Jets give it added mobility.*
+*This very old Mech design influenced the development of the Warhammer. Retired ages ago, the Federated Suns recently revisited the design, updating it with more advanced technology to resume production, creating a powerful mid-ranged Striker.*
 
 ### **Penetrator PTR-4D**  
 *Heavy Brawler*  

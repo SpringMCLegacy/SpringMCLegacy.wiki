@@ -45,6 +45,9 @@ There are two sub-types of Gauss rifles, Heavy and Light. Heavy Gauss Rifles wer
 **Machineguns**  
 Machineguns still have a roll a thousand years in the future. Though ineffective at defeating armour, they are capable of damaging internal components of targets that have had their armour stripped off in combat. Coupled with their effectiveness against Battle Armor, they are still a common sight in the Battletech Universe. For the purposes of simplification we have not made Machineguns depend on ammo.
 
+**Sniper & Thumper Artillery Cannons**  
+Very rarely seen on Mechs, which tend to use the Arrow Missile artillery system (see the Missile Systems section below), the Sniper and Thumper are conventional rifled artillery cannons that fire large unguided explosive shells out to great ranges. The Thumper is the smaller of the two, though both are more than capable of crippling a Mech with a direct hit. They are more often seen on ground vehicles like the *Marksman*. 
+
 ## Missile Systems
 
 Missiles, like Ballistic weapons, also depend on ammunition stores. They are varied in their specific abilities and uses, but share common naming conventions: Missile Systems are named based on their type and the number of tubes in each launcher. For example, an LRM-5 is a Long-Ranged Missile system with 5 tubes, while an LRM-20 is the same system but with 20 tubes. When firing, missiles will launch all tubes at once (or in very quick succession).

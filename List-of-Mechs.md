@@ -594,18 +594,34 @@ Cost: 9,530 C-Bills
 
 ### Draconis Combine Mechs
 
+*Coming soon!*
+
 ### Capellan Confederation Mechs
 
+*Coming soon!*
+
 ### Free Worlds League Mechs
+
+*Coming soon!*
 
 # Clan Mechs
 
 ### Clan Wolf Mechs
 
+*Coming soon!*
+
 ### Clan Jade Falcon Mechs
+
+*Coming soon!*
 
 ### Clan Smoke Jaguar Mechs
 
+*Coming soon!*
+
 ### Clan Ghost Bear Mechs
 
+*Coming soon!*
+
 ### Clan Hell's Horses Mechs
+
+*Coming soon!*

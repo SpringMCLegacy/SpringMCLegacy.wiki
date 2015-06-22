@@ -615,7 +615,7 @@ Max Speed: 90 kph
 Armor: 3 tons Ferro-Fibrous  
 Weapons: 1 x Artemis SRM-6, 1 x SSRM-2, 1 x Medium Beam Laser  
 Cost: 5,570 C-Bills  
-*The Commando is the Alliance's most widely-used Light-class Mech. Though not particularly fast and rather weakly armoured, the Commando's powerful SRM-based armament, enhanced by Artemis for increased accuracy, makes it more than a match for other Mechs of its caliber such as the Javelin.*
+*The Commando is the Alliance's most widely-used Light Mech. Though not particularly fast and very lightly armoured (more like a Scout than a combat Skirmisher), the Commando's heavy armament places it on par with other similar Mechs like the Javelin, Kabuto and Cossack.*
 
 ### **Battle Hawk BH-K305**  
 *Light Brawler*  
@@ -692,6 +692,121 @@ Armor: 4 tons Ferro-Fibrous
 Weapons: 1 x Gauss Rifle  
 Cost: 9,530 C-Bills  
 *Lightly armoured and with zero short-range weapons, this Hollander variant - the original - is the penultimate example of a Sniper Mech. Inspired by the Guass-armed variant of the Clan Kit Fox, the Lyrans attempted to create a Light-class platform for their beloved Gauss rifle. Though an excellent Sniper, the Hollander clearly lacks any way to defend itself against fast skirmishers, and will require a good amount of luck to survive an encounter with an enemy Scout.*
+
+### **Sentinel STN-3L**  
+*Medium Striker*  
+Weight: 40 tons  
+Max Speed: 90 kph  
+Armor: 5.5 tons Standard  
+Weapons: 1 x UAC/5, 1 x SSRM-2, 1 x SBL  
+Cost: 7,170 C-Bills  
+*A Light Mech hunter, the Sentinel is a common design seen throughout the Inner Sphere. It is cheap and relatively fast. The Lyran variant differs from other versions by using a SSRM-2 instead of the SRM-2 on other variants.*
+
+### **Chimera CMA-1S**  
+*Medium Skirmisher*  
+Weight: 40 tons  
+Max Speed: 90 kph  
+Armor: 7 tons Standard  
+Weapons: 1 x ER Large Beam Laser, 1 x MRM-20, 1 x ER Medium Beam Laser, 1 x Machinegun  
+Equipment: Jump Jets (6)  
+Cost: 11,730 C-Bills  
+*A joint Davion-Kuritan-Steiner design, the Chimera is a good mobile Medium, well-armoured for its size and packing a varied loadout.*
+
+### **Hollander II BZK-F5**  
+*Medium Sniper*  
+Weight: 45 tons   
+Max Speed: 80 kph  
+Armor: 6 tons Standard  
+Weapons: 1 x Gauss Rifle, 1 x SSRM-2, 1 x Medium Beam Laser  
+Cost: 12,140 C-Bills  
+*Lyran designers unsatisfied with the Light-class Hollander redesigned it, increasing its weight by 10 tons. This allows it to fit a larger, faster engine, more armour, and some secondary weapons to help it defend against any enemies that get too close.*
+
+### **Hollander II BZK-F7**  
+*Medium Sniper*  
+Weight: 45 tons  
+Max Speed: 80 kph  
+Armor: 5.5 tons Ferro-Fibrous  
+Weapons: 1 x Heavy Gauss Rifle  
+Cost: 11,920 C-Bills  
+*A variant more in-line with the original Hollander, this variant once again disregards secondary weapons to fit a single, massive Heavy Gauss Rifle, making it an excellent Sniper.*
+
+### **Trebuchet TBT-5S**  
+*Medium Brawler*  
+Weight: 50 tons  
+Max Speed: 80 kph  
+Armor: 7.5 tons Standard  
+Weapons: 2 x SRM-6, 3 x Medium Beam Laser  
+Cost: 9,840 C-Bills   
+*The -5S variant of the Trebuchet (and the only variant the Lyrans use) is a close-range brawler, decently armoured and fast.*
+
+### **Starslayer STY-3C**  
+*Medium Striker*  
+Weight: 50 tons  
+Max Speed: 80 kph  
+Armor: 9.5 tons Ferro-Fibrous  
+Weapons: 2 x Large Beam Laser, 2 x Medium Beam Laser, 1 x SRM-4, 1 x Small Beam Laser  
+Equipment: Jump Jets (5)  
+Cost: 15,080 C-Bills  
+*Very well armoured and quite fast, the Starslayer is a typical medium-range Striker, though much of its armament is close-ranged, allowing it to double as a Brawler.*
+
+### **Uziel UZL-2S**  
+*Medium Sniper*  
+Weight: 50 tons  
+Max Speed: 90 kph  
+Armor: 8 tons Standard  
+Weapons: 2 x PPC, 1 x SRM-6, 2 x Machinegun  
+Equipment: Jump Jets (6), Beagle Active Probe  
+Cost: 13,520 C-Bills  
+*Fast and mobile, this Uziel variant is a decent Sniper, while still able to adequately defend itself against any targets that get under the minimum range of its PPCs.*
+
+### **Uziel UZL-3S**  
+*Medium Skirmisher*  
+Weight: 50 tons  
+Max Speed: 90 kph  
+Armor: 8 tons Standard  
+Weapons: 1 x AC/2, 1 x Large Pulse Laser, 1 x SRM-6, 1 x ER Medium Beam Laser, 2 x ER Small Beam Laser  
+Equipment: Jump Jets (6)  
+Cost: 11,890 C-Bills  
+*A more short-ranged take on the Uziel, its speed and mobility make it a great Skirmisher, while still able to harass targets at long range with its AC/2.*
+
+### **Enfield END-6Q**  
+*Medium Brawler*  
+Weight: 50 tons  
+Max Speed: 80 kph  
+Armor: 11 tons Standard  
+Weapons: 1 x LBX-10, 1 x Large Pulse Laser, 2 x Medium Beam Laser, 1 x Small Beam Laser  
+Cost: 12,480 C-Bills  
+*A popular Lyran Mech, the Enfield is an excellent close-range Brawler thanks to its combination of heavy armour, speed and heavy armament.*
+
+### **Hunchback HBK-5S**  
+*Medium Brawler*  
+Weight: 50 tons  
+Max Speed: 60 kph  
+Armor: 11 tons Standard  
+Weapons: 1 x LBX-20, 2 x Medium Pulse Laser, 1 x Small Beam Laser  
+Equipment: Jump Jets (4)
+Cost: 13,500 C-Bills  
+*The Lyrans field an upgraded Hunchback, trading the AC/20 for an LBX-20, along with Medium Pulse Lasers, an extra ton of armour, and jumpjets. It is by and large more advanced than the -4G common among other states, but more expensive.*
+
+### **Bushwacker BSW-X1**  
+*Medium Striker*  
+Weight: 55 tons  
+Max Speed: 80 kph  
+Armor: 9 tons Ferro-Fibrous  
+Weapons: 1 x AC/10, 1 x ER Large Beam Laser, 2 x LRM-5, 2 x Machinegun  
+Cost: 12,230 C-Bills  
+*A very decent mid-range Striker able to go toe-to-toe with any Medium, and even some Heavy-class Mechs.*
+
+### **Bushwacker BSW-S2**  
+*Medium Brawler*  
+Weight: 55 tons  
+Max Speed: 80 kph  
+Armor: 9 tons Ferro-Fibrous  
+Weapons: 1 x LBX-10, 1 x ER Large Beam Laser, 2 x SRM-4  
+Cost: 12,930 C-Bills  
+*Though it keeps the ER Large Laser, all other long-range weapons were replaced with more powerful short-ranged armaments that turn this variant into an excellent Brawler.*
+
+
 
 ___
 

@@ -4,7 +4,7 @@
 
 I have no idea how to build Wikis, but hopefully this will be a useful place to find information about the MechCommander: Legacy project for Spring RTS. 
 
-What is MechCommander Legacy? It is a small hobbyist project by Craig "Flozi" Lawrence and Aidan "Zverofaust" Stewart with the goal of creating a little RTS game heavily inspired by Microsoft's MechCommander and Mechwarrior video game series, and the tabletop game BattleTech, created by FASA Corporation in 1984 and currently owned by Topps. Our RTS is totally free, we have never and will never ask anything for it; it is simply a labour of love to create (what we hope is) a cool RTS based in the Battletech Universe.
+What is MechCommander Legacy? It is a small hobbyist project by Craig "Flozi" Lawrence and Aidan "Zverofaust" Stewart with the goal of creating a little RTS game heavily inspired by Microsoft's MechCommander and Mechwarrior video game series, and the tabletop game BattleTech, created by FASA Corporation in 1984 and currently owned by Topps. Our RTS is totally free, we have never and will never ask anything for it; it is simply a labour of love to create (what we hope is) a cool RTS based in the Battletech Universe. We've also been inspired by the Mechwarrior series of games, obviously, as well as the Mechwarrior: Living Legends mod for Crysis. and to a lesser degree Mechwarrior Online.
 
 Our project runs on the SpringRTS engine,  
 a very versatile, free and slightly dated  

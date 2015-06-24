@@ -13,6 +13,7 @@ the early 2000s to create a 3D version of
 Total Annihilation. You can find more  
 information at www.SpringRTS.com
 
+To get in touch with us or keep tabs on development, see our [section of the SpringRTS forums here](https://springrts.com/phpbb/viewforum.php?f=70).
 Without further adieu, here are some pages  
 you may find useful:
 

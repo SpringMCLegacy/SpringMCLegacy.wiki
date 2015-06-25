@@ -4,7 +4,7 @@ My overriding goal is to get rid of the legacy TA command panel and replace it w
 
 Here is a mockup I drew up that will eradicate most if not all legacy command panel functions and integrate them into the Unit Card, at least as far as Units are concerned:
 
-![Hello](http://i.imgur.com/bhDLAa0.jpg)  
+![Hello](http://i.imgur.com/iMEnjDW.jpg)  
 *Right-click to view image in new tab*
 
 To start with, the height of the Unit Card needs to increase slightly in order to accommodate the new Command and Ability buttons.
@@ -65,7 +65,9 @@ I like the mouseover highlight effect on this, but we need a selection highlight
 
 Also, please make the unitname text there smaller!
 
+### General Attributes/Info
 
+A place to put a Mech's tonnage, armour type and amount, and speed. 
 
 ### Additional things not covered in the mockup
 

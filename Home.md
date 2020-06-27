@@ -14,8 +14,7 @@ Our project runs on the SpringRTS engine, a very versatile, free and slightly da
 
 To get in touch with us or keep tabs on development, see our [section of the SpringRTS forums here](https://springrts.com/phpbb/viewforum.php?f=70).
 
-Without further ado, here are some pages  
-you may find useful:
+Without further ado, here are some pages you may find useful:
 
 
 ## [[Gameplay|Gameplay]]

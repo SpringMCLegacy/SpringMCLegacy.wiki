@@ -4,7 +4,7 @@ I have no idea how to build Wikis, but hopefully this will be a useful place to 
 
 **DEVELOPMENT/PLAYABILITY STATUS PREAMBLE**
 
-A few people have been asking lately if they can get their hands on MCL due to the amount of unexpected "attention" a recent gameplay video garnered. While development of the game is open source and anyone can access and play it, development and playtesting is *entirely internal*, and requires downloading several other Spring-related programs that are not yet integrated, even partially. This includes experimental development versions of the Spring Engine and a 3rd party Multiplayer Lobby program, and having viable gameplay scripts. As such, I **highly suggest** that you don't even try getting this to work. It simply isn't ready. Just wait, be patient, and we will have a proper, working release for the public.
+This work is heavily, heavily in progress, and is knee-deep in the SpringRTS development community, a cult-like walled compound of backwards indy game developers. If you are not from the Spring community, trying to play this game in its current state will be like trying to crack an alien language.
 
 ### Welcome to the Mechcommander: Legacy Wiki!
 
@@ -21,6 +21,8 @@ you may find useful:
 ## [[Gameplay|Gameplay]]
 
 Mechanics/Systems:
+
+* [[Getting Started]] (Start here!)
 
 * [[Dropzone/Dropship & Mech Purchasing|Gameplay#dropzones-mech-purchasing--economy]] (How the Economy works, how to buy Mechs, etc)
 

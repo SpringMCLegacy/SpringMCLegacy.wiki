@@ -4,9 +4,19 @@ There are literally hundreds of different designs and variants of Mechs in the B
 
 ## Common Attributes
 
+### The Unit Card
+
+![](https://i.imgur.com/B2eDBKK.png)
+
+When selected, a Mech's infocard will show some basic relevant info, such as the weapons it carries, it's heat levels, jumpjet charge and XP bar, as well as it's ammunition levels. This infocard is interactive - clicking on a weapon will toggle it on and off for that Mech. 
+
 ### Basic Design
 
 Despite their differences, every Mech follows the same basic design philosophy. They are roughly humanoid-shaped, bipedal (two legged) walking machines, with a rotating upper torso and often fully-jointed arms, though some Mechs just have little weapon pods or launchers attached to their shoulders. Weapons are always mounted either on the arms or on the torso, and a Mechs primary method of locomotion is walking. 
+
+![](https://i.imgur.com/Uaa76zJ.png)
+
+_The simple ingame infographic showing a Mech's standard components._
 
 ### Components
 

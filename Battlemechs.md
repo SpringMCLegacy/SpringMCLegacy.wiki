@@ -2,7 +2,7 @@ Battlemechs are (mostly) bipedal war machines, a cross between a tank and a figh
 
 There are literally hundreds of different designs and variants of Mechs in the Battletech universe, and our game contains dozens of them (and plans to have over 100). Their designs encompass hundreds of years of development in the art of warfare by a plethora of different militaries over a vast galaxy-spanning society. It is perhaps easier to learn the various general aspects of Mechs - their capabilities, attributes and weapons - than it is to learn each individual mech. 
 
-###Common Attributes
+### Common Attributes
 
 ## Basic Design
 

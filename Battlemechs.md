@@ -16,7 +16,7 @@ Despite their differences, every Mech follows the same basic design philosophy. 
 
 ![](https://i.imgur.com/Uaa76zJ.png)
 
-_The simple ingame infographic showing a Mech's standard components._
+_The simple ingame infographic showing a Mech's standard components. This graphic is dynamic; components will gradually turn yellow and then red as they become damaged, and completely black when they're destroyed._
 
 ### Components
 

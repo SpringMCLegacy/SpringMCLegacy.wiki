@@ -2,31 +2,31 @@ Battlemechs are (mostly) bipedal war machines, a cross between a tank and a figh
 
 There are literally hundreds of different designs and variants of Mechs in the Battletech universe, and our game contains dozens of them (and plans to have over 100). Their designs encompass hundreds of years of development in the art of warfare by a plethora of different militaries over a vast galaxy-spanning society. It is perhaps easier to learn the various general aspects of Mechs - their capabilities, attributes and weapons - than it is to learn each individual mech. 
 
-### Common Attributes
+## Common Attributes
 
-## Basic Design
+### Basic Design
 
 Despite their differences, every Mech follows the same basic design philosophy. They are roughly humanoid-shaped, bipedal (two legged) walking machines, with a rotating upper torso and often fully-jointed arms, though some Mechs just have little weapon pods or launchers attached to their shoulders. Weapons are always mounted either on the arms or on the torso, and a Mechs primary method of locomotion is walking. 
 
-## Components
+### Components
 
 Every Mech is made up of 5 components: a torso, where the pilot, engine and "brain" are housed, along with two arms and two legs. Weapons are almost always located either in the torso or in the arms, while jumpjets are located in the legs. Each of these 5 components can be individually damaged and destroyed, with varying effects. A destroyed leg will halve a Mechs movement speed; two will cripple it. Destroyed arms will also destroy any weapons housed in them. And destroying the torso outright kills the Mech - arms and legs are useless without a body. Mechs will always fire weapons at the torso of an enemy Mech, but inaccuracy and the angle of the target will cause shots to hit other components.
 
-## Armour
+### Armour
 
 Mech chassis are covered with lightweight, ablative armour. The amount of armour a Mech has, and its Weight, are used to determine the Mech's health/hitpoints.
 
-## C-Bills
+### C-Bills
 
 The basic currency of the Battletech universe, every Mech costs C-Bills. See [[Economy]] for more details.
 
-## Weight Class
+### Weight Class
 
 Mechs are divided into 4 weight classes depending on their weight (in tons). Light Mechs (1-25 tons), Medium Mechs (30-55 tons), Heavy Mechs (60-75 tons) and Assault Mechs (80-100 tons). In general, the heavier a Mech is, the more weapons and armour it will have. On the flipside, as they get heavier, they get slower. 
 
 Weight Classes, and Mech Tonnage, is an important meta aspect of the game; during battle your initial Dropship, the Leopard, will only be able to deploy Light and Medium Mechs weighing up to 55 tons. You will also have a Tonnage limit of Mechs you can have, which increases as you upgrade your Dropship. 
 
-## Weaponry
+### Weaponry
 
 Weapons are divided into three basic categories: Energy Weapons, Ballistic Weapons, and Missile Weapons.
 
@@ -38,13 +38,13 @@ Weapons are divided into three basic categories: Energy Weapons, Ballistic Weapo
 
 Overall, these three types of Weapon have a rock-paper-scissors flavour to them. Energy Weapons don't require ammo, so Mechs won't have to return to reload their ammunition, but they do generate a lot of heat which needs to be managed. Ballistic weapons generate little heat, but can't sustain their damage output for too long before their ammo runs out and they have to return to rearm. Missile Weapons are more broad, as they rely on ammunition and generate some heat, and perform different functions depending on what type of missile it is. 
 
-## Heat Sinks
+### Heat Sinks
 
 Mechs generate a lot of heat with everything they do - moving, firing weapons, jumping, etc. In order to manage this heat buildup, Mechs are equipped with internal Heat Sinks (actually heat pumps) that dissipate heat via a liquid cooling system to be radiated safely. Every Mech has *some* heat sinks, but some have more than others - Mechs with lots of energy weapons tend to have more to compensate.
 
 Your Mechs' heat levels can be seen in their Unit Card. Every time a Mech does anything, it generates heat. Weapons fire generates the most, but actions like jumping, sprinting and moving also generate some. At the same time, your Mech is constantly dissipating heat at a sustained rate, but often Mechs will generate heat faster than they can dissipate it. Trying to operate effectively while keeping heat to a minimum is called "Heat Management". When a Mech starts to get too hot and approaches its "Heat Threshold", ie the maximum amount of heat it can generate before bad things start to happen, it will begin automatically slowing down its fire rate to compensate. If it reaches its maximum threshold it will enter into emergency shutdown to prevent its internals from melting. This leaves it immobile and vulnerable for a short period of time. 
 
-## Special Equipment
+### Special Equipment
 
 Beyond their basic shape, Mechs can also have special equipment incorporated into their design. This equipment will either unlock a special active ability that players can control or trigger, or a passive ability that is always in effect. This equipment includes:
 
@@ -57,12 +57,12 @@ Beyond their basic shape, Mechs can also have special equipment incorporated int
 * Coolant Flush is a piece of equipment that allows a Mech to flush out its superheated liquid cooling to instantly lower its heat, but can only be done a couple of times in emergency situations.
 * Beagle Active Probe (BAP!) is an advanced radar system that can detect ECM (but not the units being hidden inside it) and stealthy Mechs. 
 
-## Upgrades
+### Upgrades
 
 Mechs can have Upgrades permanently install in order to increase their performance. There are a wide variety of Upgrades, allowing you a bit of customization to focus your Mech for a specific role beyond their default capabilities. Upgrades can improve some physical aspect of your Mech, such as increasing its jump range or running speed. Or they can improve an attribute of equipment, like increasing sensor range. Or they can add a whole new ability, like Coolant Flush. 
 
 Mechs will need to be in a Mechbay or your DropShip to install Upgrades. Upgrades will require Salvage currency, not C-Bills, to install.
 
-## Omnitech Customization
+### Omnitech Customization
 
 Certain Mechs, known as Omnimechs, are even more advanced than regular Mechs in that they were designed to be able to quickly refit - swap out weapons and equipment - to adapt to different circumstances. Unlike normal Mechs, which can install permanent upgrades but not actually change their loadouts, Omnimechs can use Salvage to swap to different configurations of the same model. So, for example, a Mad Cat Prime could swap to a Mad Cat A, without needing to sell the whole Mech and buy a new one. Like Upgrades, swapping Omni configurations requires loading the Mech into a Mechbay or your Dropship.

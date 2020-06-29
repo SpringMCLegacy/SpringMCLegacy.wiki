@@ -25,13 +25,16 @@ Once an order for new Mechs is finalized your Dropship will enter the battlefiel
 
 Around the map (if it is one of our supported maps) you will see Beacons dropped from orbit before the battle, signifying strategically important locations your forces need to secure. All you need to do to claim control over a beacon is send a Mech to stand inside its control radius for a few seconds. Once it's secured it will change from white (or the colour of an enemy player if it was already secured) to your team colour. You'll also see three Upgrade spots appear around the outside of the capture area; these are spots you can have Outposts brought down on. Select each spot to see the available Outpost options available. Like Mechs, Outposts cost C-Bills, so you'll have to decide whether buying another Mech or planting an Outpost to secure a beacon is more advantageous.
 
-## AI-controlled Vehicles, aka Mobs, Creeps, etc
+## AI-controlled Vehicles, aka Mobs, Creeps, Minions etc
+
+![](https://d1mt9jmphk9kik.cloudfront.net/teamdignitas/image1523661309.png)
+_A wave of AI minions from League of Legends, an inspiration for MCL's vehicle mechanics_
 
 While you may only control a handful of advanced Mechs, there will still be other units on the battlefield. These will appear in the form of AI-controlled vehicles that travel around the map, fight enemies, secure flags and act as fodder for players to farm for C-Bills and Salvage. Vehicles will spawn automatically from Beacons; uncaptured, neutral beacons will spawn neutral AI hostile to everyone, but once a beacon is captured it will spawn units friendly to the team that owns the beacon.
 
-AI spawns will start out as smaller, lighter vehicles, but over the course of the game will gradually start spawning bigger units that can rival most of your Mechs. Generally, though, Mechs are far superior to vehicles and while some may pose a threat, most will be a nuisance. 
+AI vehicle spawns will randomly roam the map, totally outside the control of the player. They have limited vision but some can carry some pretty nasty weaponry. Spawns will start out as lighter vehicles, but heavier vehicles will gradually appear as the battle progresses.
 
-A large part of your C-Bill income will be from farming these AI, doing damage and thus earning bonus money.
+The primary goal for this mechanic is twofold. First, they serve as an easy income source for players to farm. Second, the intention is for players to feel supremely powerful as their demigod avatars carve swathes of destruction through armies of insignificant peons.
 
 ## Battlemechs
 

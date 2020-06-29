@@ -12,6 +12,9 @@ The second (and currently unimplemented) currency is Salvage. Salvage can be har
 
 ## The Dropship
 
+![](https://cdn.slashgear.com/wp-content/uploads/2016/12/img5.jpg)
+_A DropShip descends into battle as imagined in PGI's new Mechwarrior 5: Mercenaries_
+
 When the game starts you will have a Landing Zone start location. This is where your DropShip will land and begin unloading your units. It is a "unit" in that it can be selected, and when the game starts, it will be auto-selected for you. Here a "Build Menu" pops up which will allow you to order Mechs. At first, you won't have all Mechs available to purchase, as most will be too expensive for your starting C-Bills. Once you've made your selection and queued the Mechs you want to purchase (at game start this will probably be a single Mech), hit the "Order" button to finalize the order.
 
 Once an order for new Mechs is finalized your Dropship will enter the battlefield from orbit, landing at your Landing Zone and unloading your Mechs. Future Mech orders will see the Dropship blast off back into Orbit to pick up more Mechs before returning, but until then it will remain on the battlefield as a base of operations and defensive strongpoint. Careful, though, as the Dropship **can** be destroyed, and losing your Dropship automatically loses you the game.
@@ -29,6 +32,9 @@ AI spawns will start out as smaller, lighter vehicles, but over the course of th
 A large part of your C-Bill income will be from farming these AI, doing damage and thus earning bonus money.
 
 ## Battlemechs
+
+![](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/47984ace-085c-458b-a9ca-634309c9025d/d65cj80-ddc5113b-2a00-4cab-b192-9522f23c6c3a.jpg/v1/fill/w_1600,h_1132,q_75,strp/mech_silhouette_by_kitlightning_d65cj80-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOiIsImlzcyI6InVybjphcHA6Iiwib2JqIjpbW3sicGF0aCI6IlwvZlwvNDc5ODRhY2UtMDg1Yy00NThiLWE5Y2EtNjM0MzA5YzkwMjVkXC9kNjVjajgwLWRkYzUxMTNiLTJhMDAtNGNhYi1iMTkyLTk1MjJmMjNjNmMzYS5qcGciLCJoZWlnaHQiOiI8PTExMzIiLCJ3aWR0aCI6Ijw9MTYwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS53YXRlcm1hcmsiXSwid21rIjp7InBhdGgiOiJcL3dtXC80Nzk4NGFjZS0wODVjLTQ1OGItYTljYS02MzQzMDljOTAyNWRcL2tpdGxpZ2h0bmluZy00LnBuZyIsIm9wYWNpdHkiOjk1LCJwcm9wb3J0aW9ucyI6MC40NSwiZ3Jhdml0eSI6ImNlbnRlciJ9fQ.lYZ0Vv2Tt5e3dIpKDWmx92WZjulHzYGJZ_1finUDwE8)
+_Battlemech profiles © KitLightning on DeviantArt_
 
 The units you control are Battlemechs, advanced bipedal warmachines armed with an array of weapons piloted by a single individual. The weapons a Mech has can be seen in their Unit Card when it is selected. Every Mech is different, and their quirks, strengths, weaknesses and abilities are too dizzying to go into here, but we'll try to make a comprehensive wiki entry for them. For the time being, the burden will really be on the player to learn each Mech and the weapons they come with.
 

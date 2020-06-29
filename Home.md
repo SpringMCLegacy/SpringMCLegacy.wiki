@@ -22,4 +22,6 @@ Mechanics/Systems:
 
 * [[Battlemechs]]
 
+* [[Weapons]]
+
 * [[Economy]]

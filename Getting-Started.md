@@ -21,7 +21,9 @@ Once an order for new Mechs is finalized your Dropship will enter the battlefiel
 
 ## Beacons
 
-Around the map (if it is one of our supported maps) there will be Beacons, dropped from orbit before the battle to signify strategically important locations you need to secure. All you need to do to capture it is send a Mech to stand inside its radius for a few seconds. Once its secured it will change from white (or the colour of an enemy player) to your team colour. You'll also see three Upgrade spots appear around the outside of the capture area; these are spots you can have Outposts brought down on. Select each spot to see the available Outpost options available. Like Mechs, Outposts cost C-Bills, so you'll have to decide whether buying another Mech or planting an Outpost to secure a beacon is more advantageous.
+![](https://cdn.hswstatic.com/gif/spacecraft-re-entry-4.jpg)
+
+Around the map (if it is one of our supported maps) you will see Beacons dropped from orbit before the battle, signifying strategically important locations your forces need to secure. All you need to do to claim control over a beacon is send a Mech to stand inside its control radius for a few seconds. Once it's secured it will change from white (or the colour of an enemy player if it was already secured) to your team colour. You'll also see three Upgrade spots appear around the outside of the capture area; these are spots you can have Outposts brought down on. Select each spot to see the available Outpost options available. Like Mechs, Outposts cost C-Bills, so you'll have to decide whether buying another Mech or planting an Outpost to secure a beacon is more advantageous.
 
 ## AI-controlled Vehicles, aka Mobs, Creeps, etc
 

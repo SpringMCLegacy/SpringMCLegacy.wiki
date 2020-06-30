@@ -24,6 +24,8 @@ Mechanics/Systems:
 
 * [[Weapons]]
 
+* [[Equipment Upgrades]]
+
 * [[Economy]]
 
-* [[Equipment Upgrades]]
+* [[List of Mechs]]

@@ -108,3 +108,96 @@ A mutually exclusive upgrade to MASC, TSM instead applies an automatic 5% speed 
 **Laser Anti-Missile System (LAMS)**
 
 An upgrade for AMS, this replaces its conventional bullet-firing weapon with a more responsive small laser emitter that is more effective at intercepting missiles.
+
+**Extra Ammunition Storage**
+
+Increases the amount of ammo storage by 10%.
+
+## Factional Weapon & Ammunition Upgrades
+_Each faction has developed specialized ammunition or weapon upgrades as part of their military doctrine. These upgrades only apply to the faction listed. Only ONE upgrade per weapon type may be applied to a Mech; you'll have to choose which aspect of a weapon to upgrade._
+
+### Federated Suns (Autocannons)
+
+**Precision Guided Ammunition (Autocannons)**
+
+Massive accuracy boost but at the cost of the size of the ammunition; it can only carry half as many shots. 
+
+**Caseless Ammunition (Autocannons)**
+
+Doubles the amount of ammunition able to be carried.
+
+**Armour Piercing Ammunition (Autocannons)**
+
+Increased damage of each round (15%), but ammunition stores are reduced by 25% and projectile will lose damage over range.
+
+### Lyran Alliance (Gauss & Heavy Gauss Rifles)
+
+**Adamantium Penetrator (Gauss Rifles)**
+
+Increased damage (25%), but can carry 25% less ammunition.
+
+**Overcharged Capacitors (Gauss Rifles & Heavy Gauss)**
+
+Increased rate of fire (25), but generates substantial heat per shot.
+
+**Propelled Penetrator (Heavy Gauss)**
+
+Does consistent damage at all ranges, but 50% reduction in ammo stores.
+
+### Draconis Combine (PPCs, ERPPCs and MRMs)
+
+**Ionized Plasma (PPCs)**
+
+Applies 50% more heat and 50% longer PPC effect, but also generates 50% more heat per shot.
+
+**Stabilized EM Field (PPCs)**
+
+PPC shot does consistent damage at all ranges, but has 25% slower rate of fire and 25% increased heat generation.
+
+**Quickfiring Capacitors (PPCs)**
+
+PPC fires 25% faster, but deals no heat damage and no PPC effects to targets.
+
+**Ultralight Motors (MRMs)**
+
+Ammunition doubled but range halved.
+
+**Fin-Stabilized Rockets**
+
+Range increased by 50% but ammunition storage halved.
+
+### Free Worlds League (LRMs and Light Gauss)
+
+**Inferno Warheads (LRMs)**
+
+LRMs apply heat damage to targets, but do 25% less damage.
+
+**Fin-Stabilized Missiles (LRMs)**
+
+Range increased by 25% but ammunition storage halved.
+
+**Swarm Warheads (LRMs)**
+
+Each missile fragments into smaller submunitions to saturate the target, doing AOE damage more akin to artillery but less direct damage to actual target.
+
+**Adamantium Penetrator (Light Gauss)**
+
+Increased damage (25%), but can carry 25% less ammunition.
+
+**Overcharged Capacitors (Light Gauss)**
+
+Increased rate of fire (25), but generates substantial heat per shot.
+
+### Capellan Confederation (LRMs)
+
+**Inferno Warheads (LRMs)**
+
+LRMs apply heat damage to targets, but do 25% less damage.
+
+**Fin-Stabilized Missiles (LRMs)**
+
+Range increased by 25% but ammunition storage halved.
+
+**Thunder Warheads (LRMs)**
+
+Hits deal 25% less damage, but missiles that hit the ground will remain as small mines. This gives the Mech the ability to plant minefields by firing entire volleys at the ground.

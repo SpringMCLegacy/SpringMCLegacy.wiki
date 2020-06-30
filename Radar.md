@@ -28,6 +28,10 @@ Vs Stealth Armor: Can not detect at all.
 
 Anything inside ECM is not detected by normal radar. BAP can see that there is ECM (either seeing the field itself or some other way) but will also not see anything inside it on radar.
 
+### Stealth Armour
+
+Like a personal ECM that is undetectable to BAP, so in other words without the field (if the BAP can only see the field and not the Mech). 
+
 ### TAG
 
 TAG will cancel out the effect of being inside a friendly ECM when a unit is hit by it. It doesn't need to apply its own special mechanic that could interfere with other mechanics; it can just make the target 'immune' to friendly ECM effect. 

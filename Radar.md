@@ -1,0 +1,49 @@
+Radar details.
+
+### Standard Radar
+
+1500 range, standard engine radar. Affected by terrain but less than current (more akin to BAP).
+
+Vs RADAR ON: Can detect out to maximum range as a radar blob.
+
+Vs RADAR OFF: Can not detect at all.
+
+Vs ECM: Can not detect at all.
+
+Vs Stealth Armor: Can not detect at all.
+
+### BAP
+
+1500 range.
+
+Vs RADAR ON: Sees as normal.
+
+Vs RADAR OFF: Sees as normal.
+
+Vs ECM: Can see ECM field/effect but not detect Mechs inside.
+
+Vs Stealth Armor: Can not detect at all.
+
+### ECM
+
+Anything inside ECM is not detected by normal radar. BAP can see that there is ECM (either seeing the field itself or some other way) but will also not see anything inside it on radar.
+
+### TAG
+
+TAG will cancel out the effect of being inside a friendly ECM when a unit is hit by it. It doesn't need to apply its own special mechanic that could interfere with other mechanics; it can just make the target 'immune' to friendly ECM effect. 
+
+### Narc
+
+Narc should be cancelled out by ECM. It should be a RPS to TAG; Narc just needs to hit once and broadcasts for awhile no matter where the target goes, but can be neutralized by ECM, while TAG needs to always be being fired on the target but is not affected by ECM. Tradeoffs.
+
+### ECCM
+
+This is something I want to do as an Upgrade but doesn't really affect the above, except that any enemy ECM that gets within your own ECM range (when you have ECCM upgrade) will be neutralized (and also your own ECM will be too).
+
+### Angel ECM
+
+A further upgrade on ECCM, this cancels out the self-neutralizing aspect of ECCM (and also makes you immune to ECCM, but NOT other Angel ECM upgrades. So in linear fashion, Angel > ECCM > ECM). 
+
+### 
+
+I think the key here is consistency. Terrain adds a layer of inconsistency; I'd rather radar ignore terrain entirely than have widespread atypical behaviour. 

@@ -150,9 +150,9 @@ Does consistent damage at all ranges, but 50% reduction in ammo stores.
 
 Applies 50% more heat and 50% longer PPC effect, but also generates 50% more heat per shot.
 
-**Stabilized EM Field (PPCs)**
+**Unstable EM Field (PPCs)**
 
-PPC shot does consistent damage at all ranges, but has 25% slower rate of fire and 25% increased heat generation.
+PPC shot does 25% more damage, but loses damage over range.
 
 **Quickfiring Capacitors (PPCs)**
 

@@ -1,8 +1,8 @@
 There are three basic categories of weapons in MCL - Energy, Ballistic, and Missile. Each category has it's own subcategories. It can get quite complicated, but generally it's all about trading off certain aspects for certain gains. Energy weapons don't need to worry about ammo but generate a lot of heat that a Mech needs to manage. Ballistic weapons generate very little heat but always have to worry about their ammo stores, and so on. 
 
-## [[Energy Weapons|weapons#energy-weapons]] 
-## [[Ballistic Weapons|weapons#ballistic-weapons]] 
-## [[Missile Weapons|weapons#missile-weapons]] 
+### [[Energy Weapons|weapons#energy-weapons]] 
+### [[Ballistic Weapons|weapons#ballistic-weapons]] 
+### [[Missile Weapons|weapons#missile-weapons]] 
 
 ### Weapon Upgrades
 

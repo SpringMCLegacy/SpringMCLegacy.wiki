@@ -4,7 +4,7 @@ Upgrades are permanent; once they are attached they can not be removed and will 
 
 A handful of Upgrades are only available to certain factions. These mostly pertain to Weapon Upgrades, as each Inner Sphere faction has developed unique weapon specializations due to their military doctrines.
 
-[[List of Standard Upgrades|Upgrades-and-omnimechs#List-of-upgrades]] 
+## [[List of Standard Upgrades|Upgrades-and-omnimechs#List-of-upgrades]] 
 * [[Coolant Reservoirs|Upgrades-and-omnimechs#coolant-reservoirs]] 
 * [[Narc Ion Batteries|Upgrades-and-omnimechs#narcion-batteries]] 
 * [[Sensor Strength Module|Upgrades-and-omnimechs#sensor-strength-module]] 
@@ -18,7 +18,7 @@ A handful of Upgrades are only available to certain factions. These mostly perta
 * [[Reactive Leg Splints|Upgrades-and-omnimechs#reactive-leg-splints]] 
 * [[Endo-Steel Reinforcement|Upgrades-and-omnimechs#endo-steel-reinforcement]] 
 
-[[List of Weapon Upgrades|Upgrades-and-omnimechs#List-of-weapon-upgrades]] 
+## [[List of Weapon Upgrades|Upgrades-and-omnimechs#List-of-weapon-upgrades]] 
 
 **[[Federated Suns|Upgrades-and-omnimechs#endo-steel-reinforcement]]** 
 

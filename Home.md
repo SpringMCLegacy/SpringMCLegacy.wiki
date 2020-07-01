@@ -26,7 +26,7 @@ Mechanics/Systems:
 
 * [[Special Equipment]]
 
-* [[Upgrades]]
+* [[Upgrades and Omnimechs]]
 
 * [[Economy]]
 

@@ -28,9 +28,7 @@ Energy Weapons are weapons that utilize a Mech's internal power systems to gener
 
 ### Particle Projector Cannons (PPC)
 > PPCs fire a mass of charged particles at a target, that both deals damage and applies heat to the target. This makes them a useful counter to Mechs with large amounts of energy weapons, as the heat imparted on the target by the PPC can send a Mech that already runs hot into a shutdown, or even a meltdown.
-
 > PPCs generate a lot of heat themselves however, and the damage they will deal will actually decrease over range as the mass of particles sheds energy as it travels through the air towards a target.
-
 > There are Extended Range variants of the PPC, as well as a Heavy and Snub-Nose variant. The Heavy variant deals more damage, while the Snub-Nose has less range but deals a constant amount of damage instead of it trailing off.
 
 ### Flamers

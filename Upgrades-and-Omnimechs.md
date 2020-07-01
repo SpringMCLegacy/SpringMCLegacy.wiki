@@ -20,7 +20,34 @@ A handful of Upgrades are only available to certain factions. These mostly perta
 
 ## [[List of Weapon Upgrades|Upgrades-and-omnimechs#List-of-weapon-upgrades]] 
 
-### **[[Federated Suns|Upgrades-and-omnimechs#endo-steel-reinforcement]]** 
+### **[[Federated Suns|Upgrades-and-omnimechs#federated-suns]]** 
+* [[Precision Ammunition|Upgrades-and-omnimechs#precision-ammunition]]
+* [[Armour-Piercing Ammunition|Upgrades-and-omnimechs#armour-piercing-ammunition]]
+* [[Caseless Ammunition|Upgrades-and-omnimechs#caseless-ammunition]]
+
+### **[[Lyran Alliance|Upgrades-and-omnimechs#lyran-alliance]]** 
+* [[Quickcharging Capacitors|Upgrades-and-omnimechs#quickcharging-capacitors]]
+* [[Fin-Stabilized Ammunition|Upgrades-and-omnimechs#fin-stabilized-ammunition]]
+* [[SABOT Ammunition|Upgrades-and-omnimechs#sabot-ammunition]]
+ 
+### **[[Draconis Combine|Upgrades-and-omnimechs#draconis-combine]]** 
+* [[Charged Ionization Field|Upgrades-and-omnimechs#charged-ionization-field]]
+* [[Unstable Containment Field|Upgrades-and-omnimechs#unstable-containment-field]]
+* [[Deactivated Safeties|Upgrades-and-omnimechs#deactivated-safeties]]
+* [[Lightweight Warheads|Upgrades-and-omnimechs#lightweight-warheads]]
+* [[Heavy Warheads|Upgrades-and-omnimechs#heavy warheads]]
+
+### **[[Free Worlds League|Upgrades-and-omnimechs#free-worlds-league]]** 
+* [[Quickcharging Capacitors|Upgrades-and-omnimechs#quickcharging-capacitors-1]]
+* [[Fin-Stabilized Ammunition|Upgrades-and-omnimechs#fin-stabilized-ammunition-1]]
+* [[Extended Range Missiles|Upgrades-and-omnimechs#extended-range-missiles]]
+* [[Inferno Warheads|Upgrades-and-omnimechs#inferno-warheads]]
+* [[Swarm Warheads|Upgrades-and-omnimechs#swarm-warheads]]
+
+### **[[Capellan Confederation|Upgrades-and-omnimechs#capellan-confederation]]** 
+* [[Extended Range Missiles|Upgrades-and-omnimechs#extended-range-missiles-1]]
+* [[Inferno Warheads|Upgrades-and-omnimechs#inferno-warheads-1]]
+* [[Thunder Warheads|Upgrades-and-omnimechs#thunder-warheads]]
 
 ## Omnimechs and 'Omnitech'
 

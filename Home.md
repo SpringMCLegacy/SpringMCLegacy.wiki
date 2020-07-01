@@ -24,7 +24,9 @@ Mechanics/Systems:
 
 * [[Weapons]]
 
-* [[Equipment Upgrades]]
+* [[Special Equipment]]
+
+* [[Upgrades]]
 
 * [[Economy]]
 

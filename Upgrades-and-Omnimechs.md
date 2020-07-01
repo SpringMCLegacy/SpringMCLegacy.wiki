@@ -5,6 +5,19 @@ Upgrades are permanent; once they are attached they can not be removed and will 
 A handful of Upgrades are only available to certain factions. These mostly pertain to Weapon Upgrades, as each Inner Sphere faction has developed unique weapon specializations due to their military doctrines.
 
 [[List of Standard Upgrades|Upgrades-and-omnimechs#List-of-upgrades]] 
+* [[Coolant Reservoirs|Upgrades-and-omnimechs#coolant-reservoirs]] 
+* [[Narc Ion Batteries|Upgrades-and-omnimechs#narcion-batteries]] 
+* [[Sensor Strength Module|Upgrades-and-omnimechs#sensor-strength-module]] 
+* [[Jump Jet Efficiency|Upgrades-and-omnimechs#jump-jet-efficiency]] 
+* [[Salvage Collector|Upgrades-and-omnimechs#salvage-collector]] 
+* [[Transparent Aluminum Cockpit Glass|Upgrades-and-omnimechs#transparent-aluminum-cockpit-glass]] 
+* [[Thermic Insulation|Upgrades-and-omnimechs#thermic-insulation]] 
+* [[Electromagnetic Insulation|Upgrades-and-omnimechs#electromagnetic-insulation]] 
+* [[Electronic Counter-Countermeasures (ECCM)|Upgrades-and-omnimechs#electronic-counter-countermeasures-eccm]] 
+* [[Heat Pump Efficiency|Upgrades-and-omnimechs#heat-pump-efficiency]] 
+* [[Reactive Leg Splints|Upgrades-and-omnimechs#reactive-leg-splints]] 
+* [[Endo-Steel Reinforcement|Upgrades-and-omnimechs#endo-steel-reinforcement]] 
+
 [[List of Weapon Upgrades|Upgrades-and-omnimechs#List-of-weapon-upgrades]] 
 
 ## Omnimechs and 'Omnitech'
@@ -43,9 +56,6 @@ In the cases of both Upgrades and Omnimech configuration swaps, Salvage is the c
 
 ### **Electronic Counter-Countermeasures (ECCM)**
 > Gives ECM the ECCM ability, which will neutralize the ECM effect of an enemy mech that enters its field, but also neutralizes its own when this happens.
-
-### **Angel ECM Suite**
-> Draconis Combine only. A further upgrade on ECCM (which you must purchase first) that prevents your ECM from being neutralized when being used as ECCM, and also makes it immune to enemy ECCM. Two Angel ECM upgrades will, however, neutralize each other. 
 
 ### **Heat Pump Efficiency**
 > Increases the rate at which heat is dissipated by 10%.

@@ -9,13 +9,13 @@
 * [[Myomer Accelerated Signal Circuitry|Special-equipment#myomer-accelerated-signal-circuitry-masc]] 
 * [[Triple Strength Myomer|Special-equipment#triple-strength-myomer-tsm]] 
 
-'Special Equipment' refers to machinery or devices installed on Mechs that give it some kind of special ability. Weapons are technically equipment, but that's covered on [[another page|Upgrades and Omnimechs]]. Most equipment gives the Mech a special ability that you need to activate, like Jump Jets allowing a unit to jump or MASC allowing a unit to sprint. Some equipment is more passive and gives the Mech automatic performance boosts, like Active Probes allowing a Mech to detect hidden enemies or Triple Strength Myomer giving the Mech boosted speed when it generates heat.
+'Special Equipment' refers to machinery or devices installed on Mechs that give it some kind of special ability. Weapons are technically equipment, but they are covered on [[another page|Weapons]]. Most equipment gives the Mech a special ability that you need to activate, like Jump Jets allowing a unit to jump or MASC allowing a unit to sprint. Some equipment is more passive and gives the Mech automatic performance boosts, like Active Probes allowing a Mech to detect hidden enemies or Triple Strength Myomer giving the Mech boosted speed when it generates heat.
 
 Ingame, when a Mech has some kind of special equipment, the equipment will be noted in square brackets next to its display name in build menus and when selected.
 
 ## Upgrades
 
-Upgrades can come in the form of enhancements to already existing special equipment, or installation of new modules or devices to enhance a Mech. These are covered on their [[own page|Upgrades]]
+Upgrades can come in the form of enhancements to already existing special equipment, or installation of new modules or devices to enhance a Mech. These are covered on their [[own page|Upgrades and Omnimechs]]
 
 # List of Equipment
 

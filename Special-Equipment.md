@@ -1,6 +1,13 @@
 * [[Radar/Sensors|Special-equipment#radarsensors]] 
 * [[Coolant Flush|Special-equipment#coolant-flush]] 
-* [[ECM|Special-equipment#electronic-countermeasureecm]] 
+* [[Electronic Countermeasures|Special-equipment#electronic-countermeasure-ecm]] 
+* [[Active Probe|Special-equipment#active-probe]] 
+* [[Jump Jets|Special-equipment#jump-jets]] 
+* [[Narc Launcher|Special-equipment#narc-launcher]] 
+* [[TAG Laser|Special-equipment#electronic-countermeasure-ecm]] 
+* [[Anti-Missile System|Special-equipment#anti-missile-system-ams]] 
+* [[Myomer Accelerated Signal Circuitry|Special-equipment#myomer-accelerated-signal-circuitry-masc]] 
+* [[Triple Strength Myomer|Special-equipment#triple-strength-myomer-tsm]] 
 
 'Special Equipment' refers to machinery or devices installed on Mechs that give it some kind of special ability. Weapons are technically equipment, but that's covered on [[another page|Weapons]]. Some equipment gives the Mech a special ability that you need to activate, like Jump Jets allowing a unit to jump or MASC allowing a unit to sprint. Other equipment is more passive and gives the Mech automatic performance boosts, like  Artemis IV making missiles more accurate if the target is in line of sight, or Triple Strength Myomer giving a Mech an automatic speed increase the hotter it gets.
 

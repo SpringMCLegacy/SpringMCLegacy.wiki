@@ -21,20 +21,17 @@ Energy Weapons are weapons that utilize a Mech's internal power systems to gener
 
 
 ### Beam Lasers
-
-Beam Lasers fire a steady beam of laser energy at targets to deal damage, which is applied for the duration of the beam. There are Light (LBL), Medium (MBL) and Large (LBL) Beam Laser types, with each gradually increasing in range and damage output as well as heat generated. Furthermore, each type has advanced 'Extended Range' versions (ie ERLBL is an Extended Range Large Beam Laser). These have more range and generate more heat, but deal the same amount of damage.
+> Beam Lasers fire a steady beam of laser energy at targets to deal damage, which is applied for the duration of the beam. There are Light (LBL), Medium (MBL) and Large (LBL) Beam Laser types, with each gradually increasing in range and damage output as well as heat generated. Furthermore, each type has advanced 'Extended Range' versions (ie ERLBL is an Extended Range Large Beam Laser). These have more range and generate more heat, but deal the same amount of damage.
 
 ### Pulse Lasers
-
-Pulse Lasers fire quick 'machinegun bursts' of high-energy laser energy. They also come in Small, Medium and Large varieties, and are shorter ranged than Beam Lasers, but deal more damage and are more accurate.
+> Pulse Lasers fire quick 'machinegun bursts' of high-energy laser energy. They also come in Small, Medium and Large varieties, and are shorter ranged than Beam Lasers, but deal more damage and are more accurate.
 
 ### Particle Projector Cannons (PPC)
+> PPCs fire a mass of charged particles at a target, that both deals damage and applies heat to the target. This makes them a useful counter to Mechs with large amounts of energy weapons, as the heat imparted on the target by the PPC can send a Mech that already runs hot into a shutdown, or even a meltdown.
 
-PPCs fire a mass of charged particles at a target, that both deals damage and applies heat to the target. This makes them a useful counter to Mechs with large amounts of energy weapons, as the heat imparted on the target by the PPC can send a Mech that already runs hot into a shutdown, or even a meltdown.
+> PPCs generate a lot of heat themselves however, and the damage they will deal will actually decrease over range as the mass of particles sheds energy as it travels through the air towards a target.
 
-PPCs generate a lot of heat themselves however, and the damage they will deal will actually decrease over range as the mass of particles sheds energy as it travels through the air towards a target.
-
-There are Extended Range variants of the PPC, as well as a Heavy and Snub-Nose variant. The Heavy variant deals more damage, while the Snub-Nose has less range but deals a constant amount of damage instead of it trailing off.
+> There are Extended Range variants of the PPC, as well as a Heavy and Snub-Nose variant. The Heavy variant deals more damage, while the Snub-Nose has less range but deals a constant amount of damage instead of it trailing off.
 
 ### Flamers
 

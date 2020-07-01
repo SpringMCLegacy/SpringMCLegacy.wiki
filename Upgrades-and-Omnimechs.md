@@ -20,7 +20,7 @@ A handful of Upgrades are only available to certain factions. These mostly perta
 
 ## [[List of Weapon Upgrades|Upgrades-and-omnimechs#List-of-weapon-upgrades]] 
 
-**[[Federated Suns|Upgrades-and-omnimechs#endo-steel-reinforcement]]** 
+### **[[Federated Suns|Upgrades-and-omnimechs#endo-steel-reinforcement]]** 
 
 ## Omnimechs and 'Omnitech'
 

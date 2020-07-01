@@ -113,7 +113,7 @@ Compared to Energy and Ballistic Weapons, there are a dizzying amount of missile
 > A relatively rare and "recent" weapon (in the Battletech universe), MMLs are launchers able to fire either SRMs or LRMs. They are basically a copy (in spirit) of the ATM. 
 
 ### Arrow IV Artillery Missile
-> The Arrow IV is a huge artillery missile, easily capable of knocking out a smaller Mech in just one or two hits. However, under normal circumstances they are unguided and relatively inaccurate, relying on a large explosion to deal damage with a near hit. However, they can lock onto a target being marked with a TAG Laser, giving them homing capability. They are also relatively easy to intercept by Anti-Missile Systems due to their huge size.
+> The Arrow IV is a huge artillery missile, easily capable of knocking out a smaller Mech in just one or two hits. However, under normal circumstances they are unguided and relatively inaccurate, relying on a large explosion to deal damage with a near hit. Using a Mech with a TAG Laser changes this, as Arrow IVs can home in on targets marked with a TAG laser, making them devastating when supported by a spotter.
 
 ### Narc Launcher
-> Though not technically a damage-dealing weapon, Narc Launchers fire a missile that plants a homing beacon on struck targets. See the [[Special Equipment page for more information|Special-Equipment#narc-launcher]].
+> Though not technically a damage-dealing weapon, Narc Launchers fire a missile that plants a homing beacon on struck targets. See the [[Special Equipment page|Special-Equipment#narc-launcher]] for more information.

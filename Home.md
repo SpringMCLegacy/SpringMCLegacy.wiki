@@ -12,7 +12,7 @@ This is a small hobby project by Flozi and Zverofaust to create an enjoyable RTS
 
 Here is some information you may find useful:
 
-## [[Gameplay]]
+## Directory
 
 Mechanics/Systems:
 

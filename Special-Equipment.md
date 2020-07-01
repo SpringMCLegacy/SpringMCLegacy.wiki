@@ -11,6 +11,8 @@
 
 'Special Equipment' refers to machinery or devices installed on Mechs that give it some kind of special ability. Weapons are technically equipment, but that's covered on [[another page|Weapons]]. Some equipment gives the Mech a special ability that you need to activate, like Jump Jets allowing a unit to jump or MASC allowing a unit to sprint. Other equipment is more passive and gives the Mech automatic performance boosts, like  Artemis IV making missiles more accurate if the target is in line of sight, or Triple Strength Myomer giving a Mech an automatic speed increase the hotter it gets.
 
+When a Mech has some kind of special equipment, the equipment will be noted in square brackets next to its display name in build menus and when selected.
+
 ## Upgrades
 
 Upgrades can come in the form of enhancements to already existing special equipment, or installation of new modules or devices to enhance a Mech. These are covered on their [[own page|Upgrades]]

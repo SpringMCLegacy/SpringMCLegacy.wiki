@@ -30,6 +30,8 @@ Mechanics/Systems:
 
 * [[Upgrades and Omnimechs]]
 
+* [[Pilot Perks]]
+
 * [[Economy]]
 
 * [[List of Mechs]]

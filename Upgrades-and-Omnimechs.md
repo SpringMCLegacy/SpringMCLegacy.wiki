@@ -129,7 +129,7 @@ _These are categorized by faction, and will only apply to weapons on Mechs belon
 > All PPCs. Shots will no longer deliver heat and PPC effect to targets, but generate 25% less heat when firing.
 
 ### **Deactivated Safeties**
-> All PPCs. PPCs will fire 50% faster.
+> All PPCs. Minimum range removed, but shots generate 25% increased heat.
 
 ### **Lightweight Warheads**
 > MRMs only. Ammunition storage doubled, but range reduced by 50%. 

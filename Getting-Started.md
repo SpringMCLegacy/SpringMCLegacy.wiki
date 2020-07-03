@@ -10,13 +10,13 @@ There is no traditional base building in MCL. Most of your units will come from 
 
 The only building you can do is ordering prefabricated Outpost structures that will be deployed by a specialized landing ship. You can order these Outposts at the three outpost points on captured Beacons. 
 
-### Economy
+### [[Economy]]
 
 [[Income Economy|Economy]] is two-fold. The first (and only currently implemented) are [[C-Bills|Economy#earning-c-bills]], the standard monetary currency of the Mechwarrior universe. You start the game with (default) 10,000C with which to purchase your first Mechs, each of which has a C-Bill cost depending on their size, weaponry and abilities. From there, you have a small ever-flowing income of C-Bills, but your primary means of generating more income will be from capturing Beacons and doing damage to enemy units with your own, both of which give you C-Bill bonuses. The more pro-active you are, the more money you'll get. It's also worth noting that if one of your Mechs dies, you're returned part (not all) of its cost in the form of "Insurance", so you'll never go bankrupt (for long) if you lose all your Mechs.
 
 The second (and currently unimplemented) currency is [[Salvage|Economy#salvage]]. Salvage can be harvested from wrecks on the battlefield with special Salvage units and abilities, and will be used to unlock equipment Upgrades for Mechs and Outposts.
 
-### The Dropship
+### [[The Dropship|Dropships]]
 
 ![](https://cdn.slashgear.com/wp-content/uploads/2016/12/img5.jpg)
 _A DropShip descends into battle as imagined in PGI's new Mechwarrior 5: Mercenaries_
@@ -60,3 +60,5 @@ Another thing we've done differently than most conventional RTS is try and have 
 There are abilities and equipment that can modify this basic behaviour. A Mech can turn its own sensors off and "run dark", making itself harder to spot to enemy sensors but also making it rely only on LOS to see and shoot at enemies. Beagle Active Probes, or BAP, is equipment that allows Mechs to see enemy Mechs that have their sensors off, as well as detect ECM. Electronic Countermeasures, or ECM, emits a sphere of sensor interference that makes anything inside invisible to enemy sensors. NARC Beacons are special weapons that attach a homing beacon to enemy units they hit, making them visible anywhere they go (for a limited time). These are just some examples of the dizzying amount of abilities and how they interact with each other.
 
 There is a third type of sensor available, in the form of a Seismic Listening Post. This is a prefabricated Outpost that can be built at Beacons. Bipedal Mechs weighing dozens of tons make a lot of noise with each step. This structure uses advanced, sensitive ground-penetrating seismic detectors to locate and track the sounds of Mech footsteps -- it can reveal the location of any Mech anywhere on the map, and there is no way to counter it. However, the signal it picks up is periodic, a brief ping once every few seconds, with no way to discern between a 100-ton Atlas or a 5-ton scout vehicle.
+
+You can find more information about this and other Mech equipment on the [[Special Equipment]] page.

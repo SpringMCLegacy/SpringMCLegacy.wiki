@@ -31,7 +31,7 @@ Once an order for new Mechs is finalized your Dropship will enter the battlefiel
 
 Around the map (if it is one of our supported maps) you will see Beacons dropped from orbit before the battle, signifying strategically important locations your forces need to secure. All you need to do to claim control over a beacon is send a Mech to stand inside its control radius for a few seconds. Once it's secured it will change from white (or the colour of an enemy player if it was already secured) to your team colour. You'll also see three Upgrade spots appear around the outside of the capture area; these are spots you can have Outposts brought down on. Select each spot to see the available Outpost options available. Like Mechs, Outposts cost C-Bills, so you'll have to decide whether buying another Mech or planting an Outpost to secure a beacon is more advantageous. You can find more information about Outposts [[here|Outposts]].
 
-### AI-controlled Vehicles, aka Mobs, Creeps, Minions etc
+### [[AI-controlled Vehicles, aka Mobs, Creeps, Minions etc|Vehicles]]
 
 ![](https://d1mt9jmphk9kik.cloudfront.net/teamdignitas/image1523661309.png)
 _A wave of AI minions from League of Legends, an inspiration for MCL's vehicle mechanics_
@@ -42,7 +42,9 @@ AI vehicle spawns will randomly roam the map, totally outside the control of the
 
 The primary goal for this mechanic is twofold. First, they serve as an easy income source for players to farm. Second, the intention is for players to feel supremely powerful as their demigod avatars carve swathes of destruction through armies of insignificant peons.
 
-### Battlemechs
+You can find more information at the [[Vehicles page|Vehicles]].
+
+### [[Battlemechs]]
 
 ![](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/47984ace-085c-458b-a9ca-634309c9025d/d65cj80-ddc5113b-2a00-4cab-b192-9522f23c6c3a.jpg/v1/fill/w_1600,h_1132,q_75,strp/mech_silhouette_by_kitlightning_d65cj80-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOiIsImlzcyI6InVybjphcHA6Iiwib2JqIjpbW3sicGF0aCI6IlwvZlwvNDc5ODRhY2UtMDg1Yy00NThiLWE5Y2EtNjM0MzA5YzkwMjVkXC9kNjVjajgwLWRkYzUxMTNiLTJhMDAtNGNhYi1iMTkyLTk1MjJmMjNjNmMzYS5qcGciLCJoZWlnaHQiOiI8PTExMzIiLCJ3aWR0aCI6Ijw9MTYwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS53YXRlcm1hcmsiXSwid21rIjp7InBhdGgiOiJcL3dtXC80Nzk4NGFjZS0wODVjLTQ1OGItYTljYS02MzQzMDljOTAyNWRcL2tpdGxpZ2h0bmluZy00LnBuZyIsIm9wYWNpdHkiOjk1LCJwcm9wb3J0aW9ucyI6MC40NSwiZ3Jhdml0eSI6ImNlbnRlciJ9fQ.lYZ0Vv2Tt5e3dIpKDWmx92WZjulHzYGJZ_1finUDwE8)
 _Battlemech profiles © KitLightning on DeviantArt_

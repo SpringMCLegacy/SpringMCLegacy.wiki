@@ -22,6 +22,8 @@ Mechanics/Systems:
 
 * [[Dropships|Dropships]]
 
+* [[Outposts]]
+
 * [[Battlemechs]]
 
 * [[Weapons]]

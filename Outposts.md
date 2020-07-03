@@ -1,6 +1,6 @@
 Outposts are pre-fabricated structures that can be deployed at captured Beacons. When a Beacon is captured, three outpost slots will appear around it; selecting one of these will show available outposts that can be deployed there. Rather than be built, a small Dropship will come down from orbit and deploy your Outposts. 
 
-Outposts serve a supportive structures, each having their own specific use and role. Each can be upgraded, similar to Mechs, to expand their functionality.
+Outposts serve as supportive structures, each having their own specific use and role. Each can be upgraded, similar to Mechs, to expand their functionality.
 
 ### Field Mechbay
 > A lightweight gantry with robotic armatures to allow the repair and re-arming of your Mechs. Upgrading to an Advanced Mechbay allows the installation of Mech Upgrades and swapping Omnimech configs.

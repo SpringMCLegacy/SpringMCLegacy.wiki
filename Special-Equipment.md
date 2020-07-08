@@ -8,6 +8,7 @@
 * [[Anti-Missile System|Special-equipment#anti-missile-system-ams]] 
 * [[Myomer Accelerated Signal Circuitry|Special-equipment#myomer-accelerated-signal-circuitry-masc]] 
 * [[Triple Strength Myomer|Special-equipment#triple-strength-myomer-tsm]] 
+* [[Stealth Armor|Special-equipment#stealth-armor]]
 
 'Special Equipment' refers to machinery or devices installed on Mechs that give it some kind of special ability. Weapons are technically equipment, but they are covered on [[another page|Weapons]]. Most equipment gives the Mech a special ability that you need to activate, like Jump Jets allowing a unit to jump or MASC allowing a unit to sprint. Some equipment is more passive and gives the Mech automatic performance boosts, like Active Probes allowing a Mech to detect hidden enemies or Triple Strength Myomer giving the Mech boosted speed when it generates heat.
 
@@ -54,3 +55,6 @@ _Technically, things like a Mech's sensor systems and such are equipment, but ar
 
 ### **Triple Strength Myomer (TSM)**
 > TSM gives an automatic 5% speed boost to the unit, which increases when the Mech's heat increases, to a maximum 25% speed boost. This system is not compatible with MASC, so no Mech can have both at the same time.
+
+### **Stealth Armor**
+> Stealth Armor is a special armor type that makes a Mech completely invisible to sensors. It uses ECM as an integral component, but unlike ECM does not emit a field that disrupts sensors. Also unlike ECM, Stealth Armor leaves no trace of the Mech. In mechanics terms, it is a way for a Mech to essentially go Radar Off without being detected by enemy advanced sensors. This comparison is even more true considering a Mech with its Stealth Armor active can loses its own sensors and lock-on abilities.

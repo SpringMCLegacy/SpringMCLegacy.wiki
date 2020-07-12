@@ -4,6 +4,20 @@ There are literally hundreds of different designs and variants of Mechs in the B
 
 ## Common Attributes
 
+### Roles
+
+All Battlemechs fit (more or less) into one of 4 role categories that serve as guidelines to its intended role - in other words, what it's best used for.
+These are:
+
+* **Scouts** are fast and mobile, usually with little armour and light weapons. They can be used to directly fight other Mechs but their intended role is using their speed and mobility to avoid threats, scout enemies and capture undefended beacons. 
+
+* **Brawlers** are Mechs that specialize in close-range combat, using either speed to outmaneuver bigger enemies or lots of armour to survive until they get up close. 
+
+* **Multirole** Mechs jack-of-all-trades Mechs, usually well armed and armoured and can fight well at either close or long range and designed to be able to lay down sustained fire on enemies while weathering return fire. 
+
+* **Ranged** Mechs include both "Sniper" and Missile Support Mechs; these specialize in delivering long-range damage but are relatively weak (or completely defenseless) at close ranges.
+
+
 ### The Unit Card
 
 ![](https://i.imgur.com/B2eDBKK.png)

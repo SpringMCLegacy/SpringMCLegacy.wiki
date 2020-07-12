@@ -17,6 +17,7 @@ These are:
 
 * **Ranged** Mechs include both "Sniper" and Missile Support Mechs; these specialize in delivering long-range damage but are relatively weak (or completely defenseless) at close ranges.
 
+Roles are more guidelines than hard limitations. Almost any Mech _can_ perform almost any role, just not very well. Some Mechs may perform other roles better than other Mechs of the same role. 
 
 ### The Unit Card
 

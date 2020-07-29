@@ -66,7 +66,7 @@ In the cases of both Upgrades and Omnimech configuration swaps, Salvage is the c
 > Reduces the amount of time electronics are affected by "PPC effect" from PPC hits.
 
 ### **Endo-Steel Structure**
-> Increases
+> Increases HP of Mech by 10%.
 
 ### **Ferro-Fibrous Armour**
 > Increases HP of Mech by 12%. Incompatible with other Armours.

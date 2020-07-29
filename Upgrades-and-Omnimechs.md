@@ -26,11 +26,20 @@ Under most circumstances, the weapons and hardware a Mech has are an integral pa
 
 In the cases of both Upgrades and Omnimech configuration swaps, Salvage is the currency they use instead of C-Bills. See the [[Economy]] page for more details.
 
-## Equipment NOT available as upgrades
-
-TAG Lasers, Narc Launchers and Jumpjets are not available as upgrades and must come pre-built on the Mech. This is mainly due to the complexity of having to pre-emptively apply "dormant" pieces to every model.
-
 # List of Upgrades
+
+## Equipment NOT available as Upgrades
+
+### **Jumpjets**
+> Allows a Mech to "jump" from one place to a next over intervening terrain.
+
+### **Narc Launcher**
+> Technically a weapon, it fires a homing beacon that attaches to targets and broadcasts it as if it were spotted. When attached, target behaves as if it were being marked by a TAG laser (see below).
+
+### **TAG Laser**
+> Also technically a weapon, fires a powerful laser designator that allows lock-on missiles to accurately home in on it. Will also allow Arrow missiles to lock-on and track the target.
+
+## Equipment available as Upgrades.
 
 ### **A-Pods**
 > Anti-Personel Pods attached to the legs that explode with shrapnel, for use against infantry. 1-time use.

@@ -5,49 +5,18 @@ Upgrades are permanent; once they are attached they can not be removed and will 
 A handful of Upgrades are only available to certain factions. These mostly pertain to Weapon Upgrades, as each Inner Sphere faction has developed unique weapon specializations due to their military doctrines.
 
 ## [[List of Standard Upgrades|Upgrades-and-omnimechs#List-of-upgrades]] 
-* [[Coolant Reservoirs|Upgrades-and-omnimechs#coolant-reservoirs]] 
-* [[Narc Ion Batteries|Upgrades-and-omnimechs#narcion-batteries]] 
-* [[Sensor Strength Module|Upgrades-and-omnimechs#sensor-strength-module]] 
-* [[Jump Jet Efficiency|Upgrades-and-omnimechs#jump-jet-efficiency]] 
-* [[Salvage Collector|Upgrades-and-omnimechs#salvage-collector]] 
-* [[Transparent Aluminum Cockpit Glass|Upgrades-and-omnimechs#transparent-aluminum-cockpit-glass]] 
-* [[Thermic Insulation|Upgrades-and-omnimechs#thermic-insulation]] 
-* [[Electromagnetic Insulation|Upgrades-and-omnimechs#electromagnetic-insulation]] 
-* [[Electronic Counter-Countermeasures (ECCM)|Upgrades-and-omnimechs#electronic-counter-countermeasures-eccm]] 
-* [[Heat Pump Efficiency|Upgrades-and-omnimechs#heat-pump-efficiency]] 
-* [[Reactive Leg Splints|Upgrades-and-omnimechs#reactive-leg-splints]] 
-* [[Endo-Steel Reinforcement|Upgrades-and-omnimechs#endo-steel-reinforcement]] 
 
 ## [[List of Weapon Upgrades|Upgrades-and-omnimechs#List-of-weapon-upgrades]] 
 
 ### **[[Federated Suns|Upgrades-and-omnimechs#federated-suns]]** 
-* [[Precision Ammunition|Upgrades-and-omnimechs#precision-ammunition]]
-* [[Armour-Piercing Ammunition|Upgrades-and-omnimechs#armour-piercing-ammunition]]
-* [[Caseless Ammunition|Upgrades-and-omnimechs#caseless-ammunition]]
 
 ### **[[Lyran Alliance|Upgrades-and-omnimechs#lyran-alliance]]** 
-* [[Quickcharging Capacitors|Upgrades-and-omnimechs#quickcharging-capacitors]]
-* [[Fin-Stabilized Ammunition|Upgrades-and-omnimechs#fin-stabilized-ammunition]]
-* [[SABOT Ammunition|Upgrades-and-omnimechs#sabot-ammunition]]
  
 ### **[[Draconis Combine|Upgrades-and-omnimechs#draconis-combine]]** 
-* [[Charged Ionization Field|Upgrades-and-omnimechs#charged-ionization-field]]
-* [[Unstable Containment Field|Upgrades-and-omnimechs#unstable-containment-field]]
-* [[Deactivated Safeties|Upgrades-and-omnimechs#deactivated-safeties]]
-* [[Lightweight Warheads|Upgrades-and-omnimechs#lightweight-warheads]]
-* [[Heavy Warheads|Upgrades-and-omnimechs#heavy warheads]]
 
 ### **[[Free Worlds League|Upgrades-and-omnimechs#free-worlds-league]]** 
-* [[Quickcharging Capacitors|Upgrades-and-omnimechs#quickcharging-capacitors-1]]
-* [[Fin-Stabilized Ammunition|Upgrades-and-omnimechs#fin-stabilized-ammunition-1]]
-* [[Extended Range Missiles|Upgrades-and-omnimechs#extended-range-missiles]]
-* [[Inferno Warheads|Upgrades-and-omnimechs#inferno-warheads]]
-* [[Swarm Warheads|Upgrades-and-omnimechs#swarm-warheads]]
 
 ### **[[Capellan Confederation|Upgrades-and-omnimechs#capellan-confederation]]** 
-* [[Extended Range Missiles|Upgrades-and-omnimechs#extended-range-missiles-1]]
-* [[Inferno Warheads|Upgrades-and-omnimechs#inferno-warheads-1]]
-* [[Thunder Warheads|Upgrades-and-omnimechs#thunder-warheads]]
 
 ## Omnimechs and 'Omnitech'
 
@@ -57,46 +26,118 @@ Under most circumstances, the weapons and hardware a Mech has are an integral pa
 
 In the cases of both Upgrades and Omnimech configuration swaps, Salvage is the currency they use instead of C-Bills. See the [[Economy]] page for more details.
 
+## Equipment NOT available as upgrades
+
+TAG Lasers, Narc Launchers and Jumpjets are not available as upgrades and must come pre-built on the Mech. This is mainly due to the complexity of having to pre-emptively apply "dormant" pieces to every model.
+
 # List of Upgrades
 
-### **Coolant Reservoirs**
-> Extra Coolant storage allows a Mech to use the Coolant Flush ability three times before needing to be recharged, instead of once.
+### **A-Pods**
+> Anti-Personel Pods attached to the legs that explode with shrapnel, for use against infantry. 1-time use.
 
-### **Narc Ion Batteries**
-> Doubles the amount of time a homing beacon will last before its battery runs out.
+### **Angel ECM Suite**
+> Draconins Combine only. Upgrade for Guardian ECM, giving it ECCM ability (the ability to nullify enemy ECM) and retains its ability to hide from Bloodhound Active Probes.
 
-### **Sensor Strength Module**
-> Increases the sensor range of the Mech by 10%.
+### **Beagle Active Probe**
+> Allows detection of "OFF" Mechs on radar. Can detect an enemy ECM field as a flashing radar pulse, but not Mechs inside it.
 
-### **Jump Jet Efficiency**
-> Reduces the recharge time of Jump Jets and increases jump range by 10%.
+### **Bloodhound Active Probe**
+> Upgrade for the Beagle. Makes it immune to Guardian ECM and Stealth suits, but still affected by Angel ECM and Stealth suits utilizing Angel ECM.
 
-### **Salvage Collector**
-> Gives the Mech the ability to collect Salvage from wrecks.
+### **CASE**
+> AKA Cellular Ammunition Storage Equipment. Prevents extra damage to Mech from losing a weapon arm. Mech will take no damage when it loses an arm with a weapon.
 
-### **Transparent Aluminum Cockpit Glass**
-> Increases the Mech's sector LOS range by 10%.
+### **Coolant Pods**
+> Coolant Pods are a self-contained backup storage of extra freon coolant that can be injected into the Mech to offer an immediate emergency cooldown. Gives Mechs the "Coolant Flush" ability with 5 charges.
 
-### **Thermic Insulation**
-> Decreases the amount of heat received from PPC hits.
+### **Double Heatsinks**
+> Advanced Heatsinks that improve both heat dissipation and maximum heat threshold. Though they are twice as effective as regular heatsink, they are three times the size, so the increase is 50% rather than actually double. 
 
 ### **Electromagnetic Insulation**
 > Reduces the amount of time electronics are affected by "PPC effect" from PPC hits.
 
-### **Electronic Counter-Countermeasures (ECCM)**
-> Gives ECM the ECCM ability, which will neutralize the ECM effect of an enemy mech that enters its field, but also neutralizes its own when this happens.
+### **Endo-Steel Structure**
+> Increases
 
-### **Heat Pump Efficiency**
-> Increases the rate at which heat is dissipated by 10%.
+### **Ferro-Fibrous Armour**
+> Increases HP of Mech by 12%. Incompatible with other Armours.
 
-### **Reactive Leg Splints**
-> Movement penalty due to damaged legs reduced by 50%.
+### **Guardian ECM**
+> Electroninc countermeasure that projects a sensor-disruption field, hiding anything inside from enemy sensors and protecting them from being targeted by lock-on weapons (LRMs, SSRMs, etc).
 
-### **Endo-Steel Reinforcement**
-> Increases the damage resistance of the centre torso (main HP) when Mech is below 25% health.
+### **Hardened Armour**
+> Increases defense against special ammunition that increases damage, such as tandem-charge warheads and armour-piercing ammunition. Incompatible with other armour types.
+
+### **Heat-Dissipating Armour**
+> Makes the unit immune to heat damage from weapons like Flamers and PPCs. Incompatible with other armour types.
+
+### **Improved Sensors**
+> Increases sensor range by 10%.
+
+### **iNarc**
+> Improved Narc Launcher. Doubles the amount of time the Homing beacon lasts. It also unlocks additional Narc Upgrades like Explosive Pods, ECM Pods and Haywire Pods.
+
+### **Jump Boosters** 
+> Increase Jump Range by 25%.
+
+### **Laser Anti-Missile System**
+> Replaces conventional bullet-firing AMS with more effective Laser version.
+
+### **Limb Actuator Reinforcement**
+> Increases limb health by 25%.
+
+### **MASC**
+> Myomer Accelerator Signal Circuitry. Gives a 25-50% increase to a Mech's running speed, but causes damage to its legs after prolonged use and generates heat. Incompatible with TSM.
+
+### **Reactive Armour**
+> Increased defense against all missiles. Incompatible with other Armour upgrade types.
+
+### **Salvage Armature**
+> Allows the Mech to collect Salvage. Available only to Mechs with Hands.
+
+### **Stealth Armour**
+> Capellan Confederation only. When combined (and ONLY when combined) with a Guardian ECM, makes the Mech totally invisible to enemy sensors and immune to lock-on weapons, but projects no ECM field bubble. It also makes the target harder to hit with direct-fire weapons (accuracy nerf when targeting this unit). If tandem Guardian ECM is upgraded to Angel, the Mech WILL project an ECM bubble as well.
+
+### **Streak SRM Fire Control System**
+> Transforms a Mech's SRMs into Streak SRMs. This makes them incompatible with any special ammunition types. Will overwrite Artemis IV.
+
+### **Targeting Computer**
+> Increases the accuracy of all ballistic and energy direct-fire weapons by 25%.
+
+### **Transparent Aluminum Cockpit**
+> Increases the Mech's sector LOS range by 10%.
+
+### **TSM**
+> Triple-Strength Myomer. Mech speed increases the hotter it gets, to a maximum of 50% speed boost at max heat. Incompatible with MASC. If we ever do melee attacks, will also increase the damage caused.
+
+### **Xtra-Lite Engine**
+> Increases base speed of Mech by 25% but reduces their HP by 25%.
+
 
 # List of Weapon Upgrades
-_These are categorized by faction, and will only apply to weapons on Mechs belonging to said faction._
+_Some are categorized by faction, and will only apply to weapons on Mechs belonging to said faction._
+
+### **Artemis IV Fire Control System**
+> Units equipped with LRMs and SRMs only. Increases accuracy of missiles, but only if fired at target in the Mechs own LOS. Base cost is multiplied for every single LRM/SRM weapon on the Mech. Is incompatible with Extended Range LRMs and unaffected by Narc beacons and TAG lasers, but can still use special ammunition.
+
+### **Extended Range LRMs**
+> Increases LRM range by 50% but reduce ammo by 50%. Is incompatible with Artemis IV systems and any special ammunition and unaffected by bonus due to Narc beacons or TAG lasers.
+
+### **Tandem-Charge Warhead (SRM)**
+Doubles the amount of damage SRMs do, but have a 25% reduction in ammo capacity. Is unaffected by the damage-reducing effects of Reactive Armour.
+
+### **PPC Capacitors (PPC)**
+Increases damage of PPCs by 25% but increases heat generated by 50%.
+
+### **Explosive Pods (iNarc)**
+> iNarc upgrade; transforms the iNarc Launcher into a damage-dealing weapon that does equal damage to an SRM-4 in one missile.
+
+### **ECM Pods (iNarc)**
+> iNarc upgrade; when it hits a target it creatures a miniature ECM field around the target that shuts down sensors and prevents use of lock-on weapons.
+
+### **Haywire Pods (iNarc)**
+> iNarc upgrade; Targets hit suffer a major accuracy reduction for the duration of the pod.
+
 
 ## Federated Suns
 
@@ -109,41 +150,35 @@ _These are categorized by faction, and will only apply to weapons on Mechs belon
 ### **Caseless Ammunition**
 > Standard and Ultra autocannons only. Increases ammunition storage by 50%.
 
+
 ## Lyran Alliance
 
+### **Silver Bullet Cluster Ammunition**
+> Gauss Rifles only. Transforms the Gauss into an LBX=like weapon that fires 15 slugs. Unlike LBX it can ONLY fire slugs.
+
 ### **Quickcharging Capacitors**
-> Gauss Rifles only. Rate of fire increased by 25%, but shots will suffer damage falloff at longer ranges.
+> Gauss Rifles only. Rate of fire increased by 25%, but generates much more heat.
 
-### **Fin-Stabilized Ammunition**
-> Gauss Rifles and Heavy Gauss Rifles only. Increased accuracy but ammunition storage reduced by 50%.
+### **Improved Heavy Gauss Rifle**
+> Heavy Gauss only. Shots do consistent 22 DPS at all ranges. 
 
-### **SABOT Ammunition**
-> Heavy Gauss only. Shots do consistent damage at all ranges. Increases ammunition storage by 50%.
 
 ## Draconis Combine
 
-### **Charged Ionization Field**
-> All PPCs. Shots will deal 50% increased heat and PPC effect to targets, but heat generated also increases by 25%.
+### **PPC Capacitors (PPC)**
+Increases damage of PPCs by 25% but increases heat generated by 50%.
 
-### **Unstable Containment Field**
-> All PPCs. Shots will no longer deliver heat and PPC effect to targets, but generate 25% less heat when firing.
-
-### **Deactivated Safeties**
-> All PPCs. Minimum range removed, but shots generate 25% increased heat.
-
-### **Lightweight Warheads**
-> MRMs only. Ammunition storage doubled, but range reduced by 50%. 
+### **Apollo Fire Control System**
+> MRMs only; increases accuracy in a similar manner to Artemis and Targeting Computers.
 
 ### **Heavy Warheads**
-> MRMs only. Damage increased by 50%, but range range and ammunition storage reduced by 50%.
+> MRMs only. Damage increased by 50%, but ammunition storage reduced by 50%.
+
 
 ## Free Worlds League
 
 ### **Quickcharging Capacitors**
-> Light Gauss Rifles only. Rate of fire increased by 25%, but shots will suffer damage falloff at longer ranges.
-
-### **Fin-Stabilized Ammunition**
-> Light Gauss Rifles and Heavy Gauss Rifles only. Increased accuracy but ammunition storage decreased by 50%.
+> Light Gauss Rifles only. Rate of fire increased by 25%, but generates much more heat.
 
 ### **Extended Range Missiles**
 > LRMs only. Missile range increased by 25%, but ammunition reduced by 50%. 
@@ -154,7 +189,11 @@ _These are categorized by faction, and will only apply to weapons on Mechs belon
 ### **Swarm Warheads**
 > LRMs only. Missiles fragment before reaching target, saturating area in small explosive submunitions that deal damage over a large area, but far less damage to actual taget.
 
+
 ## Capellan Confederation
+
+### **Hypervelocity Autocannons**
+> AC/2, AC/5 and AC/10 only. Increases range of Autocannons.
 
 ### **Extended Range Missiles**
 > LRMs only. Missile range increased by 25%, but ammunition reduced by 50%. 

@@ -60,7 +60,7 @@ In the cases of both Upgrades and Omnimech configuration swaps, Salvage is the c
 > Coolant Pods are a self-contained backup storage of extra freon coolant that can be injected into the Mech to offer an immediate emergency cooldown. Gives Mechs the "Coolant Flush" ability with 5 charges.
 
 ### **Double Heatsinks**
-> Advanced Heatsinks that improve both heat dissipation and maximum heat threshold. Though they are twice as effective as regular heatsink, they are three times the size, so the increase is 50% rather than actually double. 
+> Advanced Heatsinks that improves your Mech's maximum heat threshold. Though they are twice as effective as regular heatsink, they are three times the size, so the increase is 50% rather than actually double. 
 
 ### **Electromagnetic Insulation**
 > Reduces the amount of time electronics are affected by "PPC effect" from PPC hits.

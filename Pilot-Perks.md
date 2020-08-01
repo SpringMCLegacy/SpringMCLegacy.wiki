@@ -23,4 +23,4 @@ The other big difference is Perks can be selected up to 3 times, to truly specia
 > Increases the heat level at which a Mech will begin slowing down its rate of fire by 5% each level.
 
 ### Death From Above
-> Mech will deal AOE and stun damage around it when it lands. If it hits an enemy Mech (by landing right on or beside it), it will deal 5% of its own max HP in damage, per Perk Level, to both any enemy Mech in range AND itself. It will also stun enemies AND itself for 1 second per Level. 
+> Mech will deal AOE and stun damage around it when it lands. If it hits an enemy Mech (by landing right on or beside it), it will deal 5% of its own max HP in damage, per Perk Level, to both any enemy Mech in range AND itself. It will also stun enemies (only) for 1 second per Level. 

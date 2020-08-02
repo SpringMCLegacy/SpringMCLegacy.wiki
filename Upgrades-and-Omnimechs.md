@@ -32,7 +32,7 @@ In the cases of both Upgrades and Omnimech configuration swaps, Salvage is the c
 
 ## Equipment NOT available as Upgrades
 
-These pieces of equipment are too integral to the design of a Battlemech to be added in a field Mechbay; they require extensive factory refits. However, this hardware can have upgrades applied to them.
+_These pieces of equipment are too integral to the design of a Battlemech to be added in a field Mechbay; they require extensive factory refits and shuffling of internal equipment, and thus are only available on Mech variants factory-built to include them. However, this permanent hardware can have upgrades applied to them._
 
 ### **Beagle Active Probe**
 > An advanced sensor suite that allows detection of "Radar Off" mechs, and gives the ability to "Scan" any enemy Mechs in sensor range, revealing information about them. It can detect when enemy ECM is present, but can not penetrate it.
@@ -101,7 +101,7 @@ These pieces of equipment are too integral to the design of a Battlemech to be a
 
 # Armour Upgrades
 
-These upgrades are exclusive and incompatible; only one can be chosen at a time.
+_These upgrades are exclusive and incompatible; only one can be chosen at a time._
 
 ### **Ferro-Fibrous Armour**
 > Increases HP of Mech by 12%, but lowers mobility (turn speed and torso speed) by 12%. Incompatible with other Armours.

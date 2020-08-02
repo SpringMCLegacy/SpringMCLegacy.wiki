@@ -34,6 +34,12 @@ In the cases of both Upgrades and Omnimech configuration swaps, Salvage is the c
 
 These pieces of equipment are too integral to the design of a Battlemech to be added in a field Mechbay; they require extensive factory refits. However, this hardware can have upgrades applied to them.
 
+### **Beagle Active Probe**
+> An advanced sensor suite that allows detection of "Radar Off" mechs, and gives the ability to "Scan" any enemy Mechs in sensor range, revealing information about them. It can detect when enemy ECM is present, but can not penetrate it.
+
+### **Guardian ECM**
+> Electroninc countermeasure that projects a sensor-disruption field, hiding anything inside from enemy sensors and protecting them from being targeted by guided weapons.
+
 ### **Jumpjets**
 > Allows a Mech to "jump" from one place to a next over intervening terrain.
 
@@ -41,21 +47,21 @@ These pieces of equipment are too integral to the design of a Battlemech to be a
 > Technically a weapon, it fires a homing beacon that attaches to targets and broadcasts it as if it were spotted. When attached, target behaves as if it were being marked by a TAG laser (see below).
 
 ### **TAG Laser**
-> Also technically a weapon, fires a powerful laser designator that allows lock-on missiles to accurately home in on it. Will also allow Arrow missiles to lock-on and track the target.
+> Also technically a weapon, fires a powerful laser designator that allows lock-on missiles to accurately home in on anything it hits, ignoring ECM and other disruptions. Will also allow Arrow missiles to lock-on and track a target.
 
 ### **Anti-Missile System**
 > Again, technically a weapon; a small CISW that fires streams of small projectiles at incoming missile threats.
 
+### **Endo-Steel Structure**
+> Advanced internal structural materials provide 10% bonus to the HP a Mech would otherwise have.
+
 ## Equipment available as Upgrades.
 
 ### **Angel ECM Suite**
-> Draconins Combine only. Upgrade for Guardian ECM, giving it ECCM ability (the ability to nullify enemy ECM) and becomes immune to Bloodhound Active Probes. 
-
-### **Beagle Active Probe**
-> Allows detection of "OFF" Mechs on radar, and can "Scan" any enemy Mechs inside its sensor range. Can detect an enemy ECM field as a flashing radar pulse, but not Mechs inside it.
+> Draconis Combine only. Upgrade for Guardian ECM, giving it ECCM ability (the ability to nullify enemy ECM) and becomes immune to Bloodhound Active Probes. 
 
 ### **Bloodhound Active Probe**
-> Upgrade for the Beagle Active Probe. Allows it to penetrate ECM fields and detect Mechs with Stealth Armour.
+> Upgrade for the Beagle Active Probe. Allows it to ignore Guardian ECM fields (but not Angel ECM) and detect Mechs with Stealth Armour. 
 
 ### **CASE**
 > AKA Cellular Ammunition Storage Equipment. Prevents extra damage to Mech from losing a weapon arm. Mech will take no damage when it loses an arm with a weapon.
@@ -68,12 +74,6 @@ These pieces of equipment are too integral to the design of a Battlemech to be a
 
 ### **Electromagnetic Insulation**
 > Reduces the amount of time electronics are affected by "PPC effect" from PPC hits.
-
-### **Endo-Steel Structure**
-> Increases HP of Mech by 10%.
-
-### **Guardian ECM**
-> Electroninc countermeasure that projects a sensor-disruption field, hiding anything inside from enemy sensors and protecting them from being targeted by lock-on weapons (LRMs, SSRMs, etc).
 
 ### **Improved Sensors**
 > Increases sensor range by 10%.
@@ -97,12 +97,14 @@ These pieces of equipment are too integral to the design of a Battlemech to be a
 > Increases the Mech's sector LOS range by 10%.
 
 ### **TSM**
-> Triple-Strength Myomer. Mech speed increases the hotter it gets, to a maximum of 50% speed boost at max heat. Incompatible with MASC. If we ever do melee attacks, will also increase the damage caused.
+> Triple-Strength Myomer. Mech speed increases the hotter it gets, to a maximum of 50% speed boost at max heat. If we ever do melee attacks, will also increase the damage caused. Incompatible with MASC.
 
 # Armour Upgrades
 
+These upgrades are exclusive and incompatible; only one can be chosen at a time.
+
 ### **Ferro-Fibrous Armour**
-> Increases HP of Mech by 12%. Incompatible with other Armours.
+> Increases HP of Mech by 12%, but lowers mobility (turn speed and torso speed) by 12%. Incompatible with other Armours.
 
 ### **Hardened Armour**
 > Increases defense against special ammunition that increases damage, such as tandem-charge warheads and armour-piercing ammunition. Incompatible with other armour types.
@@ -114,7 +116,7 @@ These pieces of equipment are too integral to the design of a Battlemech to be a
 > Increased defense against all missiles; damage from missile weapons reduced by 50%. Incompatible with other Armour types.
 
 ### **Stealth Armour**
-> Capellan Confederation only. Requires an ECM suite (Guardian or Angel) to function. When Stealth Armor is activated, the Mech is invisible to enemy sensors, including BAP, can not be targeted by lock-on weapons, and any unit that shoots at it will suffer 25% accuracy reduction. However, the Mech will generate a moderate amount of heat, and will have its own sensors disabled (and thus be unable to use lock-on weapons itself). Deactivating the armour will return the Mech to "normal". Incompatible with other armour types.
+> Capellan Confederation only. Requires an ECM suite (Guardian or Angel) to function. When Stealth Armor is activated, the Mech is invisible to enemy sensors, including Beagle Active Probes (but not Bloodhounds), can not be targeted by lock-on weapons, and any unit that shoots at it will suffer 25% accuracy reduction. However, the Mech will generate a moderate amount of heat, and will have its own sensors disabled (and thus be unable to use lock-on weapons itself). Deactivating the armour will return the Mech to "normal". Incompatible with other armour types.
 
 
 # Weapon Upgrades

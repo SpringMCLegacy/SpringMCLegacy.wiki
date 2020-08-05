@@ -119,20 +119,23 @@ _Some are categorized by faction, and will only apply to weapons on Mechs belong
 ### **Artemis IV LRM Fire Control System**
 > Units equipped with LRMs only. Increases accuracy of missiles, but only if fired at target in the Mechs own LOS. Base cost is multiplied for every single LRM weapon on the Mech. Is incompatible with Extended Range LRMs and unaffected by Narc beacons and TAG lasers, but can still use special ammunition. 
 
-### **Artemis IV SRM Fire Control System**
-> Units equipped with SRMs only. Like the LRM version, increases accuracy of missiles. Base cost multiplied for every SRM equipped. Is incompatible with Streak systems.
-
-### **Targeting Computer**
-> Increases the accuracy of all ballistic and energy direct-fire weapons by 25%, except weapons which fire in bursts (such as Pulse lasers, Ultra and Rotary autocannons and LBX shrapnel shot).
-
 ### **Anti-Aircraft Targeting System**
 > Units equipped with AC/2s, AC/5s or LBXs (any size) only. Equips the unit with Flak ammunition (in addition to its regular ammo) and increases its accuracy against flying targets. May also increase torso/weapon aiming speed when firing at flying targets. Is incompatible with FedSuns special autocannon ammunition. 
 
 ### **Extended Range LRMs**
 > Increases LRM range by 50% but reduces ammo by 50% (either halves ammo or doubles ammo usage). Is incompatible with Artemis IV systems, can not use special LRM ammunition, and will receive no benefit from TAG lasers and Narc beacons.
 
+### **Inferno LRM Warheads**
+> LRMs only. Missiles will apply heat damage to targets, but deal no damage.
+
+### **Artemis IV SRM Fire Control System**
+> Units equipped with SRMs only. Like the LRM version, increases accuracy of missiles. Base cost multiplied for every SRM equipped. Is incompatible with Streak systems.
+
 ### **Tandem-Charge Warhead**
-> SRM units only. Doubles the amount of damage SRMs do, but has a 25% reduction in ammo capacity.
+> SRMs only. Doubles the amount of damage SRMs do, but has a 25% reduction in ammo capacity.
+
+### **Inferno SRM Warheads**
+> SRMs only. Missiles will apply heat damage to targets, but deal no damage.
 
 ### **Explosive Pods**
 > iNarc upgrade only. Transforms the iNarc Launcher into a damage-dealing weapon that does equal damage to an SRM-4 in one missile.
@@ -143,9 +146,11 @@ _Some are categorized by faction, and will only apply to weapons on Mechs belong
 ### **Haywire Pods**
 > iNarc upgrade only. Targets hit suffer a major accuracy reduction for the duration of the pod.
 
+### **Targeting Computer**
+> Increases the accuracy of all ballistic and energy direct-fire weapons by 25%, except weapons which fire in bursts (such as Pulse lasers, Ultra and Rotary autocannons and LBX shrapnel shot).
+
 ### **A-Pods**
 > Anti-Personel Devices attached to the legs that explode and fill the area around it with shrapnel, for use against infantry and Battle Armor.
-
 
 ## Federated Suns Upgrades
 
@@ -170,7 +175,6 @@ _Some are categorized by faction, and will only apply to weapons on Mechs belong
 ### **Improved Heavy Gauss Rifle**
 > Heavy Gauss only. Shots do consistent damage (1900) at all ranges. This is more damage at long range but less at short.
 
-
 ## Draconis Combine Upgrades
 
 ### **PPC Capacitors**
@@ -187,20 +191,16 @@ _Some are categorized by faction, and will only apply to weapons on Mechs belong
 ### **Quickcharging Capacitors**
 > Light Gauss Rifles only. Rate of fire increased by 25%, but generates much more heat.
 
-### **Inferno Warheads**
-> LRMs only. Missiles will apply heat damage to targets, but deal half the damage.
-
 ### **Mag-Pulse Warheads**
-> LRMs only. Similar to Haywire pods, Mag-Pulse warheads reduce accuracy of enemy weapons by 25% for several seconds, but deal no damage. 
+> LRMs only. Mag-Pulse Warheads effectively deal the heat and electronic disruption effect of PPC hits, but no damage.
 
+### **Fragmentation Warheads**
+> LRMs only. Each missile deals less damage, but has a large explosion radius and deals bonus damage to vehicles, turrets and outposts (except Garrisons).
 
 ## Capellan Confederation Upgrades
 
 ### **Bola Pod**
 Narc only. Replaces standard Homing Pod fired by Narcs with a Bola Pod that temporarily immobilizes (or heavily slows) target Mechs for several seconds.
-
-### **Inferno Warheads**
-> LRMs only. Missiles will apply heat damage to targets, but deal half the damage.
 
 ### **Thunder Warheads**
 > LRMs only. LRM hits deal 25% less damage, but missiles that impact the ground leave behind a small mine, allowing for planting of minefields.

@@ -167,14 +167,14 @@ _Some are categorized by faction, and will only apply to weapons on Mechs belong
 ***
 
 ![Lyran Alliance upgrades](https://i.imgur.com/LSgVv7D.png)
-### **Silver Bullet Cluster Ammunition**
-> Gauss Rifles only. Transforms the Gauss into an LBX=like weapon that fires 15 slugs. Unlike LBX it can ONLY fire cluster ammo.
+### **Silver Bullet Ammunition**
+> Gauss Rifles only. Transforms the Gauss into an LBX=like weapon that fires 15 flechette rounds. Unlike LBX, it can ONLY fire this ammo.
 
 ### **Quickcharging Capacitors**
 > Gauss Rifles only. Rate of fire increased by 25%, but generates much more heat.
 
 ### **Improved Heavy Gauss Rifle**
-> Heavy Gauss only. Shots do consistent damage (1900) at all ranges. This is more damage at long range but less at short.
+> Heavy Gauss only. Shots do consistent damage (1900) at all ranges, increasing damage at long ranges but decreasing it at close range.
 
 ***
 
@@ -208,7 +208,7 @@ _Some are categorized by faction, and will only apply to weapons on Mechs belong
 
 ![Capellan Confederation upgrades](https://i.imgur.com/hQPZj5j.png)
 ### **Bola Pod**
-Narc only. Replaces standard Homing Pod fired by Narcs with a Bola Pod that temporarily immobilizes (or heavily slows) target Mechs for several seconds.
+> Narc only. Replaces standard Homing Pod fired by Narcs with a Bola Pod that temporarily immobilizes (or heavily slows) target Mechs for several seconds.
 
 ### **Thunder Warheads**
 > LRMs only. LRM hits deal 25% less damage, but missiles that impact the ground leave behind a small mine, allowing for planting of minefields.

@@ -55,11 +55,20 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 ### **Endo-Steel Structure**
 > Advanced internal structural materials provide 10% bonus to the HP a Mech would otherwise have.
 
-## Equipment available as Upgrades.
+# Equipment available as Upgrades.
 
-# Mobility Upgrades
+## Mobility Upgrades
 
-# Utility Upgrades
+### **Jump Boosters** 
+> Increase Jump Range by 25%.
+
+### **MASC**
+> Myomer Accelerator Signal Circuitry. Gives a 25-50% increase to a Mech's running speed, but causes damage to its legs after prolonged use and generates heat. Incompatible with TSM.
+
+### **TSM**
+> Triple-Strength Myomer. Mech speed increases the hotter it gets, to a maximum of 50% speed boost at max heat. If we ever do melee attacks, will also increase the damage caused. Incompatible with MASC.
+
+## Utility Upgrades
 
 ### **Angel ECM Suite**
 > Draconis Combine only. Upgrade for Guardian ECM, giving it ECCM ability (the ability to nullify enemy ECM) and becomes immune to Bloodhound Active Probes. 
@@ -67,32 +76,14 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 ### **Bloodhound Active Probe**
 > Upgrade for the Beagle Active Probe. Allows it to ignore Guardian ECM fields (but not Angel ECM) and detect Mechs with Stealth Armour. 
 
-### **CASE**
-> AKA Cellular Ammunition Storage Equipment. Prevents extra damage to Mech from losing a weapon arm. Mech will take no damage when it loses an arm with a weapon.
-
 ### **Coolant Pods**
 > Coolant Pods are a self-contained backup storage of extra freon coolant that can be injected into the Mech to offer an immediate emergency cooldown. Gives Mechs the "Coolant Flush" ability with 5 charges.
 
 ### **Double Heatsinks**
 > Advanced Heatsinks that improves your Mech's maximum heat threshold. Though they are twice as effective as regular heatsink, they are three times the size, so the increase is 50% rather than actually double. 
 
-### **Electromagnetic Insulation**
-> Reduces the amount of time electronics are affected by "PPC effect" from PPC hits.
-
 ### **Improved Sensors**
 > Increases sensor range by 10%.
-
-### **Jump Boosters** 
-> Increase Jump Range by 25%.
-
-### **Protected Actuators**
-> Increases limb health by 25%.
-
-### **MASC**
-> Myomer Accelerator Signal Circuitry. Gives a 25-50% increase to a Mech's running speed, but causes damage to its legs after prolonged use and generates heat. Incompatible with TSM.
-
-### **Reinforced Legs**
-> Jumpjet Mechs only. Damage taken by executing Death from Above attacks reduced by half. 
 
 ### **Salvage Armature**
 > Allows the Mech to collect Salvage. Available only to Mechs with Hands.
@@ -100,12 +91,19 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 ### **Transparent Aluminum Cockpit**
 > Increases the Mech's sector LOS range by 10%.
 
-### **TSM**
-> Triple-Strength Myomer. Mech speed increases the hotter it gets, to a maximum of 50% speed boost at max heat. If we ever do melee attacks, will also increase the damage caused. Incompatible with MASC.
+## Defensive Upgrades
 
-# Armour Upgrades
+### **CASE**
+> AKA Cellular Ammunition Storage Equipment. Prevents extra damage to Mech from losing a weapon arm. Mech will take no damage when it loses an arm with a weapon.
 
-_These upgrades are exclusive and incompatible; only one can be chosen at a time._
+### **Electromagnetic Insulation**
+> Reduces the amount of time electronics are affected by "PPC effect" from PPC hits.
+
+### **Protected Actuators**
+> Increases limb health by 25%.
+
+### **Reinforced Legs**
+> Jumpjet Mechs only. Damage taken by executing Death from Above attacks reduced by half. 
 
 ### **Ferro-Fibrous Armour**
 > Increases HP of Mech by 12%, but lowers mobility (turn speed and torso speed) by 12%. Incompatible with other Armours.
@@ -123,7 +121,7 @@ _These upgrades are exclusive and incompatible; only one can be chosen at a time
 > Capellan Confederation only. Requires an ECM suite (Guardian or Angel) to function. When Stealth Armor is activated, the Mech is invisible to enemy sensors, including Beagle Active Probes (but not Bloodhounds), can not be targeted by lock-on weapons, and any unit that shoots at it will suffer 25% accuracy reduction. However, the Mech will generate a moderate amount of heat, and will have its own sensors disabled (and thus be unable to use lock-on weapons itself). Deactivating the armour will return the Mech to "normal". Incompatible with other armour types.
 
 
-# Weapon Upgrades
+## Weapon Upgrades
 _Some are categorized by faction, and will only apply to weapons on Mechs belonging to said faction._
 
 ### **Artemis IV Fire Control System**

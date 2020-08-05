@@ -187,6 +187,7 @@ _Some are categorized by faction, and will only apply to weapons on Mechs belong
 > Narc only. Replaced standard Homing Pod fired by Narc Launchers with an Explosive Pod that deals 400 damage.
 
 ## Free Worlds League Upgrades
+![](https://i.imgur.com/RandCRU.png)
 
 ### **Quickcharging Capacitors**
 > Light Gauss Rifles only. Rate of fire increased by 25%, but generates much more heat.

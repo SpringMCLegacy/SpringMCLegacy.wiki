@@ -126,7 +126,7 @@ _Some are categorized by faction, and will only apply to weapons on Mechs belong
 > Increases the accuracy of all ballistic and energy direct-fire weapons by 25%, except weapons which fire in bursts (such as Pulse lasers, Ultra and Rotary autocannons and LBX shrapnel shot).
 
 ### **Anti-Aircraft Targeting System**
-> Units equipped with AC/2s, AC/5s or LBXs (any size) only. Equips the unit with Flak ammunition (in addition to its regular ammo) and increases its accuracy against flying targets. May also increase torso/weapon aiming speed. Is incompatible with FedSuns special autocannon ammunition. 
+> Units equipped with AC/2s, AC/5s or LBXs (any size) only. Equips the unit with Flak ammunition (in addition to its regular ammo) and increases its accuracy against flying targets. May also increase torso/weapon aiming speed when firing at flying targets. Is incompatible with FedSuns special autocannon ammunition. 
 
 ### **Extended Range LRMs**
 > Increases LRM range by 50% but reduces ammo by 50% (either halves ammo or doubles ammo usage). Is incompatible with Artemis IV systems, can not use special LRM ammunition, and will receive no benefit from TAG lasers and Narc beacons.
@@ -168,7 +168,7 @@ _Some are categorized by faction, and will only apply to weapons on Mechs belong
 > Gauss Rifles only. Rate of fire increased by 25%, but generates much more heat.
 
 ### **Improved Heavy Gauss Rifle**
-> Heavy Gauss only. Shots do consistent damage (1900) at all ranges.
+> Heavy Gauss only. Shots do consistent damage (1900) at all ranges. This is more damage at long range but less at short.
 
 
 ## Draconis Combine Upgrades
@@ -179,9 +179,8 @@ _Some are categorized by faction, and will only apply to weapons on Mechs belong
 ### **Apollo Fire Control System**
 > MRMs only. Increases accuracy in a similar manner to Artemis and Targeting Computers.
 
-### **Heavy Warheads**
-> MRMs only. Damage increased by 50%, but ammunition storage reduced by 50%.
-
+### **Explosive Pod**
+> Narc only. Replaced standard Homing Pod fired by Narc Launchers with an Explosive Pod that deals 400 damage.
 
 ## Free Worlds League Upgrades
 
@@ -191,14 +190,14 @@ _Some are categorized by faction, and will only apply to weapons on Mechs belong
 ### **Inferno Warheads**
 > LRMs only. Missiles will apply heat damage to targets, but deal half the damage.
 
-### **Swarm Warheads**
-> LRMs only. Missiles fragment before reaching target, saturating area in small explosive submunitions that deal damage over a large area, but far less damage to actual taget.
+### **Mag-Pulse Warheads**
+> LRMs only. Similar to Haywire pods, Mag-Pulse warheads reduce accuracy of enemy weapons by 25% for several seconds, but deal no damage. 
 
 
 ## Capellan Confederation Upgrades
 
-### **Hypervelocity Autocannons**
-> AC/2, AC/5 and AC/10 only. Increases range and velocity of Autocannons.
+### **Bola Pod**
+Narc only. Replaces standard Homing Pod fired by Narcs with a Bola Pod that temporarily immobilizes (or heavily slows) target Mechs for several seconds.
 
 ### **Inferno Warheads**
 > LRMs only. Missiles will apply heat damage to targets, but deal half the damage.

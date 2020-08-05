@@ -19,9 +19,6 @@ The other big difference is Perks can be selected up to 3 times, to truly specia
 ### Air Enthusiast
 > Decrease time between jumps.
 
-### Jumpstart
-> Increase the offset a Mech can be from its jump destination.
-
 ### Parkour!
 > Decreases the time it takes to initiate a jump, but only when the player yells "Parkour!"
 

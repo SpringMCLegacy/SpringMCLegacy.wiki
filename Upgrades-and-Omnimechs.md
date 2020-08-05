@@ -6,20 +6,6 @@ Upgrades are permanent; once they are attached they can not be removed and will 
 
 A handful of Upgrades are only available to certain factions. These mostly pertain to Weapon Upgrades, as each Inner Sphere faction has developed unique weapon specializations due to their military doctrines.
 
-## [[List of Standard Upgrades|Upgrades-and-omnimechs#List-of-upgrades]] 
-
-## [[List of Weapon Upgrades|Upgrades-and-omnimechs#-weapon-upgrades]] 
-
-### **[[Federated Suns|Upgrades-and-omnimechs#federated-suns-upgrades]]** 
-
-### **[[Lyran Alliance|Upgrades-and-omnimechs#lyran-alliance-upgrades]]** 
- 
-### **[[Draconis Combine|Upgrades-and-omnimechs#draconis-combine-upgrades]]** 
-
-### **[[Free Worlds League|Upgrades-and-omnimechs#free-worlds-league-upgrades]]** 
-
-### **[[Capellan Confederation|Upgrades-and-omnimechs#capellan-confederation-upgrades]]** 
-
 ## Omnimechs and 'Omnitech'
 
 Under most circumstances, the weapons and hardware a Mech has are an integral part of its construction, hard-wired into its frames and requiring extensive factory refits to change or remove. Omnimechs are an advanced type of Mech designed to allow for modular, easily-customizable hardpoints for equipment and weapons to allow them to remove and replace this hardware much more easily. This modular design prevents extensive upgrading like normal Mechs, so Omnimechs don't have access to Upgrades. Instead, they'll be able to completely change their configurations in Mechbays, totally revamping their loadouts and giving them a huge amount of flexibility. Whereas a player with a standard Mech would have to buy an entirely new Mech to adapt or counter the enemy, players with an Omnimech can simply swap the Omnimech's weapons for something more useful. 

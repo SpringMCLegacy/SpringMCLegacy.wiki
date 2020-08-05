@@ -57,6 +57,10 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 
 ## Equipment available as Upgrades.
 
+# Mobility Upgrades
+
+# Utility Upgrades
+
 ### **Angel ECM Suite**
 > Draconis Combine only. Upgrade for Guardian ECM, giving it ECCM ability (the ability to nullify enemy ECM) and becomes immune to Bloodhound Active Probes. 
 

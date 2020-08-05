@@ -82,7 +82,7 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 ### **CASE**
 > AKA Cellular Ammunition Storage Equipment. Prevents extra damage to Mech from losing a weapon arm. Mech will take no damage when it loses an arm with a weapon.
 
-### **Electromagnetic Insulation**
+### **Particle Field Damper**
 > Reduces the amount of time electronics are affected by "PPC effect" from PPC hits.
 
 ### **Protected Actuators**

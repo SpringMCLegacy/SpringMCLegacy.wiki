@@ -1,4 +1,4 @@
-# Mech Commander Legacy
+![](https://i.imgur.com/nU7Puhl.png)
 
 ![Image by Shimmering-Sword @ DeviantArt](http://i.imgur.com/2VqTu99.jpg)
 

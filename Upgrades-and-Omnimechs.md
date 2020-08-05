@@ -71,6 +71,9 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 ### **Improved Sensors**
 > Increases sensor range by 10%.
 
+### **iNarc**
+> Improved Narc Launcher. Doubles the amount of time the Homing Pod beacon lasts. It also unlocks additional iNarc Pod upgrades (see Weapon upgrades section).
+
 ### **Salvage Armature**
 > Allows the Mech to collect Salvage. Available only to Mechs with Hands.
 
@@ -81,6 +84,9 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 
 ### **CASE**
 > AKA Cellular Ammunition Storage Equipment. Prevents extra damage to Mech from losing a weapon arm. Mech will take no damage when it loses an arm with a weapon.
+
+### **Laser Anti-Missile System**
+> Replaces conventional bullet-firing AMS with more effective Laser version.
 
 ### **Particle Field Damper**
 > Reduces the amount of time electronics are affected by "PPC effect" from PPC hits.
@@ -110,14 +116,14 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 ## Weapon Upgrades
 _Some are categorized by faction, and will only apply to weapons on Mechs belonging to said faction._
 
-### **Artemis IV Fire Control System**
-> Units equipped with LRMs and SRMs only. Increases accuracy of missiles, but only if fired at target in the Mechs own LOS. Base cost is multiplied for every single LRM/SRM weapon on the Mech. Is incompatible with Extended Range LRMs and Streak SRMs, and unaffected by Narc beacons and TAG lasers, but can still use special ammunition. 
+### **Artemis IV LRM Fire Control System**
+> Units equipped with LRMs only. Increases accuracy of missiles, but only if fired at target in the Mechs own LOS. Base cost is multiplied for every single LRM weapon on the Mech. Is incompatible with Extended Range LRMs and unaffected by Narc beacons and TAG lasers, but can still use special ammunition. 
 
-### **Streak SRM Fire Control System**
-> Transforms a Mech's SRMs into Streak SRMs. This makes them incompatible with any special ammunition types. Incompatible with Artemis FCS.
+### **Artemis IV SRM Fire Control System**
+> Units equipped with SRMs only. Like the LRM version, increases accuracy of missiles. Base cost multiplied for every SRM equipped. Is incompatible with Streak systems.
 
 ### **Targeting Computer**
-> Increases the accuracy of all ballistic and energy direct-fire weapons by 25%.
+> Increases the accuracy of all ballistic and energy direct-fire weapons by 25%, except weapons which fire in bursts (such as Pulse lasers, Ultra and Rotary autocannons and LBX shrapnel shot).
 
 ### **Anti-Aircraft Targeting System**
 > Units equipped with AC/2s, AC/5s or LBXs (any size) only. Equips the unit with Flak ammunition (in addition to its regular ammo) and increases its accuracy against flying targets. May also increase torso/weapon aiming speed. Is incompatible with FedSuns special autocannon ammunition. 
@@ -127,9 +133,6 @@ _Some are categorized by faction, and will only apply to weapons on Mechs belong
 
 ### **Tandem-Charge Warhead**
 > SRM units only. Doubles the amount of damage SRMs do, but has a 25% reduction in ammo capacity.
-
-### **iNarc**
-> Improved Narc Launcher. Doubles the amount of time the Homing Pod beacon lasts. It also unlocks additional iNarc Pod upgrades (see below).
 
 ### **Explosive Pods**
 > iNarc upgrade only. Transforms the iNarc Launcher into a damage-dealing weapon that does equal damage to an SRM-4 in one missile.
@@ -142,9 +145,6 @@ _Some are categorized by faction, and will only apply to weapons on Mechs belong
 
 ### **A-Pods**
 > Anti-Personel Devices attached to the legs that explode and fill the area around it with shrapnel, for use against infantry and Battle Armor.
-
-### **Laser Anti-Missile System**
-> Replaces conventional bullet-firing AMS with more effective Laser version.
 
 
 ## Federated Suns Upgrades

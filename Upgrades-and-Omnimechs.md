@@ -156,13 +156,13 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 
 ![Federated Suns upgrades](https://i.imgur.com/yt0fe9x.png)
 ### **Precision Ammunition**
-> Standard and Ultra autocannons only. Increases range and accuracy of autocannons by 25%, but with 50% reduction in ammunition.
+> Autocannons only. Increases range and accuracy of autocannons by 25%, but with 50% reduction in ammunition.
 
 ### **Armour-Piercing Ammunition**
-> Standard and Ultra autocannons only. Increases damage of shells by 25%, but shots will suffer damage falloff at longer ranges.
+> Autocannons only. Increases damage of shells by 25%, but with 50% reduction in ammunition and 25% reduction in accuracy.
 
 ### **Caseless Ammunition**
-> Standard and Ultra autocannons only. Increases ammunition storage by 50%.
+> Autocannons only. Increases ammunition storage by 50%.
 
 ***
 

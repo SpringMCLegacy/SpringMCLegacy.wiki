@@ -78,6 +78,8 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 ### **Transparent Aluminum Cockpit**
 > Increases the Mech's sector LOS range by 10%.
 
+***
+
 ![Defensive Upgrades](https://i.imgur.com/hyTUTss.png)
 
 ### **CASE**
@@ -110,6 +112,7 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 ### **Stealth Armour**
 > Capellan Confederation only. Requires an ECM suite (Guardian or Angel) to function. When Stealth Armor is activated, the Mech is invisible to enemy sensors, including Beagle Active Probes (but not Bloodhounds), can not be targeted by lock-on weapons, and any unit that shoots at it will suffer 25% accuracy reduction. However, the Mech will generate a moderate amount of heat, and will have its own sensors disabled (and thus be unable to use lock-on weapons itself). Deactivating the armour will return the Mech to "normal". Incompatible with other armour types.
 
+***
 
 ![Offensive Upgrades](https://i.imgur.com/8oCZ0GQ.png)
 

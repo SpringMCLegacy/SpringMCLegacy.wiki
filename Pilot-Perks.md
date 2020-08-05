@@ -16,14 +16,11 @@ The other big difference is Perks can be selected up to 3 times, to truly specia
 ### Jack Be Nimble
 > Increases turnrate.
 
-### Air Enthusiast
-> Decrease time between jumps.
-
 ### Parkour!
-> Decreases the time it takes to initiate a jump, but only when the player yells "Parkour!"
+> Decreases the time it takes to initiate a jump.
 
 ### King of the Hill
-> Increases capture speed by 5% per level.
+> Increases capture speed.
 
 ### Death From Above
-> Mech will deal AOE and stun damage around it when it lands from a jump. This deals 5% of its own HP in damage to both itself and any other Mechs within the area of effect.
+> Mech deals an additional 5% damage to both itself and its target from DFA attacks.

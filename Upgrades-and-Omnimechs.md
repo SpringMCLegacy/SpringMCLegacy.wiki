@@ -117,19 +117,19 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 _Some are categorized by faction, and will only apply to weapons on Mechs belonging to said faction._
 
 ### **Artemis IV LRM Fire Control System**
-> Units equipped with LRMs only. Increases accuracy of missiles, but only if fired at target in the Mechs own LOS. Base cost is multiplied for every single LRM weapon on the Mech. Is incompatible with Extended Range LRMs and unaffected by Narc beacons and TAG lasers, but can still use special ammunition. 
+> Units equipped with LRMs only. Increases accuracy of missiles, but only if fired at target in the Mechs own LOS, as it effectively acts like the unit's own personal TAG.  Is incompatible with Extended Range LRMs but can still use special ammunition. 
 
 ### **Anti-Aircraft Targeting System**
 > Units equipped with AC/2s, AC/5s or LBXs (any size) only. Equips the unit with Flak ammunition (in addition to its regular ammo) and increases its accuracy against flying targets. May also increase torso/weapon aiming speed when firing at flying targets. Is incompatible with FedSuns special autocannon ammunition. 
 
-### **Extended Range LRMs**
-> Increases LRM range by 50% but reduces ammo by 50% (either halves ammo or doubles ammo usage). Is incompatible with Artemis IV systems, can not use special LRM ammunition, and will receive no benefit from TAG lasers and Narc beacons.
+### **Extended Range LRM Warheads**
+> Increases LRM range by 50% but reduces ammo by 50% (either halves ammo or doubles ammo usage). Is incompatible with Artemis IV systems, and will not track/recieve bonuses from TAG or Narc Beacons.
 
 ### **Inferno LRM Warheads**
 > LRMs only. Missiles will apply heat damage to targets, but deal no damage.
 
 ### **Artemis IV SRM Fire Control System**
-> Units equipped with SRMs only. Like the LRM version, increases accuracy of missiles. Base cost multiplied for every SRM equipped. Is incompatible with Streak systems.
+> Units equipped with SRMs only. Like the LRM version, increases accuracy of missiles. Base cost multiplied for every SRM equipped. Is incompatible with Streak system.
 
 ### **Tandem-Charge Warhead**
 > SRMs only. Doubles the amount of damage SRMs do, but has a 25% reduction in ammo capacity.
@@ -197,6 +197,9 @@ _Some are categorized by faction, and will only apply to weapons on Mechs belong
 ### **Fragmentation Warheads**
 > LRMs only. Each missile deals less damage, but has a large explosion radius and deals bonus damage to vehicles, turrets and outposts (except Garrisons).
 
+### **Semi-Guided Warheads/Smart Warheads**
+> LRMs only. Missiles can track targets being painted with TAG, becoming much more accurate.
+
 ## Capellan Confederation Upgrades
 
 ### **Bola Pod**
@@ -204,3 +207,6 @@ Narc only. Replaces standard Homing Pod fired by Narcs with a Bola Pod that temp
 
 ### **Thunder Warheads**
 > LRMs only. LRM hits deal 25% less damage, but missiles that impact the ground leave behind a small mine, allowing for planting of minefields.
+
+### **Arrow IV Homing Missile**
+> Arrow IV only. Allows Arrow missiles to track targets being painted with TAG, becoming much more accurate.

@@ -86,6 +86,8 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 
 ![Defensive Upgrades](https://i.imgur.com/hyTUTss.png)
 
+## Equipment
+
 ### **CASE**
 > AKA Cellular Ammunition Storage Equipment. Prevents extra damage to Mech from losing a weapon arm. Mech will take no damage when it loses an arm with a weapon.
 
@@ -121,6 +123,8 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 ***
 
 ![Offensive Upgrades](https://i.imgur.com/8oCZ0GQ.png)
+
+## Weapons/Targeting
 
 ### **Artemis IV LRM Fire Control System**
 > Units equipped with LRMs only. Increases accuracy of missiles, but only if fired at target in the Mechs own LOS, as it effectively acts like the unit's own personal TAG.  Is incompatible with Extended Range LRMs but can still use special ammunition. 
@@ -161,7 +165,7 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 ***
 
 ![Federated Suns upgrades](https://i.imgur.com/yt0fe9x.png)
-### **Precision Ammunition**
+### **Precision Ammunition** ![](https://i.imgur.com/7FSB2G2.png)
 > Autocannons only. Increases range and accuracy of autocannons by 25%, but with 50% reduction in ammunition.
 
 ### **Armour-Piercing Ammunition**

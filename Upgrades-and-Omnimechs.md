@@ -152,7 +152,7 @@ _Some are categorized by faction, and will only apply to weapons on Mechs belong
 ### **A-Pods**
 > Anti-Personel Devices attached to the legs that explode and fill the area around it with shrapnel, for use against infantry and Battle Armor.
 
-
+***
 
 ![Federated Suns upgrades](https://i.imgur.com/yt0fe9x.png)
 ### **Precision Ammunition**
@@ -164,7 +164,7 @@ _Some are categorized by faction, and will only apply to weapons on Mechs belong
 ### **Caseless Ammunition**
 > Standard and Ultra autocannons only. Increases ammunition storage by 50%.
 
-
+***
 
 ![Lyran Alliance upgrades](https://i.imgur.com/LSgVv7D.png)
 ### **Silver Bullet Cluster Ammunition**
@@ -176,7 +176,7 @@ _Some are categorized by faction, and will only apply to weapons on Mechs belong
 ### **Improved Heavy Gauss Rifle**
 > Heavy Gauss only. Shots do consistent damage (1900) at all ranges. This is more damage at long range but less at short.
 
-
+***
 
 ![Draconis Combine upgrades](https://i.imgur.com/S3NvX8Y.png)
 ### **PPC Capacitors**
@@ -188,7 +188,7 @@ _Some are categorized by faction, and will only apply to weapons on Mechs belong
 ### **Explosive Pod**
 > Narc only. Replaced standard Homing Pod fired by Narc Launchers with an Explosive Pod that deals 400 damage.
 
-
+***
 
 ![Free Worlds League upgrades](https://i.imgur.com/GfoGSmz.png)
 
@@ -204,7 +204,7 @@ _Some are categorized by faction, and will only apply to weapons on Mechs belong
 ### **Semi-Guided Warheads/Smart Warheads**
 > LRMs only. Missiles can track targets being painted with TAG, becoming much more accurate.
 
-
+***
 
 ![Capellan Confederation upgrades](https://i.imgur.com/hQPZj5j.png)
 ### **Bola Pod**

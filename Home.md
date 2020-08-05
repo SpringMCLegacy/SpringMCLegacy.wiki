@@ -6,7 +6,7 @@ I have no idea how to build Wikis, but hopefully this will be a useful place to 
 
 **DEVELOPMENT/PLAYABILITY STATUS PREAMBLE**
 
-This work is heavily, heavily in progress, and is knee-deep in the SpringRTS development community, a cult-like walled compound of backwards indy game developers. If you are not from the Spring community, trying to play this game in its current state will be like trying to crack an alien language.
+This work is heavily, heavily in progress, and is knee-deep in the SpringRTS development community, a cult-like walled compound of backwards antisocial indy game developers. If you are not from the Spring community, trying to play this game in its current state will be like trying to crack an alien language.
 
 ### Welcome to the Mechcommander: Legacy Wiki!
 

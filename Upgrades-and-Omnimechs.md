@@ -45,7 +45,7 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 
 ## Mobility Upgrades
 
-### **Jump Boosters** 
+### **Improved Jump Jets** 
 > Increase Jump Range by 25%.
 
 ### **MASC**

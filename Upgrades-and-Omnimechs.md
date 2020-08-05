@@ -138,7 +138,7 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 > SRMs only. Missiles will apply heat damage to targets, but deal no damage.
 
 ### **Explosive Pods**
-> iNarc upgrade only. Transforms the iNarc Launcher into a damage-dealing weapon that does equal damage to an SRM-4 in one missile.
+> iNarc upgrade only. Transforms the iNarc Launcher with an explosive warhead that deals 400 damage.
 
 ### **ECM Pods**
 > iNarc upgrade only. When it hits it imparts a miniature ECM field effect that forces the target's sensors OFF for the duration of the pod. 

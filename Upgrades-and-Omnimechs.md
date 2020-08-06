@@ -182,6 +182,9 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 ### **INarc Haywire Pods**
 > iNarc upgrade only. Targets hit suffer a major accuracy reduction for the duration of the pod.
 
+### **LRM ARAD Warheads** ![](https://i.imgur.com/xOLw4LP.png)
+> LRMs only. Anti-Radiation warheads that have bonus tracking vs units with Active Probes or ECM, and can track them even through enemy ECM fields.
+
 ### **LRM Fragmentation Warheads** ![](https://i.imgur.com/xOLw4LP.png)
 > LRMs only. Each missile deals less damage, but has a large explosion radius and deals bonus damage to vehicles, turrets and outposts (except Garrisons).
 

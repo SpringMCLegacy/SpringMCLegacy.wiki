@@ -186,7 +186,7 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 > iNarc upgrade only. When it hits it imparts a miniature ECM field effect that forces the target's sensors OFF for the duration of the pod. 
 
 ### **INarc Haywire Pods**
-> iNarc upgrade only. Targets hit suffer a major accuracy reduction for the duration of the pod.
+> iNarc upgrade only. Targets hit suffer similar electronic disruption effect of PPC hits, but no damage.
 
 ### **LRM ARAD Warheads** ![](https://i.imgur.com/xOLw4LP.png)
 > LRMs only. Anti-Radiation warheads that have bonus tracking vs units with Active Probes or ECM, and can track them even through enemy ECM fields.

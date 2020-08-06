@@ -27,3 +27,6 @@ The other big difference is Perks can be selected up to 3 times, to truly specia
 
 ### Death From Above
 > Mech deals an additional 5% damage to both itself and its target from DFA attacks.
+
+### Salvager
+> Targets destroyed by this unit drop additional salvage.

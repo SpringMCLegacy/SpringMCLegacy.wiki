@@ -74,7 +74,7 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 > Improved Narc Launcher. 50% range increase and Homing Pod duration. It also unlocks additional iNarc Pod upgrades (see Offensive upgrades section).
 
 ### **MASC**
-> Myomer Accelerator Signal Circuitry. Gives a 25-50% increase to a Mech's running speed, but causes damage to its legs after prolonged use and generates heat. Incompatible with TSM.
+> Myomer Accelerator Signal Circuitry. Gives a 50% increase to a Mech's running speed, but causes damage to its legs after prolonged use and generates heat. Incompatible with TSM.
 
 ### **Mechanical Jump Booster**
 > Replaces the jet-propelled jump system of a Mech with a mechanical system. Removes the need to recharge after a jump, but halves jump distance. Incompatible with Directional Thrusters and Improved Jump Jets.

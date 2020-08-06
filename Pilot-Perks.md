@@ -17,7 +17,7 @@ The other big difference is Perks can be selected up to 3 times, to truly specia
 > Increases the heat level at which a Mech will begin slowing down its rate of fire.
 
 ### Jack Be Nimble
-> Increases leg turnrate.
+> Increases Mech's turning speed.
 
 ### Parkour!
 > Decreases the time it takes to initiate a jump.

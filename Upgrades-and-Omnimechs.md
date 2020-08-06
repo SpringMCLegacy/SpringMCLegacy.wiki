@@ -46,11 +46,8 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 
 ![Tactical Upgrades](https://i.imgur.com/07H2t8B.png)
 
-### **Angel ECM Suite** ![](https://i.imgur.com/9V2viw3.png)
-> Upgrade for Guardian ECM, giving it ECCM ability (the ability to nullify enemy ECM) and becomes immune to Bloodhound Active Probes. 
-
-### **Bloodhound Active Probe**
-> Upgrade for the Beagle Active Probe. Allows it to ignore Guardian ECM fields (but not Angel ECM) and detect Mechs with Stealth Armour. 
+### **AES**
+> Actuator Enhancement System. Increases rotational speed of torso and arms.
 
 ### **Coolant Pods**
 > Coolant Pods are a self-contained backup storage of extra freon coolant that can be injected into the Mech to offer an immediate emergency cooldown. Gives Mechs the "Coolant Flush" ability with 5 charges.
@@ -79,9 +76,6 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 ### **Mechanical Jump Booster**
 > Replaces the jet-propelled jump system of a Mech with a mechanical system. Removes the need to recharge after a jump, but halves jump distance. Incompatible with Directional Thrusters and Improved Jump Jets.
 
-### **AES**
-> Actuator Enhancement System. Increases rotational speed of torso and arms.
-
 ### **TSM**
 > Triple-Strength Myomer. Mech speed increases the hotter it gets, to a maximum of 50% speed boost at max heat. If we ever do melee attacks, will also increase the damage caused. Incompatible with MASC.
 
@@ -94,9 +88,6 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 ### **CASE**
 > AKA Cellular Ammunition Storage Equipment. Prevents extra damage to Mech from losing a weapon arm. Mech will take no damage when it loses an arm with a weapon.
 
-### **Laser Anti-Missile System**
-> Replaces conventional bullet-firing AMS with more effective Laser version.
-
 ### **Particle Field Damper**
 > Reduces the amount of time electronics are affected by "PPC effect" from PPC hits.
 
@@ -107,21 +98,22 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 > Jumpjet Mechs only. Damage taken by executing Death from Above attacks reduced by half. 
 
 ## Armours
+_Only one armour type can be taken at a time._
 
 ### **Ferro-Fibrous Armour**
-> Increases HP of Mech by 12%, but lowers mobility (turn speed and torso speed) by 12%. Incompatible with other Armours.
+> Increases HP of Mech by 12%, but lowers mobility (turn speed and torso speed) by 12%.
 
 ### **Hardened Armour**
-> Increases defense against special ammunition that increases damage, such as tandem-charge warheads and armour-piercing ammunition. Incompatible with other armour types.
+> Increases defense against special ammunition that increases damage, such as tandem-charge warheads and armour-piercing ammunition.
 
 ### **Heat-Dissipating Armour**
-> Makes the unit immune to heat damage from weapons like Flamers and PPCs. Incompatible with other armour types.
+> Makes the unit immune to heat damage from weapons like Flamers and PPCs.
 
 ### **Reactive Armour**
-> Increased defense against all missiles; damage from missile weapons reduced by 50%. Incompatible with other Armour types.
+> Increased defense against all missiles; damage from missile weapons reduced by 50%.
 
-### **Stealth Armour**
-> Capellan Confederation only. Requires an ECM suite (Guardian or Angel) to function. When Stealth Armor is activated, the Mech is invisible to enemy sensors, including Beagle Active Probes (but not Bloodhounds), can not be targeted by lock-on weapons, and any unit that shoots at it will suffer 25% accuracy reduction. However, the Mech will generate a moderate amount of heat, and will have its own sensors disabled (and thus be unable to use lock-on weapons itself). Deactivating the armour will return the Mech to "normal". Incompatible with other armour types.
+### **Stealth Armour** ![](https://i.imgur.com/hZokMeD.png)
+> Requires an ECM suite (Guardian or Angel) to function. When Stealth Armor is activated, the Mech is invisible to enemy sensors, including Beagle Active Probes (but not Bloodhounds), can not be targeted by lock-on weapons, and any unit that shoots at it will suffer 25% accuracy reduction. However, the Mech will generate a moderate amount of heat, and will have its own sensors disabled (and thus be unable to use lock-on weapons itself). Deactivating the armour will return the Mech to "normal".
 
 ***
 
@@ -211,3 +203,14 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 
 ### **SRM Tandem-Charge Warhead**
 > SRMs only. Doubles the amount of damage SRMs do, but has a 25% reduction in ammo capacity.
+
+
+
+## **Discarded Upgrades**
+_Either too complicated, not worth it, stupid, etc, but kept for posterity._
+
+### **Angel ECM Suite** ![](https://i.imgur.com/9V2viw3.png)
+> Upgrade for Guardian ECM, giving it ECCM ability (the ability to nullify enemy ECM) and becomes immune to Bloodhound Active Probes. 
+
+### **Bloodhound Active Probe**
+> Upgrade for the Beagle Active Probe. Allows it to ignore Guardian ECM fields (but not Angel ECM) and detect Mechs with Stealth Armour. 

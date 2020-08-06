@@ -79,9 +79,6 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 ### **Mechanical Jump Booster**
 > Replaces the jet-propelled jump system of a Mech with a mechanical system. Removes the need to recharge after a jump, but halves jump distance. Incompatible with Directional Thrusters and Improved Jump Jets.
 
-### **Salvage Armature**
-> Allows the Mech to collect Salvage. Available only to Mechs with Hands.
-
 ### **AES**
 > Actuator Enhancement System. Increases rotational speed of torso and arms.
 

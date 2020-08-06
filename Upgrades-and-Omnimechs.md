@@ -46,11 +46,8 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 
 ![Tactical Upgrades](https://i.imgur.com/07H2t8B.png)
 
-### **Actuator Enhancement System**
-> Increases a Mech's torso rotation and unit turning speeds.
-
-### **Angel ECM Suite**
-> Draconis Combine only. Upgrade for Guardian ECM, giving it ECCM ability (the ability to nullify enemy ECM) and becomes immune to Bloodhound Active Probes. 
+### **Angel ECM Suite** ![](https://i.imgur.com/9V2viw3.png)
+> Upgrade for Guardian ECM, giving it ECCM ability (the ability to nullify enemy ECM) and becomes immune to Bloodhound Active Probes. 
 
 ### **Bloodhound Active Probe**
 > Upgrade for the Beagle Active Probe. Allows it to ignore Guardian ECM fields (but not Angel ECM) and detect Mechs with Stealth Armour. 
@@ -75,9 +72,6 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 
 ### **Salvage Armature**
 > Allows the Mech to collect Salvage. Available only to Mechs with Hands.
-
-### **Transparent Aluminum Cockpit**
-> Increases the Mech's sector LOS range by 10%.
 
 ### **TSM**
 > Triple-Strength Myomer. Mech speed increases the hotter it gets, to a maximum of 50% speed boost at max heat. If we ever do melee attacks, will also increase the damage caused. Incompatible with MASC.

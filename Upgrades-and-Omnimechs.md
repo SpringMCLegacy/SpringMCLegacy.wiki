@@ -74,7 +74,7 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 > Myomer Accelerator Signal Circuitry. Gives a 50% increase to a Mech's running speed, but causes damage to its legs after prolonged use and generates heat. Incompatible with TSM.
 
 ### **Mechanical Jump Booster**
-> Replaces the jet-propelled jump system of a Mech with a mechanical system. Removes the need to recharge after a jump, but halves jump distance. Incompatible with Directional Thrusters and Improved Jump Jets.
+> Replaces the jet-propelled jump system of a Mech with a mechanical system. Removes the need to recharge after a jump, but halves jump distance, and damage to legs will make the system inoperable. Incompatible with Directional Thrusters and Improved Jump Jets.
 
 ### **TSM**
 > Triple-Strength Myomer. Mech speed increases the hotter it gets, to a maximum of 50% speed boost at max heat. If we ever do melee attacks, will also increase the damage caused. Incompatible with MASC.

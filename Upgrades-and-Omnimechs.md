@@ -133,6 +133,9 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 ## Weapons/Targeting
 _Many of these systems are incompatible with other, similar systems; Artemis IV, which makes missiles more accurate, is incompatible with ER LRMs, which have longer range. When a new upgrade is installed, any incompatible upgrades will be automatically removed._
 
+### **Anti-Aircraft Targeting Computer**
+> Increases accuracy of all ballistic and energy direct-fire weapons by 50% when targeting flying units, except weapons that fire in bursts (such as Pulse lasers, Ultra and Rotary autocannons and LBX shrapnel shot).
+
 ### **Apollo Fire Control System** ![](https://i.imgur.com/9V2viw3.png)
 > MRMs only. Increases accuracy in a similar manner to Artemis and Targeting Computers.
 
@@ -141,9 +144,6 @@ _Many of these systems are incompatible with other, similar systems; Artemis IV,
 
 ### **Artemis SRM Fire Control System**
 > Applies to SRMs only. Like the LRM version, increases accuracy of missiles if fired at targets in LOS (which they always are in the case of SRMs). Base cost multiplied by the number of SRM launchers.
-
-### **Anti-Aircraft Targeting Computer**
-> Increases accuracy of all ballistic and energy direct-fire weapons by 50% when targeting flying units, except weapons that fire in bursts (such as Pulse lasers, Ultra and Rotary autocannons and LBX shrapnel shot).
 
 ### **Extended Range LRMs**
 > Applies to LRMs only. Increases LRM range by 50%, but reduces ammo by 50% and will not receive tracking/damage bonus from TAG/Narc. Is incompatible with Artemis IV upgrade and LRM special ammo.

@@ -214,3 +214,6 @@ _Either too complicated, not worth it, stupid, etc, but kept for posterity._
 
 ### **Bloodhound Active Probe**
 > Upgrade for the Beagle Active Probe. Allows it to ignore Guardian ECM fields (but not Angel ECM) and detect Mechs with Stealth Armour. 
+
+### **Laser AMS**
+> Upgrade for AMS, replacing it with a more efficient laser.

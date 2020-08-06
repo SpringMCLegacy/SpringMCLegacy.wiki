@@ -7,6 +7,9 @@ The other big difference is Perks can be selected up to 3 times, to truly specia
 ### Dead Shot
 > Increases accuracy of all weapons.
 
+### Eagle Eye
+> Increases Sector LOS view range.
+
 ### Trigger Finger
 > Increases rate of fire of all weapons.
 
@@ -14,7 +17,7 @@ The other big difference is Perks can be selected up to 3 times, to truly specia
 > Increases the heat level at which a Mech will begin slowing down its rate of fire.
 
 ### Jack Be Nimble
-> Increases turnrate.
+> Increases leg turnrate.
 
 ### Parkour!
 > Decreases the time it takes to initiate a jump.

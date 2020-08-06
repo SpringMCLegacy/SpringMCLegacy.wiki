@@ -191,9 +191,6 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 ### **LRM ARAD Warheads** ![](https://i.imgur.com/xOLw4LP.png)
 > LRMs only. Anti-Radiation warheads that have bonus tracking vs units with Active Probes or ECM, and can track them even through enemy ECM fields.
 
-### **LRM Fragmentation Warheads** ![](https://i.imgur.com/xOLw4LP.png)
-> LRMs only. Each missile deals less damage, but has a large explosion radius and deals bonus damage to vehicles, turrets and outposts (except Garrisons).
-
 ### **LRM Inferno Warheads**
 > LRMs only. Missiles will apply heat damage to targets, but deal no damage.
 

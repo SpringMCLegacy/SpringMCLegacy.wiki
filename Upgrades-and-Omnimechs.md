@@ -129,7 +129,7 @@ _Only one armour type can be taken at a time._
 _Many of these systems are incompatible with other, similar systems; Artemis IV, which makes missiles more accurate, is incompatible with ER LRMs, which have longer range. When a new upgrade is installed, any incompatible upgrades will be automatically removed._
 
 ### **Anti-Aircraft Targeting Computer**
-> Increases accuracy of all ballistic and energy direct-fire weapons by 50% when targeting flying units, except weapons that fire in bursts (such as Pulse lasers, Ultra and Rotary autocannons and LBX shrapnel shot).
+> Increases accuracy of all ballistic and energy direct-fire weapons by 50% when targeting flying units, except weapons that fire in bursts (such as Pulse lasers, Ultra and Rotary autocannons and LBX shrapnel shot). Incompatible with standard Targeting Computer.
 
 ### **Apollo Fire Control System** ![](https://i.imgur.com/9V2viw3.png)
 > MRMs only. Increases accuracy in a similar manner to Artemis and Targeting Computers.
@@ -156,7 +156,7 @@ _Many of these systems are incompatible with other, similar systems; Artemis IV,
 > Gauss Rifles only. Transforms the Gauss into an LBX-like weapon that fires 15 flechette rounds. Incompatible with Quickcharging Capacitors.
 
 ### **Targeting Computer**
-> Increases the accuracy of all ballistic and energy direct-fire weapons by 25%, except weapons which fire in bursts (such as Pulse lasers, Ultra and Rotary autocannons and LBX shrapnel shot).
+> Increases the accuracy of all ballistic and energy direct-fire weapons by 25%, except weapons which fire in bursts (such as Pulse lasers, Ultra and Rotary autocannons and LBX shrapnel shot). Incompatible with AA Targeting Computer.
 
 ***
 ## Special Ammunition

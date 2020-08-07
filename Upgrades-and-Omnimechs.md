@@ -110,16 +110,19 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 _Only one armour type can be taken at a time._
 
 ### **Ferro-Fibrous Armour**
-> Increases HP of Mech by 12%, but lowers mobility (turn speed and torso speed) by 12%.
+> A general 12% increase in damage resistance against all forms of damage.
 
 ### **Hardened Armour**
-> Increases defense against special ammunition that increases damage, such as tandem-charge warheads and armour-piercing ammunition.
+> 25% increased defense against special ammunition that increases damage, such as tandem-charge warheads and armour-piercing ammunition.
 
 ### **Heat-Dissipating Armour**
 > Makes the unit immune to heat damage from weapons like Flamers and PPCs.
 
 ### **Reactive Armour**
-> Increased defense against all missiles; damage from missile weapons reduced by 50%.
+> 25% increased defense against all missiles; damage from missile weapons reduced by 50%.
+
+### **Reflec Armour**
+> 25% increased defense against damage from energy weapons - Lasers, PPCs and Plasma weapons.
 
 ### **Stealth Armour** ![](https://i.imgur.com/hZokMeD.png)
 > Requires an ECM suite (Guardian or Angel) to function. When Stealth Armor is activated, the Mech is invisible to enemy sensors, including Beagle Active Probes (but not Bloodhounds), can not be targeted by lock-on weapons, and any unit that shoots at it will suffer 25% accuracy reduction. However, the Mech will generate a moderate amount of heat, and will have its own sensors disabled (and thus be unable to use lock-on weapons itself). Deactivating the armour will return the Mech to "normal".

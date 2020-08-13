@@ -1,20 +1,20 @@
-Upgrades are special modules, enhacenements or pieces of equipment that can be bought and applied to Mechs. Upgrades can only be purchased by having your Mech enter a Mobile Mechbay or DropShip, like it would for repairs. This allows you to tweak and improve your Mechs.
+Mods are special modules, enhancements or pieces of equipment that can be bought and installed onto your Mechs to greatly boost performance or add new abilities. They are installed via an Upgraded Field Mechbay; loading a Mech into a Bay will show a menu of available mods that can be added to the Mech.
 
-Many Mechs come with special equipment already installed.
+These mods differ from the hardwired, factory-built equipment Mechs come with, like Active Probes or ECM.
 
-Upgrades are permanent; once they are attached they can not be removed and will remain on the Mech until it is destroyed. There is no limit to the number of different upgrades you can apply to a Mech -- you are only limited to having one of each type. Obviously, Upgrades that only affect certain equipment will only be available to Mechs that have that special equipment. A Mech that doesn't have a Narc Launcher will find a Beacon Battery upgrade useless.
-
-A handful of Upgrades are only available to certain factions. These mostly pertain to Weapon Upgrades, as each Inner Sphere faction has developed unique weapon specializations due to their military doctrines.
+Not all mods are available to all Mechs. Mods that upgrade a piece of equipment a Mech doesn't have won't be available. Furthermore, some mods are unique to a specific faction, particularly alternate ammunition types.
 
 ## Omnimechs and 'Omnitech'
 
-Under most circumstances, the weapons and hardware a Mech has are an integral part of its construction, hard-wired into its frames and requiring extensive factory refits to change or remove. Omnimechs are an advanced type of Mech designed to allow for modular, easily-customizable hardpoints for equipment and weapons to allow them to remove and replace this hardware much more easily. This modular design prevents extensive upgrading like normal Mechs, so Omnimechs don't have access to Upgrades. Instead, they'll be able to completely change their configurations in Mechbays, totally revamping their loadouts and giving them a huge amount of flexibility. Whereas a player with a standard Mech would have to buy an entirely new Mech to adapt or counter the enemy, players with an Omnimech can simply swap the Omnimech's weapons for something more useful. 
+Omnimechs are a special type of Mech, invented by the Clans but adopted by the Inner Sphere powers (particularly the Draconis Combine). They are designed to be extremely modular, with most of their weapons easily exchangeable - each Omnimech in the game has several configurations, starting with the 'Prime' configuration and then having additional variants named 'A', 'B', 'C' and so on. Whereas standard Mechs would require weeks or months to undergo a factory refit to change its weapon loadout, Omnimechs can refit in an Upgraded Field Mechbay in a very short timespan. In game terms what this means is that an Omnimech can quickly swap between the different configurations of the base model - an Avatar Prime, for example, can swap to an Avatar A, B or C as the player sees fit, depending on what kind of Mech they need at the time. This swapping costs Salvage to perform, however.
+
+The downside is that Omnimechs can not have Mods applied - they trade the ability to specialize with Mods in order to be extremely customizable. 
 
 ## Salvage
 
-In the cases of both Upgrades and Omnimech configuration swaps, Salvage is the currency they use instead of C-Bills. See the [[Economy]] page for more details.
+In the cases of both Mods and Omnimech configuration swaps, Salvage is the currency they use instead of C-Bills. See the [[Economy]] page for more details.
 
-# Equipment NOT available as Upgrades
+# Equipment NOT available as Mods
 
 _These pieces of equipment are too integral to the design of a Battlemech to be added in a field Mechbay; they require extensive factory refits and shuffling of internal equipment, and thus are only available on Mech variants factory-built to include them - in other words, the only way Mechs can have these is if they come pre-built with them._
 
@@ -45,9 +45,9 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 ### **XL Engines**
 > Lightweight engines that allow Mechs to save weight while maintaining the same speed profile. However, they are more fragile than standard engines and susceptible to catastrophic damage. 
 
-# Equipment available as Upgrades.
+# Equipment available as Mods.
 
-![Tactical Upgrades](https://i.imgur.com/07H2t8B.png)
+![Tactical Mods](https://i.imgur.com/07H2t8B.png)
 
 ## Mobility
 
@@ -90,7 +90,7 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 
 ***
 
-![Defensive Upgrades](https://i.imgur.com/hyTUTss.png)
+![Defensive Mods](https://i.imgur.com/hyTUTss.png)
 
 ## Equipment
 
@@ -129,7 +129,7 @@ _Only one armour type can be taken at a time._
 
 ***
 
-![Offensive Upgrades](https://i.imgur.com/8oCZ0GQ.png)
+![Offensive Mods](https://i.imgur.com/8oCZ0GQ.png)
 
 ## Weapons/Targeting
 _Many of these systems are incompatible with other, similar systems; Artemis IV, which makes missiles more accurate, is incompatible with ER LRMs, which have longer range. When a new upgrade is installed, any incompatible upgrades will be automatically removed._
@@ -165,6 +165,7 @@ _Many of these systems are incompatible with other, similar systems; Artemis IV,
 > Increases the accuracy of all ballistic and energy direct-fire weapons by 25%, except weapons which fire in bursts (such as Pulse lasers, Ultra and Rotary autocannons and LBX shrapnel shot). Incompatible with AA Targeting Computer.
 
 ***
+
 ## Special Ammunition
 _These upgrades replace the standard default ammunition of a weapon. Some types of weapon upgrades will prevent the use of special ammunition, such as Extended Range LRMs, while others will not._
 
@@ -218,7 +219,7 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 
 
 
-## **Discarded Upgrades**
+## **Discarded Mods**
 _Either too complicated, not worth it, stupid, etc, but kept for posterity._
 
 ### **Angel ECM Suite** ![](https://i.imgur.com/9V2viw3.png)

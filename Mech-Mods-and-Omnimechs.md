@@ -191,7 +191,7 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 > iNarc upgrade only. Targets hit suffer similar electronic disruption effect of PPC hits, but no damage.
 
 ### **LRM ARAD Warheads** ![](https://i.imgur.com/xOLw4LP.png)
-> LRMs only. Anti-Radiation warheads that have bonus tracking vs units with Active Probes or ECM, and can track them even through enemy ECM fields.
+> LRMs only. Anti-Radiation warheads that can fire at units with ECM, though not at other units inside ECM, but have poorer tracking against non-ECM targets.
 
 ### **LRM Inferno Warheads**
 > LRMs only. Missiles will apply heat damage to targets, but deal no damage.

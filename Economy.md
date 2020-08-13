@@ -12,13 +12,17 @@ The third method is by capturing Beacons. You earn a small chunk of C-Bills for 
 
 Warning: At the time of this writing, Salvage is not yet implemented in-game.
 
-Salvage is the second form of currency used for Mech Upgrades and Omnimech config swaps. It is a more ambiguous concept than C-Bills, and represents salvaging the battlefield for spare parts, extra weapons and working components from wrecked Mechs and Vehicles. The bigger the wreck, the more Salvage it will yield.
+Salvage is the second form of currency used for Mech Upgrades and Omnimech config swaps. It is a more ambiguous concept than C-Bills, and represents salvaging the battlefield for spare parts, extra weapons and working components from wrecked Mechs and Vehicles.
 
-A unit of Salvage roughly equates to a ton of usable 'stuff' picked up from the battlefield. Upgrades and Omni swaps require a certain amount of Salvage to perform, depending on the the actual Upgrade, or how many tons of equipment an Omnimech is re-equipping. 
+Salvage is dropped when a Mech or Vehicle is destroyed. By default, a destroyed unit will drop a single piece of Salvage that will "pop" off and land nearby. A blown-off arm will also leave behind salvage.
 
-Salvage is earned only a handful of ways. The first and foremost is by placing a Salvager Outpost on a beacon; this releases an automated Battlefield Recovery Vehicle (BRV) that scours the nearby area for salvage, returning to deposit it at the Outpost. 
+Salvage can be "picked up" by a Mech simply moving over it. It is then added to the player's Salvage pool and can be used for Mods and Omnimech swaps.
 
-The second is an Salvage Bin Upgrade for Mechs themselves, allowing players to directly salvage wrecks with their Mech. This actually requires effort from the player, but allows you to go after the juiciest wrecks.
+One other source of Salvage is the BRV - Battlemech Recovery Vehicle upgrade for the Field Mechbay. It is a heavy vehicle with recovery equipment that will scour the map collecting Salvage for you, as well as recovering entire wrecks.
+
+### Battlemech Recovery
+
+The BRV won't just Roomba up random bits of Salvage - it can also recover entire wrecks. Both Vehicle and Battlemech wrecks can be recovered and brought back to the Mechbay, where they will yield a large lump sum of Salvage. Battlemech wrecks will become available for you to rebuild and add to your forces (if within your Weight and C3 limits), allowing you to salvage and field powerful enemy Mechs. 
 
 ### Mech Tonnage
 
@@ -26,4 +30,4 @@ Weight is an important factor in space travel, particularly when it comes to fer
 
 ### C3 Network - Command, Control & Communication
 
-Begrudgingly, we also use yet another "resource" to determine the size of your force in the form of your C3 Network. This represents the information network between all of your Mechs, and at the start of a match you will only have enough bandwidth to control a squadron of four Mechs. You can build C3 Network Outposts at Beacons to increase this number by four up to two times, allowing for a total maximum of 12 Mechs. I want to get rid of this mechanic and simply limit players to 4 Mechs.
+We also use yet another "resource" to determine the size of your force in the form of your C3 Network. This represents the information network between you, the Commander, and all of your Mechs, and at the start of a match you will only have enough bandwidth to control a lance (squad) of four Mechs. You can build C3 Network Outposts at Beacons to increase this number by four up to two times, allowing for a total maximum of 12 Mechs that you can directly control. If you should lose a C3 Outpost, any Mechs that you lose the ability to control will simply hold position until control can be reestablished. They will engage enemies they detect but you will not be able to control them until you build another C3 Outpost, at which point they will again rejoin your command structure.

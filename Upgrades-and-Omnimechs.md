@@ -39,6 +39,9 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 ### **TAG Laser**
 > Also technically a weapon, fires a powerful laser designator that allows lock-on missiles to accurately home in on anything it hits, ignoring ECM and other disruptions. Will also allow Arrow missiles to lock-on and track a target.
 
+### **MASC**
+> Myomer Accelerator Signal Circuitry. Gives a 50% increase to a Mech's running speed, but causes damage to its legs after prolonged use and generates heat.
+
 ### **XL Engines**
 > Lightweight engines that allow Mechs to save weight while maintaining the same speed profile. However, they are more fragile than standard engines and susceptible to catastrophic damage. 
 
@@ -60,11 +63,8 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 ### **Mechanical Jump System**
 > Replaces the jet-propelled jump system of a Mech with a mechanical system. Removes the need to recharge after a jump, but halves jump distance, and damage to legs will make the system inoperable. Incompatible with Directional Thrusters and Improved Jump Jets.
 
-### **MASC**
-> Myomer Accelerator Signal Circuitry. Gives a 50% increase to a Mech's running speed, but causes damage to its legs after prolonged use and generates heat. Incompatible with TSM.
-
-### **TSM**
-> Triple-Strength Myomer. Mech speed increases the hotter it gets, to a maximum of 50% speed boost at max heat. If we ever do melee attacks, will also increase the damage caused. Incompatible with MASC.
+### **Supercharger**
+> Attaches directly to the engine to boost performance, increasing running speed by 50%. However, prolonged use will permanently damage the engine, disabling the ability to run at all. Stackable with MASC.
 
 ## Heat System
 

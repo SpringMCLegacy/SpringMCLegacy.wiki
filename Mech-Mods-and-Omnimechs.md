@@ -215,7 +215,7 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 > SRMs only. Missiles will apply heat damage to targets, but deal no damage.
 
 ### **SRM Tandem-Charge Warhead**
-> SRMs only. Doubles the amount of damage SRMs do, but has a 25% reduction in ammo capacity.
+> SRMs only. Doubles the amount of damage SRMs do, but halves ammo capacity.
 
 
 

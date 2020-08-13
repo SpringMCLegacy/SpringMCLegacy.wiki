@@ -113,13 +113,13 @@ _Only one armour type can be taken at a time._
 > A general 12% increase in damage resistance against all forms of damage.
 
 ### **Hardened Armour**
-> 25% increased defense against special ammunition that increases damage, such as tandem-charge warheads and armour-piercing ammunition.
+> 25% increased defense against all damage and nullifies the double-damage done by Autocannon Armour Piercing ammo and SRM Tandem-Charge warheads, but speed, acceleration and leg turn rate reduced by 20%. 
 
 ### **Heat-Dissipating Armour**
 > Makes the unit immune to heat damage from weapons like Flamers and PPCs.
 
 ### **Reactive Armour**
-> 25% increased defense against all missiles; damage from missile weapons reduced by 50%.
+> 25% increased defense against all missiles. 
 
 ### **Reflec Armour**
 > 25% increased defense against damage from energy weapons - Lasers, PPCs and Plasma weapons.

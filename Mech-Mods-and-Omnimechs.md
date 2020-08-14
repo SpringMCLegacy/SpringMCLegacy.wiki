@@ -178,6 +178,9 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 ### **Autocannon Caseless Ammunition** ![](https://i.imgur.com/7FSB2G2.png)
 > Autocannons only. Increases ammunition storage by 50%.
 
+### **Autocannon Hypervelocity Ammunition** ![](https://i.imgur.com/hZokMeD.png)
+> AC2, AC5 and AC10 only. Has 25% increased range over standard autocannon ammunition, but a 25% reduction in ammo capacity. 
+
 ### **Arrow Homing Missile** ![](https://i.imgur.com/hZokMeD.png)
 > Arrow Artillery missile only. Allows Arrow missiles to track targets being painted with TAG, becoming much more accurate.
 

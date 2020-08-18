@@ -200,7 +200,7 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 > LRMs only. Missiles will apply heat damage to targets, but deal no damage.
 
 ### **LRM Mag-Pulse Warheads** ![](https://i.imgur.com/xOLw4LP.png)
-> LRMs only. Mag-Pulse Warheads effectively deal the heat and electronic disruption effect of PPC hits, but no damage.
+> LRMs only. Mag-Pulse Warheads deal the electronic disruption effect of PPC hits, but no damage.
 
 ### **LRM Semi-Guided Warheads/Smart Warheads** ![](https://i.imgur.com/xOLw4LP.png)
 > LRMs only. Missiles can track targets being painted with TAG, becoming much more accurate.

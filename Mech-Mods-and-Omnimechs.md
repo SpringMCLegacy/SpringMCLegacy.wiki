@@ -8,7 +8,7 @@ Not all mods are available to all Mechs. Mods that upgrade a piece of equipment 
 
 Omnimechs are a special type of Mech, invented by the Clans but adopted by the Inner Sphere powers (particularly the Draconis Combine). They are designed to be extremely modular, with most of their weapons easily exchangeable - each Omnimech in the game has several configurations, starting with the 'Prime' configuration and then having additional variants named 'A', 'B', 'C' and so on. Whereas standard Mechs would require weeks or months to undergo a factory refit to change its weapon loadout, Omnimechs can refit in an Upgraded Field Mechbay in a very short timespan. In game terms what this means is that an Omnimech can quickly swap between the different configurations of the base model - an Avatar Prime, for example, can swap to an Avatar A, B or C as the player sees fit, depending on what kind of Mech they need at the time. This swapping costs Salvage to perform, however.
 
-The downside is that Omnimechs can not have Mods applied - they trade the ability to specialize with Mods in order to be extremely customizable. 
+The downside is that Omnimechs can not utilize many mods.  
 
 ## Salvage
 

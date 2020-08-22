@@ -51,9 +51,9 @@ _Battlemech profiles © KitLightning on DeviantArt_
 
 The units you control are Battlemechs, advanced bipedal warmachines armed with an array of weapons piloted by a single individual. The weapons a Mech has can be seen in their Unit Card when it is selected. Every Mech is different, and their quirks, strengths, weaknesses and abilities are too dizzying to go into here, but we'll try to make a comprehensive wiki entry for them. For the time being, the burden will really be on the player to learn each Mech and the weapons they come with.
 
-That said, Mechs have more than just weapons. When selecting a Mech in the Order Menu, or selecting an existing Mech, any additional ability-unlocking equipment on the Mech will appear next to its name in colour-coordinated [square brackets]. Some of these equipments will unlock active abilities, like Jumping or MASC (sprinting) which only activate when you activate them. Others are passive, like Electronic Countermeasures, Anti-Missile Systems and Active Probes, and their effect is always on. You can find out more information about all the special gear Mechs can have on the [[Special Equipment]] page.
+That said, Mechs have more than just weapons. When selecting a Mech in the Order Menu, or selecting an existing Mech, any additional ability-unlocking equipment on the Mech will appear next to its name in colour-coordinated [square brackets]. Some of these equipments will unlock active abilities, like Jumping or MASC (sprinting) which only activate when you activate them. Others are passive, like Electronic Countermeasures, Anti-Missile Systems and Active Probes, and their effect is always on.
 
-Most Battlemechs can also be Upgraded with additional gear that can boost their performance. See the [[Mech Mods and Omnimechs|Mech-Mods-and-omnimechs]] page for more on that.
+Most Battlemechs can also be modified with additional gear, or Mods, that can boost their performance. See the [[Mech Mods and Omnimechs|Mech-Mods-and-omnimechs]] page for more on that.
 
 ### Line-of-Sight, Radar & Other Sensors
 

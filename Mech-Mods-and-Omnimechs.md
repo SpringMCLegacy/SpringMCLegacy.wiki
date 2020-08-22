@@ -6,13 +6,17 @@ Not all mods are available to all Mechs. Mods that upgrade a piece of equipment 
 
 ## Omnimechs and 'Omnitech'
 
-Omnimechs are a special type of Mech, invented by the Clans but adopted by the Inner Sphere powers (particularly the Draconis Combine). They are designed to be extremely modular, with most of their weapons easily exchangeable - each Omnimech in the game has several configurations, starting with the 'Prime' configuration and then having additional variants named 'A', 'B', 'C' and so on. Whereas standard Mechs would require weeks or months to undergo a factory refit to change its weapon loadout, Omnimechs can refit in an Upgraded Field Mechbay in a very short timespan. In game terms what this means is that an Omnimech can quickly swap between the different configurations of the base model - an Avatar Prime, for example, can swap to an Avatar A, B or C as the player sees fit, depending on what kind of Mech they need at the time. This swapping costs Salvage to perform, however.
+Omnimechs are a special type of Mech that are designed to be highly modular and able to reconfigure their entire arsenal in a short period of time. Whereas normal Mechs would require extensive factory refits lasting weeks or months in order to change their weapons loadouts, Omnimechs have a modular Pod system that allows them to adapt to virtually any situation with little preparation.
 
-The downside is that Omnimechs can not utilize many mods.  
+Each Omnimech has a number of "configurations" that players can swap between. The Avatar, for example, has its base "Prime" configuration, as well as "A", "B" and "C" configurations, all of which have very different weapon loadouts, capabilities, and battlefield roles. 
+
+The downside to this system is that Omnimechs can not make use of mods, and can not change their structural components, armour, internal equipment or any other technology that isn't pod-mounted. Omnimechs can, however, use different ammunition types.
+
+Omni configurations can be changed in an upgraded Field Mechbay. Instead of a selection of mods, players will see a menu showing the different configurations that their Mech can reconfigure into (as well as a menu for different ammunition, if applicable). Swapping configurations costs Salvage.
 
 ## Salvage
 
-In the cases of both Mods and Omnimech configuration swaps, Salvage is the currency they use instead of C-Bills. See the [[Economy]] page for more details.
+In the cases of both Mods and Omnimech configuration swaps, Salvage is the currency used to purchase them, instead of C-Bills. See the [[Economy]] page for more details.
 
 # Equipment NOT available as Mods
 

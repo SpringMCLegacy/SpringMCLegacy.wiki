@@ -10,24 +10,24 @@ The third method is by capturing Beacons. You earn a small chunk of C-Bills for 
 
 ### Salvage
 
-Warning: At the time of this writing, Salvage is not yet implemented in-game.
+Salvage is a secondary form of currency used to purchase Modifications and Omnimech configuration changes.
 
-Salvage is the second form of currency used for Mech Upgrades and Omnimech config swaps. It is a more ambiguous concept than C-Bills, and represents salvaging the battlefield for spare parts, extra weapons and working components from wrecked Mechs and Vehicles.
+Salvage can be earned in a couple of ways. The first is by destroying enemy units; every Mech or vehicle destroyed will drop a piece of salvage that can be collected. Mech Arms liberated from their bodies by damage will also leave behind Salvage when they land.
 
-Salvage is dropped when a Mech or Vehicle is destroyed. By default, a destroyed unit will drop a single piece of Salvage that will "pop" off and land nearby. A blown-off arm will also leave behind salvage.
+The second way is via collecting randomized, secret stashes or caches of Salvage pre-seeded on maps. These are invisible until spotted and won't show up on radar, so look carefully during games to spot them. Once opened, a Salvage Cache will drop a pickup worth 5-10 Salvage.
 
-Salvage can be "picked up" by a Mech simply moving over it. It is then added to the player's Salvage pool and can be used for Mods and Omnimech swaps.
+Salvage is picked up by simply moving a Mech onto it. It automatically gets collected and added to your Salvage pool. Battlemech Recovery Vehicles (BRVs) will also collect any Salvage it comes across.
 
-One other source of Salvage is the BRV - Battlemech Recovery Vehicle upgrade for the Field Mechbay. It is a heavy vehicle with recovery equipment that will scour the map collecting Salvage for you, as well as recovering entire wrecks.
+### Battlemech Recovery Vehicle
 
-### Battlemech Recovery
-
-The BRV won't just Roomba up random bits of Salvage - it can also recover entire wrecks. Both Vehicle and Battlemech wrecks can be recovered and brought back to the Mechbay, where they will yield a large lump sum of Salvage. Battlemech wrecks will become available for you to rebuild and add to your forces (if within your Weight and C3 limits), allowing you to salvage and field powerful enemy Mechs. 
+The BRV won't just Roomba up random bits of Salvage - it can also recover entire wrecks. Both Vehicle and Battlemech wrecks can be recovered and brought back to the Mechbay, where they will yield a large lump sum of Salvage. Battlemech wrecks salvaged in this way can also be purchased, using Salvage, allowing you to recover powerful Mechs, including enemy ones.
 
 ### Mech Tonnage
 
-Weight is an important factor in space travel, particularly when it comes to ferrying objects between a planet's surface and orbit. Your Mech force will be limited by Weight, factoring in the total weight of all Mechs vs your maximum Tonnage. Matches start at 200 tons -- enough for four 50-ton mechs, or two 100-ton Mechs, or one 80-ton Mech and three 40-ton Mechs, whatever combination. Upgrading your DropShip to a larger model will increase this tonnage, to a maximum of 350. You won't be able to field four 100-ton Atlas Mechs, for example, but you can field three of them plus a 50-ton support Mech.
+Weight is an important factor in space travel, particularly when it comes to ferrying objects between a planet's surface and orbit. The forces under your command will be limited by Weight, factoring in the total weight of all Mechs vs the maximum Tonnage your transportation assets - Dropships - can carry. Matches start at 200 tons -- enough for four 50-ton mechs, or two 100-ton Mechs, or one 80-ton Mech and three 40-ton Mechs, whatever combination. Upgrading your DropShip to a larger model will increase this tonnage, to a maximum of 400. 
 
 ### C3 Network - Command, Control & Communication
 
 We also use yet another "resource" to determine the size of your force in the form of your C3 Network. This represents the information network between you, the Commander, and all of your Mechs, and at the start of a match you will only have enough bandwidth to control a lance (squad) of four Mechs. You can build C3 Network Outposts at Beacons to increase this number by four up to two times, allowing for a total maximum of 12 Mechs that you can directly control. If you should lose a C3 Outpost, any Mechs that you lose the ability to control will simply hold position until control can be reestablished. They will engage enemies they detect but you will not be able to control them until you build another C3 Outpost, at which point they will again rejoin your command structure.
+
+Ultimately, you can control only as many Mechs as your C3 and weight limits allow. This could mean four 100-ton Mechs, or twelve 30-ton Mechs. 

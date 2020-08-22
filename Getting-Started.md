@@ -53,7 +53,7 @@ The units you control are Battlemechs, advanced bipedal warmachines armed with a
 
 That said, Mechs have more than just weapons. When selecting a Mech in the Order Menu, or selecting an existing Mech, any additional ability-unlocking equipment on the Mech will appear next to its name in colour-coordinated [square brackets]. Some of these equipments will unlock active abilities, like Jumping or MASC (sprinting) which only activate when you activate them. Others are passive, like Electronic Countermeasures, Anti-Missile Systems and Active Probes, and their effect is always on. You can find out more information about all the special gear Mechs can have on the [[Special Equipment]] page.
 
-Most Battlemechs can also be Upgraded with additional gear that can boost their performance. See the [[Upgrades and Omnimechs|Upgrades-and-omnimechs]] page for more on that.
+Most Battlemechs can also be Upgraded with additional gear that can boost their performance. See the [[Mech Mods and Omnimechs|Mech-Mods-and-omnimechs]] page for more on that.
 
 ### Line-of-Sight, Radar & Other Sensors
 

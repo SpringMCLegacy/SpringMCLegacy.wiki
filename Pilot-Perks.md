@@ -22,6 +22,14 @@ Unless otherwise specified, each Perk increases its associated stat by 5%, for a
 ![](https://github.com/SpringMCLegacy/SpringMCLegacy/blob/master/bitmaps/ui/perks/eagleeye.png?raw=true)
 > Increases cockpit view range.
 
+### King of the Hill
+![](https://github.com/SpringMCLegacy/SpringMCLegacy/blob/master/bitmaps/ui/perks/kingofthehill.png?raw=true)
+> Increases capture speed.
+
+### Pinata
+![](https://github.com/SpringMCLegacy/SpringMCLegacy/blob/master/bitmaps/ui/perks/pinata.png?raw=true)
+> Targets destroyed by this unit drop an additional salvage piece per level.
+
 ### Peak Condition
 ![](https://github.com/SpringMCLegacy/SpringMCLegacy/blob/master/bitmaps/ui/perks/peakcondition.png?raw=true)
 > Increases Mech's turning speed.
@@ -30,14 +38,6 @@ Unless otherwise specified, each Perk increases its associated stat by 5%, for a
 ![](https://github.com/SpringMCLegacy/SpringMCLegacy/blob/master/bitmaps/ui/perks/parkour.png?raw=true)
 > Decreases the time it takes to initiate a jump.
 
-### King of the Hill
-![](https://github.com/SpringMCLegacy/SpringMCLegacy/blob/master/bitmaps/ui/perks/kingofthehill.png?raw=true)
-> Increases capture speed.
-
 ### Cannonball
 ![](https://github.com/SpringMCLegacy/SpringMCLegacy/blob/master/bitmaps/ui/perks/cannonball.png?raw=true)
 > Mech deals additional damage to its target from DFA attacks.
-
-### Pinata
-![](https://github.com/SpringMCLegacy/SpringMCLegacy/blob/master/bitmaps/ui/perks/pinata.png?raw=true)
-> Targets destroyed by this unit drop an additional salvage piece per level.

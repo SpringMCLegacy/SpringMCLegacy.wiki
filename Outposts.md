@@ -11,8 +11,8 @@ Outposts serve as supportive structures, each having their own specific use and 
 ### Automated Turret Control 
 > A short-range control station that can be used to control unmanned defensive turrets. The turrets themselves can be selected from the Turret Control building and will deploy from orbit. Can be upgraded to expand the number of turrets it can control.
 
-### Salvage Yard
-> An outpost where salvage can be collected and processed. Spawns a Battlemech Recovery Vehicle (BRV), which automatically scours the surrounding area for salvage which is brought back to the Yard for processing. Can be upgraded with a VTOL pad and the ability to spawn a VTOL recovery unit.
+### Orbital Uplink
+> An outpost which handles communications with orbital assets. Can call for an orbital bombardment strike. Can be upgraded with calls for Aero sorties against point targets and the Avenger assault dropship for a devastating strafing run.
 
 ### EWAR Facility
 > An outpost that provides various Electronic Warfare functions, beginning with a long-range Active Probe and Seismic Sensor. Can be upgraded to include an ECM generator for added electronic protection. 

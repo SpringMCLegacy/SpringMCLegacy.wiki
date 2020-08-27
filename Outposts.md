@@ -14,6 +14,8 @@ Outposts serve as supportive structures, each having their own specific use and 
 ### Orbital Uplink
 > An outpost which handles communications with orbital assets. Can call for an orbital bombardment strike. Can be upgraded with calls for Aero sorties against point targets and the Avenger assault dropship for a devastating strafing run.
 
-### EWAR Facility
-> An outpost that provides various Electronic Warfare functions, beginning with a long-range Active Probe and Seismic Sensor. Can be upgraded to include an ECM generator for added electronic protection. 
+### Seismic Detector
+> An advanced ground-penetrating sensor that can detect even the smallest vibrations, such as those made by the footsteps of giant walking robots that weigh up to 100 tons. Upgrading the Detector increases the frequency of "pings" that go out.
 
+### EWAR Support Facility
+> An outpost that provides various supportive Electronic Warfare functions to give comprehensive informational coverage over a large area around the beacon. The base outpost has an Active Probe, which can be upgraded to include a defensive ECM emitter, and an automated TAG artillery designator system. 

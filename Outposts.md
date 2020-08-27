@@ -2,6 +2,9 @@ Outposts are pre-fabricated structures that can be deployed at captured Beacons.
 
 Outposts serve as supportive structures, each having their own specific use and role. Each can be upgraded, similar to Mechs, to expand their functionality.
 
+### Vehicle Landing Pad
+> A durable landing pad designed to handle the disembarkation of friendly militia forces - building one will send in allied AI-controlled vehicles to help you on the battlefield. The pad can be upgraded to allow for heavier vehicles, as well as allow you to construct additional landing craft to increase the rate of deployment.
+
 ### Field Mechbay
 > A lightweight gantry with robotic armatures to allow the repair and re-arming of your Mechs. Upgrading to an Advanced Mechbay allows the installation of Mech Upgrades and swapping Omnimech configs.
 
@@ -18,4 +21,7 @@ Outposts serve as supportive structures, each having their own specific use and 
 > An advanced ground-penetrating sensor that can detect even the smallest vibrations, such as those made by the footsteps of giant walking robots that weigh up to 100 tons. Upgrading the Detector increases the frequency of "pings" that go out.
 
 ### EWAR Support Facility
-> An outpost that provides various supportive Electronic Warfare functions to give comprehensive informational coverage over a large area around the beacon. The base outpost has an Active Probe, which can be upgraded to include a defensive ECM emitter, and an automated TAG artillery designator system. 
+> An outpost that provides various supportive Electronic Warfare functions to give comprehensive informational coverage over a large area around the beacon. The base outpost has an Active Probe, which can be upgraded to include a defensive ECM emitter, and an automated TAG artillery designator system.
+
+### Salvage Yard
+> An outpost dedicated to the collection and processing of salvage. It includes a Battlemech Recovery Vehicle (BRV), an automated vehicle that will wander the map and collect bits of Salvage, as well as salvage entire wrecks. Can be upgraded to a Heavy BRV capable of bringing whole wrecks back to the Yard which can then be added to your forces, and a VTOL version capable of much more efficient recovery. 

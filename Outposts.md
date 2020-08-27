@@ -23,5 +23,8 @@ Outposts serve as supportive structures, each having their own specific use and 
 ### EWAR Support Facility
 > An outpost that provides various supportive Electronic Warfare functions to give comprehensive informational coverage over a large area around the beacon. The base outpost has an Active Probe, which can be upgraded to include a defensive ECM emitter, and an automated TAG artillery designator system.
 
+### C3 Network Hub
+> An outpost that increases the number of Mechs able to be controlled by you, the Commander. By default the limit is 4; building this outpost will increase it to 8, which can then be upgraded to 12.
+
 ### Salvage Yard
 > An outpost dedicated to the collection and processing of salvage. It includes a Battlemech Recovery Vehicle (BRV), an automated vehicle that will wander the map and collect bits of Salvage, as well as salvage entire wrecks. Can be upgraded to a Heavy BRV capable of bringing whole wrecks back to the Yard which can then be added to your forces, and a VTOL version capable of much more efficient recovery. 

@@ -18,9 +18,17 @@ The second way is via collecting randomized, secret stashes or caches of Salvage
 
 Salvage is picked up by simply moving a Mech onto it. It automatically gets collected and added to your Salvage pool. Battlemech Recovery Vehicles (BRVs) will also collect any Salvage it comes across.
 
+### Salvage Yards
+
+Salvage Yards are an Outpost type that allows for the automation of Salvage collection by spawning a Salvage Vehicle that will go out and collect Salvage and return it to the Yard for processing without any input from the player. Think Command & Conquer Tiberium Harvesters.  
+
+### Points of Interest
+
+Eventually, maps will be dotted with "Points of Interest" or "Ruins", old derelict facilities, buildings, bases and other various kinds of structures that Recovery Vehicles will be able to "farm" for Salvage. Each Ruin will have a finite amount of Salvage to glean from them. 
+
 ### Battlemech Recovery Vehicle
 
-The BRV won't just Roomba up random bits of Salvage - it can also recover entire wrecks. Both Vehicle and Battlemech wrecks can be recovered and brought back to the Mechbay, where they will yield a large lump sum of Salvage. Battlemech wrecks salvaged in this way can also be purchased, using Salvage, allowing you to recover powerful Mechs, including enemy ones.
+An upgrade for the Salvage Yard is the ability to house BRV's. Larger than the regular Salvage Vehicle, BRV's will be capable of picking up Battlemech wrecks (battlewrecks!) and bringing them in their entirety back to the Salvage Yard for further processing, yielding extra Salvage from the mas well as offering a randomized chance to instead return the Mech to active service with a new pilot.
 
 ### Mech Tonnage
 

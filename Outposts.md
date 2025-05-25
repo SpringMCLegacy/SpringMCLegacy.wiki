@@ -3,7 +3,7 @@ Outposts are pre-fabricated structures that can be deployed at captured Beacons.
 Outposts serve as supportive structures, each having their own specific use and role. Each can be upgraded, similar to Mechs, to expand their functionality.
 
 ### Vehicle Landing Pad
-> A durable landing pad designed to handle the disembarkation of friendly militia forces - building one will send in allied AI-controlled vehicles to help you on the battlefield. The pad can be upgraded to allow for heavier vehicles, as well as allow you to construct additional landing craft to increase the rate of deployment.
+> A durable landing pad designed to handle the disembarkation of friendly militia forces - building one will send in allied AI-controlled vehicles to help you on the battlefield. The pad can be upgraded to allow for heavier vehicles. _Note: We may want to introduce some ability to purchase vehicles in groups, or this could be an upgrade._
 
 ### Field Mechbay
 > A lightweight gantry with robotic armatures to allow the repair and re-arming of your Mechs. Upgrading to an Advanced Mechbay allows the installation of Mech Upgrades and swapping Omnimech configs.
@@ -17,8 +17,11 @@ Outposts serve as supportive structures, each having their own specific use and 
 ### Orbital Uplink
 > An outpost which handles communications with orbital assets. Can call for an orbital bombardment strike. Can be upgraded with calls for Aero sorties against point targets and the Avenger assault dropship for a devastating strafing run.
 
+### Cruise Missile Launcher
+> This Outpost is wholly dedicated to the stockpiling and launch of Cruise Missiles, missiles so big they make Arrows look like LRMs.
+
 ### Seismic Detector
-> An advanced ground-penetrating sensor that can detect even the smallest vibrations, such as those made by the footsteps of giant walking robots that weigh up to 100 tons. Upgrading the Detector increases the frequency of "pings" that go out.
+> An advanced, highly-sensitive seismic sensor that can detect even the smallest vibrations through the ground, such as those made by the footsteps of giant walking robots that weigh up to 100 tons. Upgrading the Detector increases the frequency of "pings" that go out.
 
 ### EWAR Support Facility
 > An outpost that provides various supportive Electronic Warfare functions to give comprehensive informational coverage over a large area around the beacon. The base outpost has an Active Probe, which can be upgraded to include a defensive ECM emitter, and an automated TAG artillery designator system.

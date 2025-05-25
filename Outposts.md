@@ -12,7 +12,7 @@ Outposts serve as supportive structures, each having their own specific use and 
 > A heavily-armoured but unarmed bunker used to secure beacons, which must be destroyed by the enemy before the beacon can be taken from you. Can be upgraded by deploying area-denial mines around the beacon.
 
 ### Automated Turret Control 
-> A short-range control station that can be used to control unmanned defensive turrets. The turrets themselves can be selected from the Turret Control building and will deploy from orbit. Can be upgraded to expand the number of turrets it can control.
+> A short-range control station that can be used to control unmanned defensive turrets. The turrets themselves can be selected from the Turret Control building and will deploy from orbit. Can be upgraded to expand the number of turrets it can control. A [list of turrets can be found here](https://github.com/SpringMCLegacy/SpringMCLegacy/wiki/Turrets).
 
 ### Orbital Uplink
 > An outpost which handles communications with orbital assets. Can call for an orbital bombardment strike. Can be upgraded with calls for Aero sorties against point targets and the Avenger assault dropship for a devastating strafing run.

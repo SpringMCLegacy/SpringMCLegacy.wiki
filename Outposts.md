@@ -17,14 +17,20 @@ Outposts serve as supportive structures, each having their own specific use and 
 ### Orbital Uplink
 > An outpost which handles communications with orbital assets. Can call for an orbital bombardment strike. Can be upgraded with calls for Aero sorties against point targets and the Avenger assault dropship for a devastating strafing run.
 
+### Sniper Artillery Platform
+> A heavy long-range artillery platform that can lob shells across vast swathes of the map. Big brother to the lighter "Thumper" artillery turret.
+
 ### Cruise Missile Launcher
 > This Outpost is wholly dedicated to the stockpiling and launch of Cruise Missiles, missiles so big they make Arrows look like LRMs.
 
 ### Seismic Detector
-> An advanced, highly-sensitive seismic sensor that can detect even the smallest vibrations through the ground, such as those made by the footsteps of giant walking robots that weigh up to 100 tons. Upgrading the Detector increases the frequency of "pings" that go out.
+> An advanced, highly-sensitive seismic sensor that can detect even the smallest vibrations through the ground, such as those made by the footsteps of giant walking robots that weigh up to 100 tons. Upgrading the Detector increases the frequency of "pings" that go out. The detector has infinite range, so can detect Mechs anywhere.
 
-### EWAR Support Facility
-> An outpost that provides various supportive Electronic Warfare functions to give comprehensive informational coverage over a large area around the beacon. The base outpost has an Active Probe, which can be upgraded to include a defensive ECM emitter, and an automated TAG artillery designator system.
+### Remote Sensor Tower
+> An outpost dedicated to surveillance, it starts with a simple Beagle Active Probe, which can be upgraded to a Bloodhound Active Probe as well as a TAG laser designator.
+
+### EWAR Facility
+> A simple facility housing a Guardian ECM. Can be upgraded with an Angel ECM Suite.
 
 ### C3 Network Hub
 > An outpost that increases the number of Mechs able to be controlled by you, the Commander. By default the limit is 4; building this outpost will increase it to 8, which can then be upgraded to 12.

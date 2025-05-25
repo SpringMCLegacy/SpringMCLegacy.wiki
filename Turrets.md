@@ -2,11 +2,17 @@ Turrets are deployed via the [Automated Turret Control](https://github.com/Sprin
 
 ### Light Turrets
 > Twin MPL
+
 > SRM-6
+
 > AC/10
+
 > LBL
+
 > PPC
+
 > LRM-10
+
 
 ### Medium Turrets
 

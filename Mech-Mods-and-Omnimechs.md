@@ -93,7 +93,7 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 > Increases sensor range by 10%.
 
 ### **iNarc**
-> MECHS WITH NARC LAUNCHER ONLY. An improved Narc Launcher. 50% range increase and Homing Pod duration. It also unlocks additional iNarc Pod upgrades (see Offensive upgrades section).
+> MECHS WITH NARC LAUNCHER ONLY. An improved Narc Launcher. 50% range increase and Homing Pod duration. It also unlocks additional iNarc Pod upgrades (see [Ammunition section](Mech-Mods-and-Omnimechs#inarc-explosive-pods).
 
 ***
 

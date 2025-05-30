@@ -10,7 +10,7 @@ There are three basic categories of weapons in MCL - Energy, Ballistic, and Miss
 
 ### Weapon Upgrades
 
-There are also Upgrades available to weapons, but the weapons that can be upgraded depend on the faction -- the Federated Suns, for example, have access to Autocannon ammunition upgrades, while the Draconis Combine have upgrades for PPCs and MRMs. More on that can be found on the [[Upgrades page|Mech Mods and Omnimechs]].
+There are also Upgrades available to weapons, but the weapons that can be upgraded depend on the faction -- the Federated Suns, for example, have access to Autocannon ammunition upgrades, while the Draconis Combine have upgrades for PPCs and MRMs. More on that can be found on the [[Mech Mods page|Mech Mods and Omnimechs]].
 
 Below is a brief explanation on the differences between each weapon class, and all the weapon types in that class.
 
@@ -118,4 +118,4 @@ There are a dizzying amount of missile launcher types in the game. They both req
 > The Arrow IV is a huge artillery missile, easily capable of knocking out a smaller Mech in just one or two hits. They are roughly equivalent to ATACMs, but normally are unguided, used for targeting large stationary targets. Pairing an Arrow IV with a TAG laser, however, allows the Arrow missile to track a target.
 
 ### Narc Launcher
-> Though not technically a damage-dealing weapon, Narc Launchers fire a missile that plants a homing beacon on struck targets. See the [[Special Equipment page|Special-Equipment#narc-launcher]] for more information.
+> Though not technically a damage-dealing weapon, Narc Launchers fire a missile that plants a homing beacon on struck targets. See the [[Mech Mods page|Mech-Mods-and-Omnimechs#narc-launcher]] for more information.

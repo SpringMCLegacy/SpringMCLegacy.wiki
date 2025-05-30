@@ -10,7 +10,7 @@ There are three basic categories of weapons in MCL - Energy, Ballistic, and Miss
 
 ### Weapon Upgrades
 
-There are also Upgrades available to weapons, but the weapons that can be upgraded depend on the faction -- the Federated Suns, for example, have access to Autocannon ammunition upgrades, while the Draconis Combine have upgrades for PPCs and MRMs. More on that can be found on the [[Upgrades page|Upgrades and Omnimechs]].
+There are also Upgrades available to weapons, but the weapons that can be upgraded depend on the faction -- the Federated Suns, for example, have access to Autocannon ammunition upgrades, while the Draconis Combine have upgrades for PPCs and MRMs. More on that can be found on the [[Upgrades page|Mech Mods and Omnimechs]].
 
 Below is a brief explanation on the differences between each weapon class, and all the weapon types in that class.
 

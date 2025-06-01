@@ -181,14 +181,17 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 ### **Autocannon Precision Ammunition** ![](https://i.imgur.com/7FSB2G2.png)
 > Autocannons only. Increases range and accuracy of autocannons by 25%, but with 50% reduction in ammunition.
 
+### **Autocannon Flak Ammunition**
+> AC/2 and AC/5 only. Shells explode at target range even if they miss, dealing at least some HE damage to targets and making them very effective against aircraft, but less effective against ground targets.
+
 ### **Autocannon Armour-Piercing Ammunition** ![](https://i.imgur.com/7FSB2G2.png)
 > Autocannons only. Increases damage of shells by 25%, but with 50% reduction in ammunition and 25% reduction in accuracy.
 
 ### **Autocannon Caseless Ammunition** ![](https://i.imgur.com/7FSB2G2.png)
-> Autocannons only. Increases ammunition storage by 50%.
+> AC/10 and AC/20 only. Increases ammunition storage by 50%.
 
 ### **Autocannon Hypervelocity Ammunition** ![](https://i.imgur.com/hZokMeD.png)
-> AC5 and AC10 only. Has 25% increased range over standard autocannon ammunition, but a 25% reduction in ammo capacity and Gauss-like reduced damage at long range. 
+> AC/5 and AC/10 only. Has 25% increased range over standard autocannon ammunition, but a 25% reduction in ammo capacity and Gauss-like reduced damage at long range. 
 ***
 ### ARROW IV MISSILE
 

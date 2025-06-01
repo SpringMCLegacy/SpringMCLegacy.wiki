@@ -127,7 +127,7 @@ There are a dizzying amount of missile launcher types in the game. They both req
 These Special Weapons generally aren't carried by any Mechs but may be seen on vehicles or, more often, as static weapons platforms. Also included here are defensive technologies that don't fit anywhere else.
 
 ### Mortar
-> As the name suggests, this is an oversized ballistic weapon with moderate range and a very high trajectory that can lob shells over terrain. Tactically they perform a similar function to LRMs in being a mid-ranged support weapon, but aren't intercepted by Anti-Missile Systems.
+> As the name suggests, this is an oversized ballistic weapon with moderate range and a very high trajectory that can lob shells over terrain and is the first tier of heavy support weapons buildable at outposts.
 
 ### Thumper Artillery Cannon
 > This mid-tier artillery piece can commonly be found throughout the Inner Sphere on both mobile and static platforms. 

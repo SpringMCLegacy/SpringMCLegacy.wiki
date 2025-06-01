@@ -176,6 +176,8 @@ _Many of these systems are incompatible with other, similar systems; Artemis IV,
 ## Special Ammunition
 _These upgrades replace the standard default ammunition of a weapon. Some types of weapon upgrades will prevent the use of special ammunition, such as Extended Range LRMs, while others will not._
 
+### AUTOCANNONS
+
 ### **Autocannon Precision Ammunition** ![](https://i.imgur.com/7FSB2G2.png)
 > Autocannons only. Increases range and accuracy of autocannons by 25%, but with 50% reduction in ammunition.
 
@@ -187,6 +189,8 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 
 ### **Autocannon Hypervelocity Ammunition** ![](https://i.imgur.com/hZokMeD.png)
 > AC2, AC5 and AC10 only. Has 25% increased range over standard autocannon ammunition, but a 25% reduction in ammo capacity. 
+
+### ARROW IV MISSILE
 
 ### **Arrow Homing Missile** 
 > Arrow Artillery missile only. Allows Arrow missiles to track targets being painted with TAG, becoming much more accurate.
@@ -200,6 +204,8 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 ### **Arrow Thunder Missile** ![](https://i.imgur.com/hZokMeD.png)
 > Also detonates in midair before impact, but showers target area with interdiction mines that do heavy damage to Mech legs and Vehicle tracks.
 
+### INARC LAUNCHERS
+
 ### **INarc Explosive Pods**
 > iNarc upgrade only. Transforms the iNarc Launcher with an explosive warhead that deals 400 damage.
 
@@ -208,6 +214,8 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 
 ### **INarc Haywire Pods**
 > iNarc upgrade only. Targets hit suffer similar electronic disruption effect of PPC hits, but no damage.
+
+### LRMS
 
 ### **LRM ARAD Warheads** ![](https://i.imgur.com/xOLw4LP.png)
 > LRMs only. Anti-Radiation warheads that can fire at units with ECM, though not at other units inside ECM, but have poorer tracking against non-ECM targets.
@@ -224,6 +232,8 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 ### **LRM Thunder Warheads** ![](https://i.imgur.com/hZokMeD.png)
 > LRMs only. LRM hits deal 25% less damage, but missiles that impact the ground leave behind a small mine, allowing for planting of minefields.
 
+### NARC LAUNCHERS
+
 ### **Narc Bola Pod** ![](https://i.imgur.com/hZokMeD.png)
 > Narc only. Replaces standard Homing Pod fired by Narcs with a Bola Pod that temporarily immobilizes (or heavily slows) target Mechs for several seconds.
 
@@ -232,6 +242,8 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 
 ### **Narc Thermite Pod**
 > Narc only. Contains a Thermite Warhead that, once attached to an enemy Mech, ignites and causes significant heat buildup and light damage.
+
+### SHORT-RANGE MISSILES
 
 ### **SRM Inferno Warheads**
 > SRMs only. Missiles will apply heat damage to targets, but deal no damage.

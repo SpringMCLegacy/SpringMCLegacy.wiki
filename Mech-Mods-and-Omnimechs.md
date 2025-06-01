@@ -188,7 +188,7 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 > Autocannons only. Increases ammunition storage by 50%.
 
 ### **Autocannon Hypervelocity Ammunition** ![](https://i.imgur.com/hZokMeD.png)
-> AC2, AC5 and AC10 only. Has 25% increased range over standard autocannon ammunition, but a 25% reduction in ammo capacity. 
+> AC5 and AC10 only. Has 25% increased range over standard autocannon ammunition, but a 25% reduction in ammo capacity and Gauss-like reduced damage at long range. 
 ***
 ### ARROW IV MISSILE
 

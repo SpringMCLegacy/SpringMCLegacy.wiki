@@ -17,13 +17,13 @@ Turrets are deployed via the [Automated Turret Control](https://github.com/Sprin
 * AC/20
 * Quad LPL
 * Mortar
+* Anti-Missile System
 
 ### Heavy Turrets
 
 * Thumper Artillery
 * ADA Launcher
 * Arrow IV Launcher
-* LAMS
 * Dual ERPPC/MRM-30 (Draconis Combine)
 * Dual Heavy Gauss Rifle (Lyran Alliance)
 * Quad Light Gauss Rifle (Free Worlds League)

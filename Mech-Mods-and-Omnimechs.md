@@ -188,8 +188,17 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 ### **Autocannon Hypervelocity Ammunition** ![](https://i.imgur.com/hZokMeD.png)
 > AC2, AC5 and AC10 only. Has 25% increased range over standard autocannon ammunition, but a 25% reduction in ammo capacity. 
 
-### **Arrow Homing Missile** ![](https://i.imgur.com/hZokMeD.png)
+### **Arrow Homing Missile** 
 > Arrow Artillery missile only. Allows Arrow missiles to track targets being painted with TAG, becoming much more accurate.
+
+### **Arrow Cluster Missile**
+> Detonates in midair before impact, showering target with explosive submunitions.
+
+### **Air Defense Arrow Missile**
+> A specialist anti-aircraft missile, the ADA loses it's ability to target ground units but becomes a dedicated anti-dropship weapon.
+
+### **Arrow Thunder Missile** ![](https://i.imgur.com/hZokMeD.png)
+> Also detonates in midair before impact, but showers target area with interdiction mines that do heavy damage to Mech legs and Vehicle tracks.
 
 ### **INarc Explosive Pods**
 > iNarc upgrade only. Transforms the iNarc Launcher with an explosive warhead that deals 400 damage.
@@ -220,6 +229,9 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 
 ### **Narc Explosive Pod** ![](https://i.imgur.com/9V2viw3.png)
 > Narc only. Replaced standard Homing Pod fired by Narc Launchers with an Explosive Pod that deals 400 damage.
+
+### **Narc Thermite Pod**
+> Narc only. Contains a Thermite Warhead that, once attached to an enemy Mech, ignites and causes significant heat buildup and light damage.
 
 ### **SRM Inferno Warheads**
 > SRMs only. Missiles will apply heat damage to targets, but deal no damage.

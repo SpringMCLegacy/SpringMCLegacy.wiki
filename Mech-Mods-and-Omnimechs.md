@@ -189,7 +189,7 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 
 ### **Autocannon Hypervelocity Ammunition** ![](https://i.imgur.com/hZokMeD.png)
 > AC2, AC5 and AC10 only. Has 25% increased range over standard autocannon ammunition, but a 25% reduction in ammo capacity. 
-
+***
 ### ARROW IV MISSILE
 
 ### **Arrow Homing Missile** 
@@ -203,7 +203,7 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 
 ### **Arrow Thunder Missile** ![](https://i.imgur.com/hZokMeD.png)
 > Also detonates in midair before impact, but showers target area with interdiction mines that do heavy damage to Mech legs and Vehicle tracks.
-
+***
 ### INARC LAUNCHERS
 
 ### **INarc Explosive Pods**
@@ -214,7 +214,7 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 
 ### **INarc Haywire Pods**
 > iNarc upgrade only. Targets hit suffer similar electronic disruption effect of PPC hits, but no damage.
-
+***
 ### LRMS
 
 ### **LRM ARAD Warheads** ![](https://i.imgur.com/xOLw4LP.png)
@@ -231,7 +231,7 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 
 ### **LRM Thunder Warheads** ![](https://i.imgur.com/hZokMeD.png)
 > LRMs only. LRM hits deal 25% less damage, but missiles that impact the ground leave behind a small mine, allowing for planting of minefields.
-
+***
 ### NARC LAUNCHERS
 
 ### **Narc Bola Pod** ![](https://i.imgur.com/hZokMeD.png)

@@ -25,7 +25,7 @@ Turrets are deployed via the [Automated Turret Control](https://github.com/Sprin
 * Arrow IV Launcher
 * LAMS (Laser Anti-Missile System)
 * Dual ERPPC/MRM-30 ![](https://i.imgur.com/9V2viw3.png)
-* Dual Heavy Gauss Rifle ![](https://i.imgur.com/xOLw4LP.png)
-* Quad Light Gauss Rifle ![](https://i.imgur.com/9nKsieF.png)
+* Dual Heavy Gauss Rifle ![](https://i.imgur.com/9nKsieF.png)
+* Quad Light Gauss Rifle ![](https://i.imgur.com/xOLw4LP.png)
 * Dual RAC/5 ![](https://i.imgur.com/7FSB2G2.png)
 * Quad LRM-20 ![](https://i.imgur.com/hZokMeD.png)

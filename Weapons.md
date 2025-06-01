@@ -27,10 +27,11 @@ Energy Weapons are weapons that utilize a Mech's internal power systems - fusion
 ### Beam Lasers
 > Beam Lasers fire a steady beam of laser energy at targets to deal damage, which is applied for the duration of the beam. There are Light, Medium and Large Beam Laser types, with each gradually increasing in range and damage (as well as heat generated). Furthermore, there are also 'Extended Range' versions of each size of laser. These have more range and generate more heat, but deal the same amount of damage.
 
-> Heavy Beam Lasers are a Clan-developed variant that pack more punch but generate more heat and suffer from accuracy delay issues. In-game these will utilize beamTime instead of burst. 
+### Heavy Lasers
+> Heavy Lasers are a Clan-developed variant of Beam Laser that pack more punch but generate more heat and suffer from accuracy delay issues. In-game these will utilize a beamTime-type weapon instead of burst-type. 
 
 ### Pulse Lasers
-> Pulse Lasers fire high-energy lasers in quick bursts. They also come in Small, Medium and Large varieties. They have shorter ranges than Beam lasers, but have more applied damage output, and also generate more heat.
+> Pulse Lasers fire high-energy lasers in a rapid, steady burst. They also come in Small, Medium and Large varieties. They have shorter ranges than Beam lasers, but have more applied damage output, and also generate more heat.
 
 ### Particle Projector Cannons (PPC)
 > PPCs fire a mass of charged particles that deals damage and applies heat to the target, _and_ can cause electronic interference, temporarily shutting down enemy sensors and other electronics systems like ECM. Their damage decreases over range as the mass of charged particles loses cohesion. 
@@ -115,7 +116,7 @@ There are a dizzying amount of missile launcher types in the game. They both req
 > A relatively rare and "recent" weapon (in the Battletech universe), MMLs are launchers able to fire either SRMs or LRMs. They are basically a copy (in spirit) of the Clantech Advanced Tactical Missile. 
 
 ### Arrow IV Artillery Missile
-> The Arrow IV is a huge artillery missile, easily capable of knocking out a smaller Mech in just one or two hits. They are roughly equivalent to ATACMs, but normally are unguided, used for targeting large stationary targets. Pairing an Arrow IV with a TAG laser, however, allows the Arrow missile to track a target.
+> The Arrow IV is a huge artillery missile. In it's base form it launches unguided rockets with high area damage, good for attacking stationary targets. They can be further upgraded with modifications, such as a Homing warhead that allows it to be guided to targets by a TAG designator; Cluster warheads that burst in mid-air and shower the target area with submunitions; or Thunder warheads that also burst in mid-air but shower the target with mines.
 
 ### Narc Launcher
 > Though not technically a damage-dealing weapon, Narc Launchers fire a missile that plants a homing beacon on struck targets. See the [[Mech Mods page|Mech-Mods-and-Omnimechs#narc-launcher]] for more information.

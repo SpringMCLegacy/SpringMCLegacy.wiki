@@ -23,17 +23,14 @@ Outposts serve as supportive structures, each having their own specific use and 
 ### Sniper Artillery Platform
 > A heavy long-range artillery platform that can lob shells across vast swathes of the map. Big brother to the lighter "Thumper" artillery turret.
 
-### Cruise Missile Launcher
-> This Outpost is wholly dedicated to the stockpiling and launch of Cruise Missiles, missiles so big they make Arrows look like LRMs.
-
-### Seismic Detector
-> An advanced, highly-sensitive seismic sensor that can detect even the smallest vibrations through the ground, such as those made by the footsteps of giant walking robots that weigh up to 100 tons. Upgrading the Detector increases the frequency of "pings" that go out. The detector has infinite range, so can detect Mechs anywhere.
+### Tactical Cruise Missile Launcher
+> This Outpost is wholly dedicated to the stockpiling and launch of Tactical Cruise Missiles, missiles so big they make Arrows look like spitballs.
 
 ### Remote Sensor Tower
-> An outpost dedicated to surveillance, it starts with a simple Beagle Active Probe, which can be upgraded to a Bloodhound Active Probe as well as a TAG laser designator.
+> An outpost dedicated to surveillance, it starts with a simple Beagle Active Probe, which can be upgraded to a Bloodhound Active Probe as well as a map-wide Seismic Detector.
 
 ### EWAR Facility
-> A simple facility housing a Guardian ECM. Can be upgraded with an Angel ECM Suite.
+> A simple facility housing a Guardian ECM to shroud the area around a Beacon with radar-jamming cover. Can be upgraded with an Angel ECM Suite.
 
 ### C3 Network Hub
 > An outpost that increases the number of Mechs able to be controlled by you, the Commander. By default the limit is 4; building this outpost will increase it to 8, which can then be upgraded to 12.

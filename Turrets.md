@@ -16,6 +16,7 @@ Turrets are deployed via the [Automated Turret Control](https://github.com/Sprin
 * Twin PPC
 * AC/20
 * Quad LPL
+* Mortar
 
 ### Heavy Turrets
 

@@ -2,7 +2,8 @@ There are three basic categories of weapons in MCL - Energy, Ballistic, and Miss
 
 ### [[Energy Weapons|weapons#energy-weapons]] 
 ### [[Ballistic Weapons|weapons#ballistic-weapons]] 
-### [[Missile Weapons|weapons#missile-weapons]] 
+### [[Missile Weapons|weapons#missile-weapons]]
+### [[Non-Mech Special Weapons|weapons#special-weapons]] 
 
 
 ***
@@ -119,4 +120,23 @@ There are a dizzying amount of missile launcher types in the game. They both req
 > The Arrow IV is a huge artillery missile. In it's base form it launches unguided rockets with high area damage, good for attacking stationary targets. They can be further upgraded with modifications, such as a Homing warhead that allows it to be guided to targets by a TAG designator; Cluster warheads that burst in mid-air and shower the target area with submunitions; or Thunder warheads that also burst in mid-air but shower the target with mines.
 
 ### Narc Launcher
-> Though not technically a damage-dealing weapon, Narc Launchers fire a missile that plants a homing beacon on struck targets. See the [[Mech Mods page|Mech-Mods-and-Omnimechs#narc-launcher]] for more information.
+> Though not technically a damage-dealing weapon in its base form, Narc Launchers fire a missile that plants a homing beacon on struck targets. It does, however, have a number of modifications to adapt to different situations, such as a high-explosive warhead, a White Phosphorous Warhead (WP) warhead that can rapidly overheat target Mechs, and others. See the [[Mech Mods page|Mech-Mods-and-Omnimechs#narc-launcher]] for more information.
+
+## Special Weapons
+
+These Special Weapons generally aren't carried by any Mechs but may be seen on vehicles or, more often, as static weapons platforms. Also included here are defensive technologies that don't fit anywhere else.
+
+### Mortar
+> As the name suggests, this is an oversized ballistic weapon with moderate range and a very high trajectory that can lob shells over terrain. Tactically they perform a similar function to LRMs in being a mid-ranged support weapon, but aren't intercepted by Anti-Missile Systems.
+
+### Thumper Artillery Cannon
+> This mid-tier artillery piece can commonly be found throughout the Inner Sphere on both mobile and static platforms. 
+
+### Sniper Artillery Cannon
+> Sniper Cannons fulfil the role of 'LRPC', they excel in laying extremely long-range fire down on enemy outposts. While individually inaccurate, a battery able to keep up a constant rain of fire will eventually wear down any defenses.
+
+### Tactical Cruise Missile
+> Launched only from the Tactical Cruise Missile Launcher outpost, these stockpiled tactical missiles can cause devastating damage anywhere on the map in very short order. Their sheer size makes them resistant against standard Anti-Missile Systems; only the advanced LAMS can hope to bring them down.
+
+
+

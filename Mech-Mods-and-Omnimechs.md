@@ -138,9 +138,6 @@ _Only one armour type can be taken at a time._
 ## Weapons/Targeting
 _Many of these systems are incompatible with other, similar systems; Artemis IV, which makes missiles more accurate, is incompatible with ER LRMs, which have longer range. When a new upgrade is installed, any incompatible upgrades will be automatically removed._
 
-### **Anti-Aircraft Targeting Computer**
-> Increases accuracy of all ballistic and energy direct-fire weapons by 50% when targeting flying units, except weapons that fire in bursts (such as Pulse lasers, Ultra and Rotary autocannons and LBX shrapnel shot). Incompatible with standard Targeting Computer.
-
 ### **Apollo Fire Control System** ![](https://i.imgur.com/9V2viw3.png)
 > MRMs only. Increases accuracy in a similar manner to Artemis and Targeting Computers.
 
@@ -166,7 +163,7 @@ _Many of these systems are incompatible with other, similar systems; Artemis IV,
 > MECHS WITH STANDARD GAUSS RIFLES ONLY. Transforms the Gauss into an LBX-like weapon that fires 15 flechette rounds. Incompatible with Quickcharging Capacitors.
 
 ### **Targeting Computer**
-> Increases the accuracy of all ballistic and energy direct-fire weapons by 25%, except weapons which fire in bursts (such as Pulse lasers, Ultra and Rotary autocannons and LBX shrapnel shot). Incompatible with AA Targeting Computer.
+> Increases the accuracy of all ballistic and energy direct-fire weapons by 25%, except weapons which fire in bursts (such as Pulse lasers, Ultra and Rotary autocannons and LBX shrapnel shot).
 
 ### **iNarc**
 > MECHS WITH NARC LAUNCHER ONLY. An improved Narc Launcher. 50% range increase and Homing Pod duration. It also unlocks additional iNarc Pod upgrades (see [Special Ammunition section](Mech-Mods-and-Omnimechs#inarc-explosive-pods)).
@@ -260,7 +257,10 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 _Either too complicated, not worth it, stupid, etc, but kept for posterity._
 
 ### **Mechanical Jump System**
-> MECHS <40 TONS AND NO JUMP-JETS ONLY. Advanced hydraulic system allowing lighter Mechs to perform very limited, short-range jumps. 
+> MECHS <40 TONS AND NO JUMP-JETS ONLY. Advanced hydraulic system allowing lighter Mechs to perform very limited, short-range jumps. [Removed: Stupid]
 
 ### **Laser AMS**
-> Upgrade for AMS, replacing it with a more efficient laser.
+> Upgrade for AMS, replacing it with a more efficient laser. [Removed: LAMS will be a static Turret]
+
+### **Anti-Aircraft Targeting Computer**
+> Increases accuracy of all ballistic and energy direct-fire weapons by 50% when targeting flying units, except weapons that fire in bursts (such as Pulse lasers, Ultra and Rotary autocannons and LBX shrapnel shot). Incompatible with standard Targeting Computer. [Removed: AA buff provided by Flak ammunition for AC/2 & AC/5s]

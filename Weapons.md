@@ -126,14 +126,14 @@ There are a dizzying amount of missile launcher types in the game. They both req
 
 These Special Weapons generally aren't carried by any Mechs but may be seen on vehicles or, more often, as static weapons platforms. Also included here are defensive technologies that don't fit anywhere else.
 
-### Mortar
-> As the name suggests, this is an oversized ballistic weapon with moderate range and a very high trajectory that can lob shells over terrain and is the first tier of heavy support weapons buildable at outposts.
-
 ### Thumper Artillery Cannon
-> This mid-tier artillery piece can commonly be found throughout the Inner Sphere on both mobile and static platforms. 
+> The Thumper is the smallest artillery piece. Like all artillery, while each individual shot is inaccurate, if able to keep up a constant bombardment it can cause devastating damage over time to a target location.
 
 ### Sniper Artillery Cannon
-> Sniper Cannons fulfil the role of 'LRPC', they excel in laying extremely long-range fire down on enemy outposts. While individually inaccurate, a battery able to keep up a constant rain of fire will eventually wear down any defenses.
+> This mid-tier artillery piece can commonly be found throughout the Inner Sphere on both mobile and static platforms. 
+
+### Long Tom Artillery Cannon
+> Named after an infamously prolific artillery weapon in Terra's ancient past, the Long Tom fires enormous shells that will cripple most Mechs with a single hit and serves as the game's 'LRPC', able to reach almost anywhere on most maps. 
 
 ### Tactical Cruise Missile
 > Launched only from the Tactical Cruise Missile Launcher outpost, these stockpiled tactical missiles can cause devastating damage anywhere on the map in very short order. Their sheer size makes them resistant against standard Anti-Missile Systems; only the advanced LAMS can hope to bring them down.

@@ -22,9 +22,15 @@ As vehicles wander the map it is inevitable they will come across beacons and Ou
 
 Here is a brief summary of what kinds of vehicles you'll find on the battlefield. While vehicles are no match for a Battlemech of the same weight class, heavier vehicles can pose a serious threat to lighter Mechs.
 
-### Packrat Scout Car
+### Swift Wind Scout Car
+> Unarmed but capable of blistering speeds, this vehicle's sole purpose is scouting.
+
+### Skulker Recon Car
+> A light reconnaissance car armed with a single Medium Beam Laser.
+
+### Packrat Armored Car
 ![Packrat](https://github.com/user-attachments/assets/fb3ccd65-9150-43f1-b183-d9d5db7d0aec)'
-> A light scout car armed with a forward-firing SRM6. 
+> A light armored car armed with a turret-mounted SRM-6. 
 
 ### Scorpion Light Tank
 ![Scorpion](https://github.com/user-attachments/assets/b1f1f2f6-b57a-45d3-8700-58443a29861f)

@@ -64,7 +64,7 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 > An Assault-class tank armed with two AC/20s, extremely dangerous at close range.
 
 ### Shrek Fire Support Tank
-> A long-range fire support vehicle armed with triple PPCs, very dangerous at long range.
+> A long-range fire support vehicle armed with triple PPCs, very dangerous at a distance but defenseless up close.
 
 ### LRM Carrier
 > Armed with three LRM-20s, very dangerous at long range but defenseless up close.

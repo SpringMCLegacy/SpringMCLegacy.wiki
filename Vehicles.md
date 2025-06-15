@@ -39,6 +39,7 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 > Armed solely with an LRM-20 for long-range fire support but totally defenseless at close range.
 
 ### Vedette Medium Tank
+![Vedette](https://github.com/user-attachments/assets/c103f4f4-de9e-4647-bd60-2227b681316e)
 > Medium Tank armed with an Ultra AC/5 and machinegun.
 
 ### Myrmidon Medium Tank

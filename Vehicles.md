@@ -23,30 +23,37 @@ As vehicles wander the map it is inevitable they will come across beacons and Ou
 Here is a brief summary of what kinds of vehicles you'll find on the battlefield. While vehicles are no match for a Battlemech of the same weight class, heavier vehicles can pose a serious threat to lighter Mechs.
 
 ### Packrat Scout Car
+![Packrat](https://github.com/user-attachments/assets/fb3ccd65-9150-43f1-b183-d9d5db7d0aec)'
 > A light scout car armed with a forward-firing SRM6. 
 
 ### Scorpion Light Tank
+![Scorpion](https://github.com/user-attachments/assets/b1f1f2f6-b57a-45d3-8700-58443a29861f)
 > Armed simply with an AC/5 autocannon. 
 
 ### Pegasus Light Hovertank
+![Pegasus](https://github.com/user-attachments/assets/acee19b8-94ea-47c3-96b1-20d85505d901)
 > Armed with two SRM-6s and a forward-firing Medium Beam Laser, able to cross water.
 
-### Hunter LRM Support Tank
+### Hunter LRM Tank
+![Hunter](https://github.com/user-attachments/assets/fdb9de09-6244-41b3-a96f-3feaa624939d)
 > Armed solely with an LRM-20 for long-range fire support but totally defenseless at close range.
 
 ### Vedette Medium Tank
 > Medium Tank armed with an Ultra AC/5 and machinegun.
 
 ### Myrmidon Medium Tank
+![Myrmidon](https://github.com/user-attachments/assets/ed196d2c-68ea-47c4-b021-b76cebe90aac)
 > Medium tank armed with a PPC and defensive SRM-6.
 
 ### Bulldog Heavy Tank
+![Bulldog](https://github.com/user-attachments/assets/85c5de8e-2d84-4c45-b2a3-8b99734f9864)
 > Heavy tank armed with a Large Beam Laser and two SRM-4s.
 
 ### Manticore MBT
 > Heavy Main Battle Tank armed with a PPC, LRM-10 and SRM-6.
 
 ### Demolisher Assault Tank
+![Demolisher](https://github.com/user-attachments/assets/621fc9cb-f151-4af6-aecb-4ae8862ed8e2)
 > An Assault-class tank armed with two AC/20s, extremely dangerous at close range.
 
 ### Shrek Fire Support Tank

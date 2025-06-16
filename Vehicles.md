@@ -61,6 +61,9 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 ![Bulldog](https://github.com/user-attachments/assets/85c5de8e-2d84-4c45-b2a3-8b99734f9864)
 > Medium tank armed with a Large Beam Laser and two SRM-4s.
 
+### Goblin Medium Assault Tank
+> Armed with a Large Pulse Laser and SRM-6, and protected by AMS, this medium tank is designed for close-range engagements.
+
 ### Manticore Heavy Battle Tank
 > Heavy Main Battle Tank armed with a PPC, LRM-10 and SRM-6 for all-round balanced power.
 
@@ -71,13 +74,16 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 ### Patton Heavy Battle Tank ![](https://i.imgur.com/9nKsieF.png)
 > A heavy MBT armed with an AC/10 and LRM-5.
 
+### Rommel Heavy Battle Tank ![](https://i.imgur.com/9nKsieF.png)
+> A twin design to the Patton, but swaps out the AC/10 for a short-ranged but more powereful AC/20.
+
 ### Tokugawa Heavy Battle Tank ![](https://i.imgur.com/9V2viw3.png)
 > MBT armed with an LBX-10 autocannon, SRM-6 and two Medium Pulse Lasers.
 
 ### Po Heavy Battle Tank ![](https://i.imgur.com/hZokMeD.png) ![](https://i.imgur.com/xOLw4LP.png)
 > MBT armed with an AC/10 and a pair of machineguns.
 
-### Pilum Heavy Missile Support Tank ![](https://i.imgur.com/7FSB2G2.png)
+### Pilum Heavy LRM Tank ![](https://i.imgur.com/7FSB2G2.png)
 > Armed with two Artemis-boosted LRM-15s and a pair of Medium Pulse Lasers and Streak SRM-2s.
 
 ### LRM Carrier

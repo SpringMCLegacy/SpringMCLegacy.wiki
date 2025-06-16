@@ -72,27 +72,29 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 
 Along with the above universal vehicles, the following faction-specific vehicles will spawn for players of that specific faction.
 
-### Tiger MBT ![](https://i.imgur.com/7FSB2G2.png)
+### Tiger Battle Tank ![](https://i.imgur.com/7FSB2G2.png)
 ![Tiger](https://github.com/user-attachments/assets/44c63dcb-54ef-466c-a9e6-ede1ef7b8feb)
 > A heavy tank armed with an AC/10 an an SRM-4.
 
-### Challenger X MBT ![](https://i.imgur.com/7FSB2G2.png)
+### Challenger X Superheavy Battle Tank ![](https://i.imgur.com/7FSB2G2.png)
 > An assault-class MBT armed with a Gauss Rifle, LBX-10, LRM-10, two Medium Pulse Lasers and two Streak SRM-2s and an anti-missile system -- dangerous at any range.
 
-### Patton MBT ![](https://i.imgur.com/9nKsieF.png)
+### Patton Battle Tank ![](https://i.imgur.com/9nKsieF.png)
 > A heavy MBT armed with an AC/10 and LRM-5.
 
-### Gurteltier MBT ![](https://i.imgur.com/9nKsieF.png)
+### Gurteltier Superheavy Battle Tank ![](https://i.imgur.com/9nKsieF.png)
 > An assault-class MBT armed with a Gauss Rifle, PPC, and MML-7 launcher. 
 
-### Tokugawa MBT ![](https://i.imgur.com/9V2viw3.png)
-> Heavy MBT armed with an LBX-10 autocannon, SRM-6 and two Medium Pulse Lasers.
+### Tokugawa Battle Tank ![](https://i.imgur.com/9V2viw3.png)
+> MBT armed with an LBX-10 autocannon, SRM-6 and two Medium Pulse Lasers.
 
-### Narukami MBT ![](https://i.imgur.com/9V2viw3.png)
+### Narukami Superheavy Battle Tank ![](https://i.imgur.com/9V2viw3.png)
 > Assault-class MBT armed with a Gauss Rifle, two PPCs and two anti-missile systems.
 
-### Po MBT ![](https://i.imgur.com/hZokMeD.png) ![](https://i.imgur.com/xOLw4LP.png)
-> Heavy MBT armed with an AC/10.
+### Po Battle Tank ![](https://i.imgur.com/hZokMeD.png) ![](https://i.imgur.com/xOLw4LP.png)
+> MBT armed with an AC/10.
 
-### Po II MBT ![](https://i.imgur.com/hZokMeD.png)
+### Po II Superheavy Battle Tank ![](https://i.imgur.com/hZokMeD.png)
 > Upgraded Po armed with a UAC/20, two LRM-5s and two Streak SRM-2s.
+
+### Ontos 

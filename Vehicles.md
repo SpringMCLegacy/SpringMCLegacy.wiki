@@ -65,7 +65,7 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 ### LRM Carrier
 > Armed with three LRM-20s, very dangerous at long range but defenseless up close.
 
-### Behemoth Superheavy Tank ![](https://i.imgur.com/7FSB2G2.png) ![](https://i.imgur.com/9nKsieF.png) ![](https://i.imgur.com/9V2viw3.png) ![](https://i.imgur.com/hZokMeD.png) ![](https://i.imgur.com/9nKsieF.png)
+### Behemoth Superheavy Tank ![](https://i.imgur.com/7FSB2G2.png) ![](https://i.imgur.com/9nKsieF.png) ![](https://i.imgur.com/9V2viw3.png) ![](https://i.imgur.com/hZokMeD.png) ![](https://i.imgur.com/xOLw4LP.png)
 > Assault-class MBT with a ridiculous armament, each faction also has their own specific version with flavoured tweaks.
 
 ## Faction Special Vehicles
@@ -91,7 +91,7 @@ Along with the above universal vehicles, the following faction-specific vehicles
 ### Narukami MBT ![](https://i.imgur.com/9V2viw3.png)
 > Assault-class MBT armed with a Gauss Rifle, two PPCs and two anti-missile systems.
 
-### Po MBT ![](https://i.imgur.com/hZokMeD.png) ![](https://i.imgur.com/9nKsieF.png)
+### Po MBT ![](https://i.imgur.com/hZokMeD.png) ![](https://i.imgur.com/xOLw4LP.png)
 > Heavy MBT armed with an AC/10.
 
 ### Po II MBT ![](https://i.imgur.com/hZokMeD.png)

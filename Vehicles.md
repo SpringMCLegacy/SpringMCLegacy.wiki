@@ -32,6 +32,9 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 ![Scorpion](https://github.com/user-attachments/assets/b1f1f2f6-b57a-45d3-8700-58443a29861f)
 > Armed simply with an AC/5 autocannon. 
 
+### Main Gauche Light Support Tank ![](https://i.imgur.com/xOLw4LP.png)
+> Armed with a dependable Light Gauss rifle backed up by a machinegun, this light sniper can engage from extremely long ranges. 
+
 ### Striker Light LRM Vehicle
 > A fast, wheeled missile support vehicle armed with an LRM-10 and SRM-6.
 
@@ -58,6 +61,22 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 ### Manticore Heavy Battle Tank
 > Heavy Main Battle Tank armed with a PPC, LRM-10 and SRM-6 for all-round balanced power.
 
+### Tiger Heavy Battle Tank ![](https://i.imgur.com/7FSB2G2.png)
+![Tiger](https://github.com/user-attachments/assets/44c63dcb-54ef-466c-a9e6-ede1ef7b8feb)
+> A heavy tank armed with an AC/10 an an SRM-4.
+
+### Patton Heavy Battle Tank ![](https://i.imgur.com/9nKsieF.png)
+> A heavy MBT armed with an AC/10 and LRM-5.
+
+### Tokugawa Heavy Battle Tank ![](https://i.imgur.com/9V2viw3.png)
+> MBT armed with an LBX-10 autocannon, SRM-6 and two Medium Pulse Lasers.
+
+### Po Heavy Battle Tank ![](https://i.imgur.com/hZokMeD.png) ![](https://i.imgur.com/xOLw4LP.png)
+> MBT armed with an AC/10 and a pair of machineguns.
+
+### Pilum Heavy Missile Support Tank ![](https://i.imgur.com/7FSB2G2.png)
+> Armed with two Artemis-boosted LRM-15s and a pair of Medium Pulse Lasers and Streak SRM-2s.
+
 ### LRM Carrier
 > Armed with three LRM-20s, very dangerous at long range but defenseless up close.
 
@@ -78,34 +97,17 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 ### Behemoth Superheavy Battle Tank ![](https://i.imgur.com/7FSB2G2.png) ![](https://i.imgur.com/9nKsieF.png) ![](https://i.imgur.com/9V2viw3.png) ![](https://i.imgur.com/hZokMeD.png) ![](https://i.imgur.com/xOLw4LP.png)
 > Assault-class MBT with a ridiculous armament, each faction also has their own specific version with flavoured tweaks.
 
-## Faction Special Vehicles
-
-Along with the above universal vehicles, the following faction-specific vehicles will spawn for players of that specific faction.
-
-### Tiger Heavy Battle Tank ![](https://i.imgur.com/7FSB2G2.png)
-![Tiger](https://github.com/user-attachments/assets/44c63dcb-54ef-466c-a9e6-ede1ef7b8feb)
-> A heavy tank armed with an AC/10 an an SRM-4.
-
 ### Challenger X Superheavy Battle Tank ![](https://i.imgur.com/7FSB2G2.png)
 > An assault-class MBT armed with a Gauss Rifle, LBX-10, LRM-10, two Medium Pulse Lasers and two Streak SRM-2s and an anti-missile system -- dangerous at any range.
-
-### Patton Heavy Battle Tank ![](https://i.imgur.com/9nKsieF.png)
-> A heavy MBT armed with an AC/10 and LRM-5.
 
 ### Gurteltier Superheavy Battle Tank ![](https://i.imgur.com/9nKsieF.png)
 > An assault-class MBT armed with a Gauss Rifle, PPC, and MML-7 launcher. 
 
-### Tokugawa Heavy Battle Tank ![](https://i.imgur.com/9V2viw3.png)
-> MBT armed with an LBX-10 autocannon, SRM-6 and two Medium Pulse Lasers.
-
 ### Narukami Superheavy Battle Tank ![](https://i.imgur.com/9V2viw3.png)
 > Assault-class MBT armed with a Gauss Rifle, two PPCs and two anti-missile systems.
-
-### Po Heavy Battle Tank ![](https://i.imgur.com/hZokMeD.png) ![](https://i.imgur.com/xOLw4LP.png)
-> MBT armed with an AC/10.
 
 ### Po II Superheavy Battle Tank ![](https://i.imgur.com/hZokMeD.png)
 > Upgraded Po armed with a UAC/20, two LRM-5s and two Streak SRM-2s.
 
-### Ontos Superheavy Tank![](https://i.imgur.com/xOLw4LP.png)
+### Ontos Superheavy Tank ![](https://i.imgur.com/xOLw4LP.png)
 > Paying homage to an ancient and obscure Terran vehicle, the Ontos is a medium-range beatstick with 8 Medium Lasers and an LRM-10 rack.

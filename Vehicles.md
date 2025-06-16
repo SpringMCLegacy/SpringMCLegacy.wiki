@@ -97,7 +97,7 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 ### Alacorn Superheavy Fire Support Tank
 > Big brother to the Shrek, the Alacorn is armed with a trio of Gauss rifles, making it one of the most deadly vehicles to encounter on the battlefield.
 
-### Behemoth Superheavy Battle Tank ![](https://i.imgur.com/7FSB2G2.png) ![](https://i.imgur.com/9nKsieF.png) ![](https://i.imgur.com/9V2viw3.png) ![](https://i.imgur.com/hZokMeD.png) ![](https://i.imgur.com/xOLw4LP.png)
+### Behemoth Superheavy Battle Tank ![](https://i.imgur.com/hZokMeD.png) ![](https://i.imgur.com/9V2viw3.png) ![](https://i.imgur.com/xOLw4LP.png)
 ![Behemoth](https://github.com/user-attachments/assets/096cd359-8952-44cf-941e-34de5a137278) ![Behemoth_CC](https://github.com/user-attachments/assets/37e26398-d700-4420-96d1-fb1dcc0efc34) ![Behemoth_DC](https://github.com/user-attachments/assets/639b64e0-8423-4534-beba-64a7e406c922) ![Behemoth_FW](https://github.com/user-attachments/assets/073089f7-0ede-43d8-957e-19559582d1a2)
 > Assault-class MBT with a ridiculous armament, each faction also has their own specific version with flavoured tweaks.
 

@@ -74,6 +74,7 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 Beacons captured by players also have a chance of spawning special vehicles unique to the player's faction in the form of either a heavy-class Main Battle Tank (MBT) or an assault-class MBT. The heavy MBTs are dangerous enough, but the assault-class MBTs are truly the equal of battlemechs.
 
 ### Tiger MBT (Federated Suns)
+![Tiger](https://github.com/user-attachments/assets/44c63dcb-54ef-466c-a9e6-ede1ef7b8feb)
 > A heavy tank armed with an AC/10 an an SRM-4.
 
 ### Challenger X MBT (Federated Suns)

@@ -28,6 +28,9 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 ![Packrat](https://github.com/user-attachments/assets/fb3ccd65-9150-43f1-b183-d9d5db7d0aec)'
 > A light armored car armed with a turret-mounted SRM-6. 
 
+### Galleon Light Tank ![](https://i.imgur.com/9V2viw3.png) ![](https://i.imgur.com/xOLw4LP.png)
+> A basic tracked tank armed with a Medium Laser and twin Small Lasers.
+
 ### Scorpion Light Tank
 ![Scorpion](https://github.com/user-attachments/assets/b1f1f2f6-b57a-45d3-8700-58443a29861f)
 > Armed simply with an AC/5 autocannon. 

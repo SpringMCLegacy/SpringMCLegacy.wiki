@@ -1,22 +1,18 @@
-The primary type of unit players will control are small teams of Battlemechs, highly advanced, bipedal war engines bristling with weapons and capability. That doesn't mean that conventional vehicles won't play a role, however.
+The primary type of unit players will control are small teams (lances) of Battlemechs, highly advanced, bipedal war engines bristling with weapons and capability. That doesn't mean that conventional vehicles won't play a role, however.
 
-As players battle it out for control of a particular planet, moon, asteroid or other celestial body, they will encounter forces from the local government in the form of AI-controlled vehicles that wander the map. Be they rebels, bandits, hostile Planetary Defense Forces or local militia, they will initially be hostile to all players.
-
-These conventional military forces will be deployed from uncaptured beacons initially. When a player captured a beacon, their own friendly military forces will begin using it as a staging area, and subsequent vehicles deployed from there will be friendly to the player who owns the beacon. If the beacon is lost, it will again start deploying hostile vehicles; if it is captured by another player, it will spawn forces friendly to _them_.
-
-The specific size and composition of forces deployed in this manner will be determined by the game; as the game progresses, heavier vehicles will spawn.
+Vehicle Landing Pads can be brought down on captured Navbeacon Outpost slots, which will allow a steady stream of allied conventional forces to be ferried to the battlefield via landing craft. These vehicles won't be under the direct control of the player; they will move across the battlefield attacking enemy and protecting friendly facilities. 
 
 ### Farming C-Bills
 
-An important income source for players will be in hunting down and destroying hostile vehicles. They are often much easier to destroy than enemy Mechs, so avoiding the opposing player to 'farm' C-Bills via vehicles is a potential strategy, at least early in the game.
+An important income source for players will be destroying hostile vehicles. They are often much easier to destroy than enemy Mechs, so avoiding the opposing player to 'farm' C-Bills via vehicles is a potential strategy, at least early in the game.
 
 ### Farming Salvage
 
-Vehicles will also be an imporant source of Salvage. By the mid to late game the battlefield should be littered with vehicle wrecks for your recovery vehicles to loot.
+Vehicles will also be an important source of Salvage. By the mid to late game the battlefield should be littered with vehicle wrecks for your recovery vehicles to loot.
 
 ### Never-ending Defense
 
-As vehicles wander the map it is inevitable they will come across beacons and Outposts belonging to a player they are hostile to. While vehicles can't capture or contest beacons themselves, they have no problem with attacking and destroying any undefended outposts you leave lying around. 
+As vehicles wander the map it is inevitable they will come across navbeacons and Outposts belonging to a player they are hostile to. While vehicles can't capture or contest navbeacons themselves, they have no problem with attacking and destroying any undefended outposts or other facilities at these beacons.
 
 ## List of Vehicles
 

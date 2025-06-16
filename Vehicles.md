@@ -58,6 +58,9 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 ### Manticore Heavy Battle Tank
 > Heavy Main Battle Tank armed with a PPC, LRM-10 and SRM-6 for all-round balanced power.
 
+### LRM Carrier
+> Armed with three LRM-20s, very dangerous at long range but defenseless up close.
+
 ### Ballista Artillery Tank
 ![Ballista](https://github.com/user-attachments/assets/68511154-75c8-4dbf-b8a8-7f6831f5d215)
 > Armed with a mid-range artillery cannon, the Ballista can pose a threat to enemy infrastructure from well outside detection range, making them high priority targets to hunt down.
@@ -71,9 +74,6 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 
 ### Alacorn Superheavy Fire Support Tank
 > Big brother to the Shrek, the Alacorn is armed with a trio of Gauss rifles, making it one of the most deadly vehicles to encounter on the battlefield.
-
-### LRM Carrier
-> Armed with three LRM-20s, very dangerous at long range but defenseless up close.
 
 ### Behemoth Superheavy Battle Tank ![](https://i.imgur.com/7FSB2G2.png) ![](https://i.imgur.com/9nKsieF.png) ![](https://i.imgur.com/9V2viw3.png) ![](https://i.imgur.com/hZokMeD.png) ![](https://i.imgur.com/xOLw4LP.png)
 > Assault-class MBT with a ridiculous armament, each faction also has their own specific version with flavoured tweaks.

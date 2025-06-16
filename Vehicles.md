@@ -97,4 +97,5 @@ Along with the above universal vehicles, the following faction-specific vehicles
 ### Po II Superheavy Battle Tank ![](https://i.imgur.com/hZokMeD.png)
 > Upgraded Po armed with a UAC/20, two LRM-5s and two Streak SRM-2s.
 
-### Ontos 
+### Ontos Superheavy Tank![](https://i.imgur.com/xOLw4LP.png)
+> Paying homage to an ancient and obscure Terran vehicle, the Ontos is a medium-range beatstick with 8 Medium Lasers and an LRM-10 rack.

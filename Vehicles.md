@@ -32,11 +32,14 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 ![Scorpion](https://github.com/user-attachments/assets/b1f1f2f6-b57a-45d3-8700-58443a29861f)
 > Armed simply with an AC/5 autocannon. 
 
+### Striker Light LRM Vehicle
+> A fast, wheeled missile support vehicle armed with an LRM-10 and SRM-6.
+
 ### Pegasus Light Hovertank
 ![Pegasus](https://github.com/user-attachments/assets/acee19b8-94ea-47c3-96b1-20d85505d901)
 > Armed with two SRM-6s and a forward-firing Medium Beam Laser, able to cross water.
 
-### Hunter LRM Tank
+### Hunter Medium LRM Tank
 ![Hunter](https://github.com/user-attachments/assets/fdb9de09-6244-41b3-a96f-3feaa624939d)
 > Armed solely with an LRM-20 for long-range fire support but totally defenseless at close range.
 
@@ -44,54 +47,61 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 ![Vedette](https://github.com/user-attachments/assets/c103f4f4-de9e-4647-bd60-2227b681316e)
 > Medium Tank armed with an Ultra AC/5 and machinegun.
 
-### Myrmidon Medium Tank
+### Myrmidon Medium Fire Support Tank
 ![Myrmidon](https://github.com/user-attachments/assets/ed196d2c-68ea-47c4-b021-b76cebe90aac)
 > Medium tank armed with a PPC and defensive SRM-6.
 
-### Bulldog Heavy Tank
+### Bulldog Medium Battle Tank
 ![Bulldog](https://github.com/user-attachments/assets/85c5de8e-2d84-4c45-b2a3-8b99734f9864)
-> Heavy tank armed with a Large Beam Laser and two SRM-4s.
+> Medium tank armed with a Large Beam Laser and two SRM-4s.
 
-### Manticore MBT
-> Heavy Main Battle Tank armed with a PPC, LRM-10 and SRM-6.
+### Manticore Heavy Battle Tank
+> Heavy Main Battle Tank armed with a PPC, LRM-10 and SRM-6 for all-round balanced power.
 
-### Demolisher Assault Tank
+### Ballista Artillery Tank
+![Ballista](https://github.com/user-attachments/assets/68511154-75c8-4dbf-b8a8-7f6831f5d215)
+> Armed with a mid-range artillery cannon, the Ballista can pose a threat to enemy infrastructure from well outside detection range, making them high priority targets to hunt down.
+
+### Demolisher Heavy Assault Tank
 ![Demolisher](https://github.com/user-attachments/assets/621fc9cb-f151-4af6-aecb-4ae8862ed8e2)
 > An Assault-class tank armed with two AC/20s, extremely dangerous at close range.
 
-### Shrek Fire Support Tank
+### Shrek Heavy Fire Support Tank
 > A long-range fire support vehicle armed with triple PPCs, very dangerous at a distance but defenseless up close.
+
+### Alacorn Superheavy Fire Support Tank
+> Big brother to the Shrek, the Alacorn is armed with a trio of Gauss rifles, making it one of the most deadly vehicles to encounter on the battlefield.
 
 ### LRM Carrier
 > Armed with three LRM-20s, very dangerous at long range but defenseless up close.
 
-### Behemoth Superheavy Tank ![](https://i.imgur.com/7FSB2G2.png) ![](https://i.imgur.com/9nKsieF.png) ![](https://i.imgur.com/9V2viw3.png) ![](https://i.imgur.com/hZokMeD.png) ![](https://i.imgur.com/xOLw4LP.png)
+### Behemoth Superheavy Battle Tank ![](https://i.imgur.com/7FSB2G2.png) ![](https://i.imgur.com/9nKsieF.png) ![](https://i.imgur.com/9V2viw3.png) ![](https://i.imgur.com/hZokMeD.png) ![](https://i.imgur.com/xOLw4LP.png)
 > Assault-class MBT with a ridiculous armament, each faction also has their own specific version with flavoured tweaks.
 
 ## Faction Special Vehicles
 
 Along with the above universal vehicles, the following faction-specific vehicles will spawn for players of that specific faction.
 
-### Tiger Battle Tank ![](https://i.imgur.com/7FSB2G2.png)
+### Tiger Heavy Battle Tank ![](https://i.imgur.com/7FSB2G2.png)
 ![Tiger](https://github.com/user-attachments/assets/44c63dcb-54ef-466c-a9e6-ede1ef7b8feb)
 > A heavy tank armed with an AC/10 an an SRM-4.
 
 ### Challenger X Superheavy Battle Tank ![](https://i.imgur.com/7FSB2G2.png)
 > An assault-class MBT armed with a Gauss Rifle, LBX-10, LRM-10, two Medium Pulse Lasers and two Streak SRM-2s and an anti-missile system -- dangerous at any range.
 
-### Patton Battle Tank ![](https://i.imgur.com/9nKsieF.png)
+### Patton Heavy Battle Tank ![](https://i.imgur.com/9nKsieF.png)
 > A heavy MBT armed with an AC/10 and LRM-5.
 
 ### Gurteltier Superheavy Battle Tank ![](https://i.imgur.com/9nKsieF.png)
 > An assault-class MBT armed with a Gauss Rifle, PPC, and MML-7 launcher. 
 
-### Tokugawa Battle Tank ![](https://i.imgur.com/9V2viw3.png)
+### Tokugawa Heavy Battle Tank ![](https://i.imgur.com/9V2viw3.png)
 > MBT armed with an LBX-10 autocannon, SRM-6 and two Medium Pulse Lasers.
 
 ### Narukami Superheavy Battle Tank ![](https://i.imgur.com/9V2viw3.png)
 > Assault-class MBT armed with a Gauss Rifle, two PPCs and two anti-missile systems.
 
-### Po Battle Tank ![](https://i.imgur.com/hZokMeD.png) ![](https://i.imgur.com/xOLw4LP.png)
+### Po Heavy Battle Tank ![](https://i.imgur.com/hZokMeD.png) ![](https://i.imgur.com/xOLw4LP.png)
 > MBT armed with an AC/10.
 
 ### Po II Superheavy Battle Tank ![](https://i.imgur.com/hZokMeD.png)

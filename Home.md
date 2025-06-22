@@ -20,6 +20,8 @@ Mechanics/Systems:
 
 * [[Getting Started]] (Start here!)
 
+* [[Factions]]
+
 * [[Dropships|Dropships]]
 
 * [[Outposts]]

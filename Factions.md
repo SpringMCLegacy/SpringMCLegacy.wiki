@@ -21,3 +21,16 @@ Below are brief explainers on how each of the factions play in MCL.
 
 # Federated Suns
 
+### Focus:
+- Autocannons
+- Balanced Mech Roster
+
+Traditionally the largest and mod prosperous of the Inner Sphere Successor States and champion of liberty and justice under House Davion, the Federated Suns enjoy unmatched economic and industrial strength. Militarily they are highly balanced and tactically flexible, with a definite focus on the use of conventional Autocannons. They are the jack-of-all-trades faction with a wide variety of Mechs available for virtually any scenario.
+
+# Lyran Alliance
+
+# Draconis Combine
+
+# Free Worlds League
+
+# Capellan Confederation

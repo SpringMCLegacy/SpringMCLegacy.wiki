@@ -18,3 +18,6 @@ They will also be joined by at least 3 Clans:
 As the above map shows, MCL takes place roughly during the period (called eras in Battletech) of the Federated Commonwealth (or FedCom) Civil War in 3067 -- however we do want to eventually include an option to play different Eras (Succession Wars, Clan Invasion, FedCom Civil War and Jihad).
 
 Below are brief explainers on how each of the factions play in MCL.
+
+# Federated Suns
+

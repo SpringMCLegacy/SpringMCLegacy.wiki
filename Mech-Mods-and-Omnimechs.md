@@ -217,6 +217,9 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 ### **LRM ARAD Warheads** ![](https://i.imgur.com/xOLw4LP.png)
 > LRMs only. Anti-Radiation warheads that can fire at units with ECM, though not at other units inside ECM, but have poorer tracking against non-ECM targets.
 
+### **LRM Extended Range Warheads**
+> LRMs only. 50% range increase. 
+
 ### **LRM Inferno Warheads**
 > LRMs only. Missiles will apply heat damage to targets, but deal no damage.
 

@@ -222,7 +222,7 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 ### NARC LAUNCHERS
 
 ### **iNarc Homing Pod**
-> Doubles the duration that Narc Homing Pod transmits.
+> Doubles the duration that Narc Homing Pod transmits. _[Not implemented]_
 
 ### **Narc ECM Pods**
 > When it hits it imparts a miniature ECM field effect that forces the target's sensors OFF for the duration of the pod. 
@@ -237,7 +237,7 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 > Narc only. Replaced standard Homing Pod fired by Narc Launchers with an Explosive Pod that deals 400 damage.
 
 ### **Narc Thermite Pod**
-> Narc only. Contains a Thermite Warhead that, once attached to an enemy Mech, ignites and causes significant heat buildup and light damage.
+> Narc only. Contains a Thermite Warhead that, once attached to an enemy Mech, ignites and causes significant heat buildup and light damage. _[Not implemented]_
 
 ### SHORT-RANGE MISSILES
 

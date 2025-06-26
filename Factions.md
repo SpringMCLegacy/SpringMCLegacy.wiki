@@ -19,7 +19,7 @@ As the above map shows, MCL takes place roughly during the period (called eras i
 
 Below are brief explainers on how each of the factions play in MCL.
 
-# Federated Suns
+## Federated Suns
 
 ### Focus:
 - Autocannons & Autocannon Special Ammo
@@ -27,7 +27,7 @@ Below are brief explainers on how each of the factions play in MCL.
 
 Traditionally the largest of the Inner Sphere Successor States and champion of liberty and justice under House Davion, the Federated Suns' military is balanced and tactically flexible, with a definite focus on the use of conventional Autocannons. They are the jack-of-all-trades faction with a wide variety of Mechs available for virtually any playstyle, but lack dominant strength in any one category.
 
-# Lyran Alliance
+## Lyran Alliance
 
 ### Focus:
 - Gauss Rifles, especially Heavy Gauss Rifle
@@ -35,14 +35,16 @@ Traditionally the largest of the Inner Sphere Successor States and champion of l
 
 The martial Lyrans pride themselves as the most influential economic and industrial superpower in the Inner Sphere, the Germanic heritage of House Steiner a central tenet of their society. Besides the occasional usurpation into a military dictatorship, the Lyran Military is characterized by its reliance on heavy armour, heavy weapons, and slow, ponderous yet powerful Mechs. While Lyran mechs will more often than not come out on top against a similar-sized enemy, they are often out-maneuvered by opponents' faster Mechs. Lyrans also tend to favour Gauss Rifles over any other single weapon, and developed a more powerful variant, the Heavy Gauss Rifle.
 
-# Draconis Combine
+## Draconis Combine
 - MRMs, PPCs
 - Omnimechs
 - Balanced Roster leaning towards faster-than-average Medium and Heavy Mechs, and a wide variety of Omnimechs
 
 The Draconis Combine harkens back to the Edo period of Japan with its strict adherence to Bushido-style martial honour and subservience to the "natural order" of things (especially the hereditary dictatorship of House Kurita). Their military embodies Clan-like honour and preference for one-on-one combat between warriors, a tenet often taken advantage of by their more pragmatic enemies. They heavily favour the use of PPCs and developed the Medium-Range Missile (MRM) system, but arguably their most important achievement was in pioneering the development of Omnimechs after encountering the technology during the Clan Invasion, and their efforts in sharing this technology with their fellow Successor States. As a result, the Combine Mech roster includes almost as many Omnimechs as the Clans, and almost every Omnimech utilized by the other Successor States was in part developed by Combine scientists.
 
-# Free Worlds League
+## Free Worlds League
+
+### Focus:
 - LRMs and their special ammunition types;
 - Light Gauss Rifles (and Gauss rifles in general)
 - Roster that tends to lean heavily on LRMs, Light Gauss rifles and long-range fire support
@@ -52,9 +54,9 @@ The most 'cosmopolitan' of the Successor States, the Free Worlds League prides i
 Militarily, the League is less than inspiring in their Mech designs, with a roster of capable if mundane Mechs. Their strength however comes in two weapons technologies that they field quite often: LRMs and Gauss rifles. With their plethora of exclusive LRM munition types and the League-developed Light Gauss Rifle, the League favours long-range fire support and combined-arms forces.
 
 ## Capellan Confederation
-- Autocannons
-- Arrow Missiles
-- 'Thunder' munitions that leave mines
+
+### Focus:
+- Autocannons, Arrow Missiles and Thunder Warheads, oh my!
 - Stealth Armour
 - Eclectic Roster featuring a mix of heavy-hitting autocannons and stealthy designs, with a combined arms focus
 

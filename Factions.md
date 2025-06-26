@@ -51,9 +51,9 @@ __The Draconis Combine harkens back to the Edo period of Japan with its strict a
 The Combine excel in hit-and-run tactics with their 'MRM boats', which can dish out surprising damage at medium range. Though not particularly well armed or armoured, their combination of mid to long-range firepower and mobility make Combine forces in general decent at skirmish tactics. Fielding a large number of Omnimechs can also allow them to switch up tactics on the fly to adapt to different situations.
 
 ## Free Worlds League
-__The most 'cosmopolitan' of the Successor States, the Free Worlds League prides itself as a bastion of cooperation and ideological exchange with no single Terran culture dominating the others, and ostensibly is a federation of member states governed by a democratic assembly. In reality, the real power lies in the military dictatorship of Captain-Generals of House Marik, so long as he can keep the disparate sub-factions of the League in line. __
+__The most 'cosmopolitan' of the Successor States, the Free Worlds League prides itself as a bastion of cooperation and ideological exchange with no single Terran culture dominating the others, and ostensibly is a federation of member states governed by a democratic assembly. In reality, the real power lies in the military dictatorship of Captain-Generals of House Marik, so long as he can keep the disparate sub-factions of the League in line.__
 
-__Militarily, the League is less than inspiring in their Mech designs, with a roster of capable if mundane Mechs. Their strength however comes in two weapons technologies that they field quite often: LRMs and Gauss rifles. With their plethora of exclusive LRM munition types and the League-developed Light Gauss Rifle, the League favours long-range fire support and combined-arms forces.__
+_Militarily, the League is less than inspiring in their Mech designs, with a roster of capable if mundane Mechs. Their strength however comes in two weapons technologies that they field quite often: LRMs and Gauss rifles. With their plethora of exclusive LRM munition types and the League-developed Light Gauss Rifle, the League favours long-range fire support and combined-arms forces._
 
 ### Focus:
 - LRMs and their special ammunition types;

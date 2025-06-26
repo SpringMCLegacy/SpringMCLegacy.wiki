@@ -221,20 +221,20 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 ***
 ### NARC LAUNCHERS
 
-### **iNarc Homing Pod**
+### **Improved Narc Homing Pod**
 > Doubles the duration that Narc Homing Pod transmits. _[Not implemented]_
 
 ### **Narc ECM Pods**
-> When it hits it imparts a miniature ECM field effect that forces the target's sensors OFF for the duration of the pod. 
+> Narc pod emits a miniature ECM field effect that blocks sensors and prevent lock-on missiles from firing.
 
 ### **Haywire Pods**
-> Targets hit suffer similar electronic disruption effect of PPC hits, shutting off sensors and reducing weapon accuracy.
+> Targets hit by Haywire pods suffer 50% accuracy reduction as their targeting systems are overloaded.
 
 ### **Narc Bola Pod** ![](https://i.imgur.com/hZokMeD.png)
-> Narc only. Replaces standard Homing Pod fired by Narcs with a Bola Pod that temporarily immobilizes (or heavily slows) target Mechs for several seconds.
+> Deploys a Bola that tangles enemy Mech's legs and drastically slows movement temporarily.
 
 ### **Narc Explosive Pod** ![](https://i.imgur.com/9V2viw3.png)
-> Narc only. Replaced standard Homing Pod fired by Narc Launchers with an Explosive Pod that deals 400 damage.
+> Explosive Pod that deals damage similar to an AC/10.
 
 ### **Narc Thermite Pod**
 > Narc only. Contains a Thermite Warhead that, once attached to an enemy Mech, ignites and causes significant heat buildup and light damage. _[Not implemented]_

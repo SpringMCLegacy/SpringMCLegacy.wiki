@@ -51,7 +51,7 @@ The most 'cosmopolitan' of the Successor States, the Free Worlds League prides i
 
 Militarily, the League is less than inspiring in their Mech designs, with a roster of capable if mundane Mechs. Their strength however comes in two weapons technologies that they field quite often: LRMs and Gauss rifles. With their plethora of exclusive LRM munition types and the League-developed Light Gauss Rifle, the League favours long-range fire support and combined-arms forces.
 
-# ![](https://i.imgur.com/hZokMeD.png)
+## Capellan Confederation
 - Autocannons
 - Arrow Missiles
 - 'Thunder' munitions that leave mines

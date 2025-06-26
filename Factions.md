@@ -3,11 +3,11 @@ The universe of Battletech is full of interesting factions and characters, polit
 ![image](https://github.com/user-attachments/assets/1f75cc46-2d4e-42bd-9990-7e3dd7794b0e)
 
 We couldn't possibly hope to represent each and every political entity in MCL. Instead, you'll find the 5 major Inner Sphere factions:
-* Federated Suns
-* Lyran Alliance
-* Free Worlds League
-* Capellan Confederation
-* Draconis Combine
+* [Federated Suns](Factions#federated-suns)
+* [Lyran Alliance](Factions#lyran-alliance)
+* [Draconis Combine](Factions#draconis-combine)
+* [Free Worlds League]((Factions#free-worlds-league)
+* [Capellan Confederation](Factions#capellan-confederation)
 
 They will also be joined by at least 3 Clans:
 

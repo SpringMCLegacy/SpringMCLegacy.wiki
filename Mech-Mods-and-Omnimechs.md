@@ -227,7 +227,7 @@ _These upgrades replace the standard default ammunition of a weapon. Some types 
 ### **Narc ECM Pods**
 > Narc pod emits a miniature ECM field effect that blocks sensors and prevent lock-on missiles from firing.
 
-### **Haywire Pods**
+### **Narc Haywire Pod**
 > Targets hit by Haywire pods suffer 50% accuracy reduction as their targeting systems are overloaded.
 
 ### **Narc Bola Pod** ![](https://i.imgur.com/hZokMeD.png)

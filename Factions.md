@@ -22,15 +22,42 @@ Below are brief explainers on how each of the factions play in MCL.
 # Federated Suns
 
 ### Focus:
-- Autocannons
+- Autocannons & Autocannon Special Ammo
 - Balanced Mech Roster
 
-Traditionally the largest and mod prosperous of the Inner Sphere Successor States and champion of liberty and justice under House Davion, the Federated Suns enjoy unmatched economic and industrial strength. Militarily they are highly balanced and tactically flexible, with a definite focus on the use of conventional Autocannons. They are the jack-of-all-trades faction with a wide variety of Mechs available for virtually any scenario.
+Traditionally the largest of the Inner Sphere Successor States and champion of liberty and justice under House Davion, the Federated Suns' military is balanced and tactically flexible, with a definite focus on the use of conventional Autocannons. They are the jack-of-all-trades faction with a wide variety of Mechs available for virtually any playstyle, but lack dominant strength in any one category.
 
 # Lyran Alliance
 
+### Focus:
+- Gauss Rifles, especially Heavy Gauss Rifle
+- Roster packed with heavy, well-armed but relatively slow Mechs
+
+The martial Lyrans pride themselves as the most influential economic and industrial superpower in the Inner Sphere, the Germanic heritage of House Steiner a central tenet of their society. Besides the occasional usurpation into a military dictatorship, the Lyran Military is characterized by its reliance on heavy armour, heavy weapons, and slow, ponderous yet powerful Mechs. While Lyran mechs will more often than not come out on top against a similar-sized enemy, they are often out-maneuvered by opponents' faster Mechs. Lyrans also tend to favour Gauss Rifles over any other single weapon, and developed a more powerful variant, the Heavy Gauss Rifle.
+
 # Draconis Combine
+- MRMs, PPCs
+- Omnimechs
+- Balanced Roster leaning towards faster-than-average Medium and Heavy Mechs, and a wide variety of Omnimechs
+
+The Draconis Combine harkens back to the Edo period of Japan with its strict adherence to Bushido-style martial honour and subservience to the "natural order" of things (especially the hereditary dictatorship of House Kurita). Their military embodies Clan-like honour and preference for one-on-one combat between warriors, a tenet often taken advantage of by their more pragmatic enemies. They heavily favour the use of PPCs and developed the Medium-Range Missile (MRM) system, but arguably their most important achievement was in pioneering the development of Omnimechs after encountering the technology during the Clan Invasion, and their efforts in sharing this technology with their fellow Successor States. As a result, the Combine Mech roster includes almost as many Omnimechs as the Clans, and almost every Omnimech utilized by the other Successor States was in part developed by Combine scientists.
 
 # Free Worlds League
+- LRMs and their special ammunition types;
+- Light Gauss Rifles (and Gauss rifles in general)
+- Roster that tends to lean heavily on LRMs, Light Gauss rifles and long-range fire support
+
+The most 'cosmopolitan' of the Successor States, the Free Worlds League prides itself as a bastion of cooperation and ideological exchange with no single Terran culture dominating the others, and ostensibly is a federation of member states governed by a democratic assembly. In reality, the real power lies in the military dictatorship of Captain-Generals of House Marik, so long as he can keep the disparate sub-factions of the League in line. 
+
+Militarily, the League is less than inspiring in their Mech designs, with a roster of capable if mundane Mechs. Their strength however comes in two weapons technologies that they field quite often: LRMs and Gauss rifles. With their plethora of exclusive LRM munition types and the League-developed Light Gauss Rifle, the League favours long-range fire support and combined-arms forces.
 
 # Capellan Confederation
+- Autocannons
+- Arrow Missiles
+- 'Thunder' munitions that leave mines
+- Stealth Armour
+- Eclectic Roster featuring a mix of heavy-hitting autocannons and stealthy designs, with a combined arms focus
+
+The Capellan Confederation is often derided as the weakest of the Successor States and is a common target for the others' imperialistic or opportunistic expansionist endeavours. Led by House Liao, the Confederation reminisces of Imperial China with all of its pomp and circumstance and traditional cultural efficacies. Militarily, the Confederation has almost always been an underdog, but they have always persevered despite often being the punching bag of the Inner Sphere.
+
+Their forces are a strange mix of combined arms-focused tactics, favouring heavy-hitting autocannons on many of their designs, backed up by a strange mix of technologies: 'Thunder' warheads that can leave behind vast minefields, laser-tracking Arrow missiles, and last but not least, the enigmatic Stealth Armour, technology rediscovered by the Confederation that makes Mechs harder to hit with weapons fire.

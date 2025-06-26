@@ -20,14 +20,14 @@ As the above map shows, MCL takes place roughly during the period (called eras i
 Below are brief explainers on how each of the factions play in MCL.
 
 ## Federated Suns
-_Traditionally the largest of the Inner Sphere Successor States and champion of liberty and justice under House Davion, the Federated Suns' military is balanced and tactically flexible, with a definite focus on the use of conventional Autocannons. They are the jack-of-all-trades faction with a wide variety of Mechs available for virtually any playstyle, but lack dominant strength in any one category._
+_Traditionally the largest of the Inner Sphere Successor States and champion of liberty and justice under House Davion, the Federated Suns' military is balanced and tactically flexible, with a definite focus on the use of conventional Autocannons and victory through overwhelming firepower. They are the jack-of-all-trades faction with a wide variety of Mechs available for virtually any playstyle, but lack dominant strength in any one category beyond simply dealing damage._
 
 ### Focus:
 - Autocannons & Autocannon Special Ammo
-- Balanced Mech Roster
+- Balanced Mech Roster with a focus on overwhelming firepower
 
 ### Tactics:
-Being a balanced faction, the FedSuns can perservere in almost any scenario, but often fall victim to other factions' ability to field specialized Mechs with a focus on a particular gameplay style. Leaning heavily on Autocannons, either via special ammunition choices or by fielding the venerable Rotary AC/5, will often win the day through simply outshooting opponents; when it doesn't, however, adapt quickly by switching things up.
+Being a more balanced faction, the FedSuns can perservere in almost any scenario, but often fall victim to other factions' ability to field specialized Mechs with a focus on a particular gameplay style beyond simply out-damaging them. Leaning heavily on Autocannons, either via special ammunition choices or by fielding the venerable Rotary AC/5, will often win the day through simply outshooting opponents.
 
 ## Lyran Alliance
 _The martial Lyrans pride themselves as the most influential economic and industrial superpower in the Inner Sphere, the Germanic heritage of House Steiner a central tenet of their society. Besides the occasional usurpation into a military dictatorship, the Lyran Military is characterized by its reliance on heavy armour, heavy weapons, and slow, ponderous yet powerful Mechs. While Lyran mechs will more often than not come out on top against a similar-sized enemy, they are often out-maneuvered by opponents' faster Mechs. Lyrans also tend to favour Gauss Rifles over any other single weapon, and developed a more powerful variant, the Heavy Gauss Rifle._
@@ -61,12 +61,12 @@ _Militarily, the League is less than inspiring in their Mech designs, with a ros
 - Roster that tends to lean heavily on LRMs, Light Gauss rifles and long-range fire support
 
 ### Tactics:
-League tactics should revolve around using force multipliers to boost their venerable LRMs into becoming catastrophic damage-dealing weapons; LRMs with Smart warheads working with TAG-laser applicators can melt even the toughest Mechs, while liberal use of Light Gauss Rifles to outrange opponents and avoid close-range fights is also key to their success. If Smart LRMs fail, ARAD warheads can handily counter enemy ECM, while Mag-Pulse warheads can scramble enemy electronics.
+League tactics should revolve around using force multipliers to boost their venerable LRMs into becoming catastrophic damage-dealing weapons; LRMs with Smart warheads working with TAG-laser applicators can melt even the toughest Mechs, while liberal use of Light Gauss Rifles to outrange opponents and avoid close-range fights is also key to their success. A plethora of other special LRM munitions, like anti-ECM ARAD warheads or sensor-scrambling Mag-Pulse warheads, allow League forces to confuse and blind enemies. 
 
 ## Capellan Confederation
 _The Capellan Confederation is often derided as the weakest of the Successor States and is a common target for the others' imperialistic or opportunistic expansionist endeavours. Led by House Liao, the Confederation reminisces of Imperial China with all of its pomp and circumstance and traditional cultural efficacies. Militarily, the Confederation has almost always been an underdog, but they have always persevered despite often being the punching bag of the Inner Sphere._
 
-_Their forces are a strange mix of combined arms-focused tactics, favouring heavy-hitting autocannons on many of their designs, backed up by a strange mix of technologies: 'Thunder' warheads that can leave behind vast minefields, laser-tracking Arrow missiles, and last but not least, the enigmatic Stealth Armour, technology rediscovered by the Confederation that makes Mechs harder to hit with weapons fire._
+_Their forces are a strange mix of combined arms-focused tactics, favouring heavy-hitting autocannons on many of their designs, backed up by a strange mix of technologies: 'Thunder' warheads that can leave behind vast minefields, laser-tracking Arrow missiles, and last but not least, the enigmatic Stealth Armour, technology rediscovered by the Confederation that makes Mechs harder to hit with weapons fire. Though not the fastest Mechs, Confederation forces rely on area denial and encumbering the enemy to achieve superiority._
 
 ### Focus:
 - Autocannons, Arrow Missiles and Thunder Warheads, oh my!
@@ -74,4 +74,4 @@ _Their forces are a strange mix of combined arms-focused tactics, favouring heav
 - Eclectic Roster featuring a mix of heavy-hitting autocannons and stealthy designs, with a combined arms focus
 
 ### Tactics:
-Like the Free Worlds League, the Confederation is strongest when combining their strongest assets. Pairing TAG lasers with Homing Arrows is a devastating combo, especially if you add Mech-encumbering Narc Bola Pods to the mix. Screening with Stealth-armoured Mechs and utilizing area denial mines are also a strong tactic. 
+Like the Free Worlds League, the Confederation is strongest when combining their strongest assets. Screening with Stealth-armoured Mechs while utilizing area denying Thunder missiles and Mech-slowing Narc Bola Pods allow the Confederation to dictate the flow of a battle and open up room for them to put Homing Arrow missiles into play to bring the celestial hammer down on their enemies. 

@@ -10,9 +10,9 @@ Omnimechs are a special type of Mech that are designed to be highly modular and 
 
 Each Omnimech has a number of "configurations" that players can swap between. The Avatar, for example, has its base "Prime" configuration, as well as "A", "B" and "C" configurations, all of which have very different weapon loadouts, capabilities, and battlefield roles. 
 
-The downside to this system is that Omnimechs can not make use of mods, and can not change their structural components, armour, internal equipment or any other technology that isn't pod-mounted. Omnimechs can, however, use different ammunition types.
+The downside to this system is that Omnimechs can not make use of certain mods; they can not change their structural/chassis or engine components.
 
-Omni configurations can be changed in an upgraded Field Mechbay. Instead of a selection of mods, players will see a menu showing the different configurations that their Mech can reconfigure into (as well as a menu for different ammunition, if applicable). Swapping configurations costs Salvage.
+Omni configurations can be changed in an upgraded Field Mechbay - Players will see a menu showing the different configurations that their Mech can reconfigure into. Swapping configurations costs Salvage.
 
 ## Salvage
 
@@ -27,9 +27,6 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 
 ### **Beagle Active Probe**
 > An advanced sensor suite that will show enemy units in radar range as translucent models rather than blips. 
-
-### **Endo-Steel Structure**
-> The internal framework of the Mech is built using advanced Endo-Steel material, giving it more internal damage resistance.
 
 ### **Guardian ECM**
 > Electronic Counter-Measure that projects a sensor-disruption field, hiding anything inside from enemy sensors, including Beagle Active Probes.
@@ -50,10 +47,27 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 
 ![Tactical Mods](https://i.imgur.com/07H2t8B.png)
 
-## Mobility
+## Chassis
 
 ### **Actuator Enhancement System (AES)**
 > Increases rotational speed of torso and arms.
+
+### **Double Heatsinks**
+> Advanced Heatsinks that improves a Mech's maximum heat threshold. Though they are twice as effective as regular heatsink, they are three times the size, so the increase is 50% rather than actually double. 
+
+### **Protected Actuators**
+> Increases limb health by 25%.
+
+### **Reinforced Legs**
+> Jumpjet Mechs only. Damage taken by executing Death from Above attacks reduced by half. 
+
+### **Endo-Composite Frame** _[Not implemented]_
+> Increases repair rate in Mechbays by 25%.
+
+### **Coolant Pods**
+> Coolant Pods are a self-contained backup storage of extra exotic coolant that can be injected into the Mech to offer an immediate emergency cooldown. Gives Mechs the "Coolant Flush" ability that instantly decreases heat levels, with a 5-second cooldown.
+
+## Engine
 
 ### **Directional Thrusters**
 > MECHS WITH JUMP-JETS ONLY. Allows Mechs to adjust their heading mid-air after a jump, removing the need to turn and face its jump location. Incompatible with Improved Jump Jets.
@@ -70,44 +84,28 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 ### **Triple-Strength Myomer (TSM)**
 > Allows Mech to move slightly faster when heat levels are above 50%, and increases melee damage by 50% (if ever implemented). Incompatible with MASC.
 
-## Heat System
-
-### **Coolant Pods**
-> Coolant Pods are a self-contained backup storage of extra exotic coolant that can be injected into the Mech to offer an immediate emergency cooldown. Gives Mechs the "Coolant Flush" ability that instantly decreases heat levels, with a 5-second cooldown.
-
-### **Double Heatsinks**
-> Advanced Heatsinks that improves a Mech's maximum heat threshold. Though they are twice as effective as regular heatsink, they are three times the size, so the increase is 50% rather than actually double. 
-
 ## Electronics
 
-### **Bloodhound Active Probe**
+### **Bloodhound Active Probe** _[Not implemented]_
 > MECHS WITH BEAGLE ACTIVE PROBE ONLY. Sensor upgrade that can penetrate Guardian ECM and detect units with Stealth armour.
 
-### **Angel ECM**
-> MECHS WITH GUARDIAN ECM ONLY. Slight range increase of jamming effect, and is protected from Bloodhound Active Probes.
+### **Angel ECM** _[Not implemented]_
+> MECHS WITH GUARDIAN ECM ONLY. Protected against Bloodhound, including when used in conjunction with Stealth Armour, and will no longer "ping" when in proximity to enemy ECM.
+
+### **Disruption Field Booster**
+> MECHS WITH ECM ONLY. 20% increase to disruption field range.
 
 ### **Improved Sensors**
-> Increases sensor range by 10%.
+> Increases sensor range by 20%.
+
+### **Particle Field Damper**
+> Reduces the amount of time electronics are affected by "PPC effect" from PPC hits.
 
 ***
 
 ![Defensive Mods](https://i.imgur.com/hyTUTss.png)
 
-## Equipment
-
-### **CASE**
-> AKA Cellular Ammunition Storage Equipment. Prevents extra damage to Mech from losing a weapon arm. Mech will take no damage when it loses an arm with a weapon.
-
-### **Particle Field Damper**
-> Reduces the amount of time electronics are affected by "PPC effect" from PPC hits.
-
-### **Protected Actuators**
-> Increases limb health by 25%.
-
-### **Reinforced Legs**
-> Jumpjet Mechs only. Damage taken by executing Death from Above attacks reduced by half. 
-
-## Armours
+## Armour
 _Only one armour type can be taken at a time._
 
 ### **Ferro-Fibrous Armour**
@@ -134,6 +132,9 @@ _Only one armour type can be taken at a time._
 
 ## Weapons/Targeting
 _Many of these systems are incompatible with other, similar systems; Artemis IV, which makes missiles more accurate, is incompatible with ER LRMs, which have longer range. When a new upgrade is installed, any incompatible upgrades will be automatically removed._
+
+### **CASE**
+> AKA Cellular Ammunition Storage Equipment. Prevents extra damage to Mech from losing a weapon arm. Mech will take no damage when it loses an arm with a weapon.
 
 ### **Apollo Fire Control System** ![](https://i.imgur.com/9V2viw3.png)
 > MRMs only. Increases accuracy in a similar manner to Artemis and Targeting Computers.

@@ -6,7 +6,7 @@ We couldn't possibly hope to represent each and every political entity in MCL. I
 * [Federated Suns](Factions#federated-suns)
 * [Lyran Alliance](Factions#lyran-alliance)
 * [Draconis Combine](Factions#draconis-combine)
-* [Free Worlds League]((Factions#free-worlds-league)
+* [Free Worlds League](Factions#free-worlds-league)
 * [Capellan Confederation](Factions#capellan-confederation)
 
 They will also be joined by at least 3 Clans:

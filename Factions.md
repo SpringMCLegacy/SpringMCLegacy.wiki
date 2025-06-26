@@ -66,12 +66,12 @@ League tactics should revolve around using force multipliers to boost their vene
 ## Capellan Confederation
 _The Capellan Confederation is often derided as the weakest of the Successor States and is a common target for the others' imperialistic or opportunistic expansionist endeavours. Led by House Liao, the Confederation reminisces of Imperial China with all of its pomp and circumstance and traditional cultural efficacies. Militarily, the Confederation has almost always been an underdog, but they have always persevered despite often being the punching bag of the Inner Sphere._
 
-_Their forces are a strange mix of combined arms-focused tactics, favouring heavy-hitting autocannons on many of their designs, backed up by a strange mix of technologies: 'Thunder' warheads that can leave behind vast minefields, laser-tracking Arrow missiles, and last but not least, the enigmatic Stealth Armour, technology rediscovered by the Confederation that makes Mechs harder to hit with weapons fire. Though not the fastest Mechs, Confederation forces rely on area denial and encumbering the enemy to achieve superiority._
+_Their forces are a strange mix of combined arms-focused tactics, favouring heavy-hitting autocannons on many of their designs, backed up by a strange mix of technologies: 'Thunder' warheads that can leave behind vast minefields, laser-tracking Arrow missiles, and last but not least, the enigmatic Stealth Armour, technology rediscovered by the Confederation that makes Mechs harder to hit with weapons fire. Confederation forces rely on a combination of area denial, speed, and encumbering the enemy to achieve superiority._
 
 ### Focus:
 - Autocannons, Arrow Missiles and Thunder Warheads, oh my!
-- Stealth Armour and use of ECM
+- Stealth Armour and use of ECM, along with some faster skirmishers
 - Eclectic Roster featuring a mix of heavy-hitting autocannons and stealthy designs, with a combined arms focus
 
 ### Tactics:
-Like the Free Worlds League, the Confederation is strongest when combining their strongest assets. Screening with Stealth-armoured Mechs while utilizing area denying Thunder missiles and Mech-slowing Narc Bola Pods allow the Confederation to dictate the flow of a battle and open up room for them to put Homing Arrow missiles into play to bring the celestial hammer down on their enemies. 
+Like the Free Worlds League, the Confederation is strongest when combining their strongest assets. Screening with Stealth-armoured Mechs while utilizing area denying Thunder missiles and Mech-slowing Narc Bola Pods, coupled with their speed and maneuverability, allow the Confederation to dictate the flow of a battle and apply the principles of Sun Tzu's quote: "He will win who knows when to fight and when not to fight."

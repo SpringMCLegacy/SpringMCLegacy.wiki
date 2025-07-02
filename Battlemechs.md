@@ -2,25 +2,38 @@ Battlemechs are (mostly) bipedal war machines, a cross between a tank and a figh
 
 There are literally hundreds of different designs and variants of Mechs in the Battletech universe, and our game contains dozens of them (and plans to have over 100). Their designs encompass hundreds of years of development in the art of warfare by a plethora of different militaries over a vast galaxy-spanning society. It is perhaps easier to learn the various general aspects of Mechs - their capabilities, attributes and weapons - than it is to learn each individual mech. 
 
-## Common Attributes
-
-### Roles
+## Roles
 
 Mechs are organized, at least in our game, into 4 broad role categories in the Dropship Menu based on their overall capabilities. These roles are not hardline rules; almost any Mech can perform any role. But they serve as a guideline to what situation Mechs are best used in.
 
-* **Scouts** are usually fast, lightly armoured Mechs unsuited to direct engagement, but can also encompass Mechs that focus on electronic warfare (Ewar) in a supportive role. They are often best used to move quickly around the map to scout enemy positions and probe for weaknesses for other more damage-oriented Mechs to capitalize on.
 
-* **Skirmishers** are mobile Mechs who primarily rely on their speed and mobility to outflank the enemy, launch attacks against lightly-defended forces and aggressively probe defenses. They often perform roles similar to scouts, but are armed well enough to follow up with offensive action.
+***
 
-* **Strikers** are fast, heavy hitting Mechs. They're usually armed with powerful close-ranged weapons, using their speed to close with the enemy as quickly as possible to unleash their payloads. Because they focus on speed and firepower, they are often relatively weakly armoured and find difficulty in sustained fights.
+### Recon/EWAR
 
-* **Juggernauts** are the opposite of Strikers in that they are usually slow and heavily armoured as opposed to fast and nimble, but are similarly focused on close-range combat. They are often the most well-armoured Mechs on the battlefield, but without Skirmishers or Strikers to support them, often find themselves engaged by longer-range Mechs.
+**EWAR Support** Mechs are equipped with things like Beagle Active Probes and ECM, and often have support tools like TAG Lasers, Narc Launchers and Anti-Missile Systems. Some are more heavily-armed and can double as Skirmishers.
 
-* **Brawler** and **Multirole** Mechs are more balanced, armed to engage enemies at most ranges, but usually focus on mid-to-long range. They are usually well-armoured in order to survive as long as possible while engaging the enemy. They are in many respects jack-of-all-trades or "Main Battle Mechs", able to perform well in most situations.
+**Scouts** are fast, lightly armed and armoured Mechs, suited for scouting the map, harassing undefended enemy bases and securing nav beacons. Often they will have support tools such as advanced sensors (Beagle Active Probe) or TAG lasers, but aren't meant to stand up to enemies.
 
-* **Sniper Mechs** are Mechs that sacrifice protection or close-range combat ability for being able to dish out damage at long ranges to support other Mechs, using the range of their weapons to avoid return fire. They are often either weakly armoured or lack significant secondary weapons to defend against enemy Mechs that directly engage them.
+**Skirmishers** are highly mobile Mechs, more heavily armed than Scouts. They make excellent flankers and harassers and are often employed to hunt down Scouts, Missile Boats and Snipers.
 
-* **Missile Boats**, like Snipers, are Mechs designed to engage the enemy from afar with a large complement of long-range missiles, but lack the armour or close-range firepower to protect themselves for very long if attacked. Most dedicated Missile Boats carry large stores of ammunition that allow them to continually pummel enemies for as long as possible. 
+### Close Range
+
+**Strikers** are fast, heavy hitting Mechs. They're usually armed with powerful close-ranged weapons, using their speed to close with the enemy as quickly as possible, or acting as assassins to finish off damaged enemies. 
+
+**Ambushers** lean heavily on high-damage weapons but relatively light armour, and are usually very slow. They are glass cannons, dishing out much higher damage than their weight-class would suggest, but not able to sustain much punishment in return. They're often deployed defensively.
+
+**Brawlers** combine the strongest aspects of close-range firepower and high durability. Usually slow and methodical, they pack enough armour to survive their way towards the enemy, and enough firepower to dispatch them once they get there.
+
+### Balanced
+
+**Generalist** & **Multirole** Mechs are more balanced than other types, with weapons suitable for combat at all ranges and an equal measure of firepower, protection and mobility. Sometimes referred to as "Mechs-of-the-Line" or "Main Battle Mechs", they're often grouped into unstoppable lances that advance across the battlefield laying down a withering amount of damage while able to tank incoming fire.
+
+### Long Range
+
+**Sniper Mechs** focus on long-range damage dealing but generally lack the durability or weapons to withstand close-range engagements, which is what differentiates them from Generalists.
+
+* **Missile Boats**, like Snipers, are Mechs designed to engage the enemy at long range, however their missiles allow them to engage opponents indirectly as well. Most dedicated Missile Boats carry large stores of ammunition that allow them to continually pummel enemies for as long as possible, so long as they are protected from enemy fire.
 
 ### The Unit Card
 

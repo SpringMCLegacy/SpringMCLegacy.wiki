@@ -35,7 +35,7 @@ Mechs are organized, at least in our game, into 4 broad role categories in the D
 
 * **Missile Boats**, like Snipers, are Mechs designed to engage the enemy at long range, however their missiles allow them to engage opponents indirectly as well. Most dedicated Missile Boats carry large stores of ammunition that allow them to continually pummel enemies for as long as possible, so long as they are protected from enemy fire.
 
-## Game Mechanics
+## Unit Statistics
 
 ### The Unit Card
 

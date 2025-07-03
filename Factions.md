@@ -42,9 +42,9 @@ _The martial Lyrans pride themselves as the most influential economic and indust
 Lyran strength comes in being able to out-trade opponents. Though generally they won't field firepower as heavy as the Federated Suns, their focus on ranged combat with heavily-armoured Vanguard Mechs allows them to seize and, more importantly, hold territory, soaking up damage while whittling enemies away with Gauss rifles, LBLs and other long-range weaponry as their Mechs advance in unstoppably.
 
 ## Draconis Combine
-_The Draconis Combine harkens back to the Edo period of Japan with its strict adherence to Bushido-style martial honour and subservience to the "natural order" of things (especially the hereditary dictatorship of House Kurita). The Clans regard the Combine more highly than other Spheroid states due to their similar warrior ethos and preference for honourable duels.
+_The Draconis Combine harkens back to the Edo period of Japan with its strict adherence to Bushido-style martial honour and subservience to the "natural order" of things (especially the hereditary dictatorship of House Kurita). The Clans regard the Combine more highly than other Spheroid states due to their similar warrior ethos and preference for honourable duels._
 
-Their military heavily favours the use of PPCs and developed the Medium-Range Missile (MRM) system, but arguably their most important achievement was in pioneering the development of Omnimechs after encountering the technology during the Clan Invasion, as well as their efforts in sharing this technology with their fellow Successor States. As a result, the Combine Mech roster includes almost as many Omnimechs as the Clans, and almost every Omnimech utilized by the other Successor States was in part developed by Combine scientists._
+_Their military heavily favours the use of PPCs and developed the Medium-Range Missile (MRM) system, but arguably their most important achievement was in pioneering the development of Omnimechs after encountering the technology during the Clan Invasion, as well as their efforts in sharing this technology with their fellow Successor States. As a result, the Combine Mech roster includes almost as many Omnimechs as the Clans, and almost every Omnimech utilized by the other Successor States was in part developed by Combine scientists._
 
 ### Focus:
 - MRMs, PPCs

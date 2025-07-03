@@ -9,31 +9,12 @@ Mechs are organized, at least in our game, into 4 broad role categories in the D
 
 ***
 
-### Recon/EWAR
+## Scout Mechs
 
-**EWAR Support** Mechs are equipped with things like Beagle Active Probes and ECM, and often have support tools like TAG Lasers, Narc Launchers and Anti-Missile Systems. Some are more heavily-armed and can double as Skirmishers.
+### Sub-Categories:
+* Skirmishers
+* EWAR Support
 
-**Scouts** are fast, lightly armed and armoured Mechs, suited for scouting the map, harassing undefended enemy bases and securing nav beacons. Often they will have support tools such as advanced sensors (Beagle Active Probe) or TAG lasers, but aren't meant to stand up to enemies.
-
-**Skirmishers** are highly mobile Mechs, more heavily armed than Scouts. They make excellent flankers and harassers and are often employed to hunt down Scouts, Missile Boats and Snipers.
-
-### Close Range
-
-**Strikers** are fast, heavy hitting Mechs. They're usually armed with powerful close-ranged weapons, using their speed to close with the enemy as quickly as possible, or acting as assassins to finish off damaged enemies. 
-
-**Ambushers** lean heavily on high-damage weapons but relatively light armour, and are usually very slow. They are glass cannons, dishing out much higher damage than their weight-class would suggest, but not able to sustain much punishment in return. They're often deployed defensively.
-
-**Brawlers** combine the strongest aspects of close-range firepower and high durability. Usually slow and methodical, they pack enough armour to survive their way towards the enemy, and enough firepower to dispatch them once they get there.
-
-### Balanced
-
-**Generalist** & **Multirole** Mechs are more balanced than other types, with weapons suitable for combat at all ranges and an equal measure of firepower, protection and mobility. Sometimes referred to as "Mechs-of-the-Line" or "Main Battle Mechs", they're often grouped into unstoppable lances that advance across the battlefield laying down a withering amount of damage while able to tank incoming fire.
-
-### Long Range
-
-**Sniper Mechs** focus on long-range damage dealing but generally lack the durability or weapons to withstand close-range engagements, which is what differentiates them from Generalists.
-
-* **Missile Boats**, like Snipers, are Mechs designed to engage the enemy at long range, however their missiles allow them to engage opponents indirectly as well. Most dedicated Missile Boats carry large stores of ammunition that allow them to continually pummel enemies for as long as possible, so long as they are protected from enemy fire.
 
 ## Unit Statistics
 

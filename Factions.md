@@ -20,45 +20,49 @@ As the above map shows, MCL takes place roughly during the period (called eras i
 Below are brief explainers on how each of the factions play in MCL.
 
 ## Federated Suns
-_Traditionally the largest of the Inner Sphere Successor States and champion of liberty and justice under House Davion, the Federated Suns' military is balanced and tactically flexible, with a definite focus on the use of conventional Autocannons and victory through overwhelming firepower. They are the jack-of-all-trades faction with a wide variety of Mechs available for virtually any playstyle, but lack dominant strength in any one category beyond simply dealing damage._
+_Traditionally the largest of the Inner Sphere Successor States and champion of liberty and justice under House Davion, the Federated Suns' military is balanced and tactically flexible, with a definite focus on the use of conventional Autocannons and victory through overwhelming firepower. They are the jack-of-all-trades faction with a wide variety of Mechs available for virtually any playstyle, but lack dominant strength in any one category beyond simply dealing straightforward damage._
 
 ### Focus:
 - Autocannons & Autocannon Special Ammo
+- Various combinations of Rotary AC/5s, ECM and Targeting Computers
 - Balanced Mech Roster with a focus on overwhelming firepower
 
 ### Tactics:
-Being a more balanced faction, the FedSuns can perservere in almost any scenario, but often fall victim to other factions' ability to field specialized Mechs with a focus on a particular gameplay style beyond simply out-damaging them. Leaning heavily on Autocannons, either via special ammunition choices or by fielding the venerable Rotary AC/5, will often win the day through simply outshooting opponents.
+Being a more balanced faction, the FedSuns can persevere in almost any scenario, but often fall victim to other factions' ability to field specialized Mechs with a focus on a particular gameplay style that trumps raw damage trading. Leaning heavily on Autocannons, either via special ammunition choices or by fielding the venerable Rotary AC/5, will often win the day through simply outshooting opponents.
 
 ## Lyran Alliance
 _The martial Lyrans pride themselves as the most influential economic and industrial superpower in the Inner Sphere, the Germanic heritage of House Steiner a central tenet of their society. Besides the occasional usurpation into a military dictatorship, the Lyran Military is characterized by its reliance on heavy armour, heavy weapons, and slow, ponderous yet powerful Mechs. While Lyran mechs will more often than not come out on top against a similar-sized enemy, they are often out-maneuvered by opponents' faster Mechs. Lyrans also tend to favour Gauss Rifles over any other single weapon, and developed a more powerful variant, the Heavy Gauss Rifle._
 
 ### Focus:
 - Gauss Rifles, especially Heavy Gauss Rifle
+- High durability
 - Roster packed with heavy, well-armed but relatively slow Mechs that favour ranged combat
 
 ### Tactics:
-Lyran strength comes in being able to out-trade opponents. Though generally they won't field firepower as heavy as the Federated Suns, their focus on ranged combat with heavily-armoured "Mechs-of-the-Line" allows them to seize and, more importantly, hold territory, soaking up damage while whittling enemies away with Gauss rifles and other long-range weaponry as their Mechs ponderously advance in unstoppable fashion. 
+Lyran strength comes in being able to out-trade opponents. Though generally they won't field firepower as heavy as the Federated Suns, their focus on ranged combat with heavily-armoured Vanguard Mechs allows them to seize and, more importantly, hold territory, soaking up damage while whittling enemies away with Gauss rifles, LBLs and other long-range weaponry as their Mechs advance in unstoppably.
 
 ## Draconis Combine
-_The Draconis Combine harkens back to the Edo period of Japan with its strict adherence to Bushido-style martial honour and subservience to the "natural order" of things (especially the hereditary dictatorship of House Kurita). Their military embodies Clan-like honour and preference for one-on-one combat between warriors, a tenet often taken advantage of by their more pragmatic enemies. They heavily favour the use of PPCs and developed the Medium-Range Missile (MRM) system, but arguably their most important achievement was in pioneering the development of Omnimechs after encountering the technology during the Clan Invasion, and their efforts in sharing this technology with their fellow Successor States. As a result, the Combine Mech roster includes almost as many Omnimechs as the Clans, and almost every Omnimech utilized by the other Successor States was in part developed by Combine scientists._
+_The Draconis Combine harkens back to the Edo period of Japan with its strict adherence to Bushido-style martial honour and subservience to the "natural order" of things (especially the hereditary dictatorship of House Kurita). The Clans regard the Combine more highly than other Spheroid states due to their similar warrior ethos and preference for honourable duels.
+
+Their military heavily favours the use of PPCs and developed the Medium-Range Missile (MRM) system, but arguably their most important achievement was in pioneering the development of Omnimechs after encountering the technology during the Clan Invasion, as well as their efforts in sharing this technology with their fellow Successor States. As a result, the Combine Mech roster includes almost as many Omnimechs as the Clans, and almost every Omnimech utilized by the other Successor States was in part developed by Combine scientists._
 
 ### Focus:
 - MRMs, PPCs
 - Omnimechs
-- Balanced Roster leaning towards faster-than-average Medium and Heavy Mechs, and a wide variety of Omnimechs
+- Very balanced, jack-of-all-trades roster with highly mobile Mechs and featuring a high number of Omnimechs.
 
 ### Tactics:
-The Combine excel in hit-and-run tactics with their 'MRM boats', which can dish out surprising damage at medium range. Though not particularly well armed or armoured, their combination of mid to long-range firepower and mobility make Combine forces in general decent at skirmish tactics. Fielding a large number of Omnimechs can also allow them to switch up tactics on the fly to adapt to different situations.
+The Combine excel in hit-and-run tactics with their 'MRM boats', which can dish out surprising damage at medium range, far more than the weight-equivalent LRM launcher. Coupled with their relatively mobile roster (for Spheroids, at least), they excel at mid-game skirmishing but are no slouches when it comes to Heavy and Assault-class Mechs.
 
 ## Free Worlds League
 _The most 'cosmopolitan' of the Successor States, the Free Worlds League prides itself as a bastion of cooperation and ideological exchange with no single Terran culture dominating the others, and ostensibly is a federation of member states governed by a democratic assembly. In reality, the real power lies in the military dictatorship of Captain-Generals of House Marik, so long as he can keep the disparate sub-factions of the League in line._
 
-_Militarily, the League is less than inspiring in their Mech designs, with a roster of capable if mundane Mechs. Their strength however comes in two weapons technologies that they field quite often: LRMs and Gauss rifles. With their plethora of exclusive LRM munition types and the League-developed Light Gauss Rifle, the League favours long-range fire support and combined-arms forces._
+_Militarily, the League is less than inspiring in their Mech designs, with a roster of capable if mundane Mechs. Their strength however comes in three weapons technologies that they field more than any other faction: LRMs, Gauss Rifles, and Anti-Missile Systems. With their plethora of exclusive LRM munition types and the League-developed Light Gauss Rifle, and the protection of AMS to counter enemy missiles, the League favours long-range damage dealing._
 
 ### Focus:
-- LRMs and their special ammunition types;
-- Light Gauss Rifles (and Gauss rifles in general)
-- Roster that tends to lean heavily on LRMs, Light Gauss rifles and long-range fire support
+- LRM and Light Gauss Rifle focus
+- Anti-Missile Systems countering enemy missile fire
+- Roster that focuses heavily on engaging enemies at long range with Missile Boats and Snipers, but is otherwise fairly lackluster
 
 ### Tactics:
 League tactics should revolve around using force multipliers to boost their venerable LRMs into becoming catastrophic damage-dealing weapons; LRMs with Smart warheads working with TAG-laser applicators can melt even the toughest Mechs, while liberal use of Light Gauss Rifles to outrange opponents and avoid close-range fights is also key to their success. A plethora of other special LRM munitions, like anti-ECM ARAD warheads or sensor-scrambling Mag-Pulse warheads, allow League forces to confuse and blind enemies. 
@@ -70,8 +74,8 @@ _Their forces are a strange mix of combined arms-focused tactics, favouring heav
 
 ### Focus:
 - Autocannons, Arrow Missiles and Thunder Warheads, oh my!
-- Stealth Armour and use of ECM, along with some faster skirmishers
-- Eclectic Roster featuring a mix of heavy-hitting autocannons and stealthy designs, with a combined arms focus
+- Plentiful ECM and secretive Stealth Armour, they excel at sneaky tactics
+- Eclectic Roster featuring a broad selection of tactical options focused on stealth, positioning and area denial
 
 ### Tactics:
 Like the Free Worlds League, the Confederation is strongest when combining their strongest assets. Screening with Stealth-armoured Mechs while utilizing area denying Thunder missiles and Mech-slowing Narc Bola Pods, coupled with their speed and maneuverability, allow the Confederation to dictate the flow of a battle and apply the principles of Sun Tzu's quote: "He will win who knows when to fight and when not to fight."

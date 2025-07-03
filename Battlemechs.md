@@ -32,8 +32,8 @@ Mechs primarily armed for long-range combat only, lacking defensive close-range 
 
 Sub-Categories:
 * Missile Boats as the name suggests use missiles as their primary method of dealing damage, usually with LRMs. When paired with force multipliers like Artemis or TAG lasers, they can dish out enormous damage, but generally Missile Boats are vulnerable to fast heavy-hitting units like Skirmishers and Strikers.
-* Snipers are armed with direct-fire weapons (PPCs, Lasers, Gauss Rifles). Unlike Missile Boats, this means they have to get within visual range of the enemy, putting them at a slight disadvantage, and do not have as many force multipliers to boost their performance. 
-* Scout-Snipers, borrowing the name from an ancient Terran title of nobility, are somewhat of a cross between Skirmishers and Snipers in that they are generally light, fast Mechs with long-range weapons. They provide supportive long-range fire against enemies while using their mobility to escape return fire, but are even more susceptible to interception by Skirmishers and Strikers.
+* Artillery Missile Boats are essentially similar to Missile Boats, but are armed with the powerful Arrow IV artillery missile rather than LRMs.
+* Snipers are armed with direct-fire weapons (PPCs, Lasers, Gauss Rifles). Unlike Missile Boats, this means they have to get within visual range of the enemy, putting them at a slight disadvantage, and do not have as many force multipliers to boost their performance.
 
 ### __Balanced Mechs__
 

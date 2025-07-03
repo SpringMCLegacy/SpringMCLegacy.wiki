@@ -14,7 +14,7 @@ Mechs are organized, at least in our game, into 4 broad role categories in the D
 Scouts are a broad category of generally lighter, faster Mechs with limited armament, designed primarily to avoid direct combat with the enemy. Scouts are seen most frequently at the start of battles, racing to secure nav-beacons and having brief running fights with the enemy's scouts. 
 
 Sub-Categories:
-* Skirmishers are more heavily armed and protected scouts, enough to skirmish larger enemy forces while using their mobility to flee from harm. Also often employed as scout-hunters and to harass Missile Boats and Snipers.
+* Skirmishers are more heavily armed and protected scouts, enough to skirmish larger enemy forces while using their mobility to flee from harm. Also often employed as scout-hunters, while some rely on long-range weapons and perform as light Snipers.
 * EWAR Support are Mechs with advanced electronic warfare equipment - usually a combination of Active Probes, ECM and TAG Lasers. 
 
 ### Close-Range Mechs
@@ -33,8 +33,11 @@ Mechs primarily armed for long-range combat only, lacking defensive close-range 
 Sub-Categories:
 * Missile Boats as the name suggests use missiles as their primary method of dealing damage, usually with LRMs. When paired with force multipliers like Artemis or TAG lasers, they can dish out enormous damage, but generally Missile Boats are vulnerable to fast heavy-hitting units like Skirmishers and Strikers.
 * Snipers are armed with direct-fire weapons (PPCs, Lasers, Gauss Rifles). Unlike Missile Boats, this means they have to get within visual range of the enemy, putting them at a slight disadvantage, and do not have as many force multipliers to boost their performance. 
-* Borrowing from an ancient Terran title, Scout-Snipers are somewhat of a cross between Skirmishers and Snipers in that they are generally light, fast Mechs with long-range weapons. They provide supportive long-range fire against enemies while using their mobility to escape return fire, but are even more susceptible to interception by Skirmishers and Strikers.
+* Scout-Snipers, borrowing the name from an ancient Terran title of nobility, are somewhat of a cross between Skirmishers and Snipers in that they are generally light, fast Mechs with long-range weapons. They provide supportive long-range fire against enemies while using their mobility to escape return fire, but are even more susceptible to interception by Skirmishers and Strikers.
 
+### Balanced Mechs
+
+Referred to by many names: _Vanguard_ Mech, Mech-of-the-Line (or just Line Mech or Frontline Mech), Main Battle Mech, Generalist, Multirole -- these Mechs are generally well-protected, slow, and heavily armed with an array of weapons making them suitable for combat at any range and without requiring support from other roles. Best while operating in groups, a Lance of Vanguard Mechs advancing across the battlefield, crushing all before them under a horrendous volume of fire while tanking everything the enemy can throw at them, is a nigh unstoppable force.
 
 ## Unit Statistics
 

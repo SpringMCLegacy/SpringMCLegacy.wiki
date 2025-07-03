@@ -9,11 +9,31 @@ Mechs are organized, at least in our game, into 4 broad role categories in the D
 
 ***
 
-## Scout Mechs
+### Scout Mechs
 
-### Sub-Categories:
-* Skirmishers
-* EWAR Support
+Scouts are a broad category of generally lighter, faster Mechs with limited armament, designed primarily to avoid direct combat with the enemy. Scouts are seen most frequently at the start of battles, racing to secure nav-beacons and having brief running fights with the enemy's scouts. 
+
+Sub-Categories:
+* Skirmishers are more heavily armed and protected scouts, enough to skirmish larger enemy forces while using their mobility to flee from harm. Also often employed as scout-hunters and to harass Missile Boats and Snipers.
+* EWAR Support are Mechs with advanced electronic warfare equipment - usually a combination of Active Probes, ECM and TAG Lasers. 
+
+### Close-Range Mechs
+
+Mechs armed primarily for close quarters combat, with armament focused on usually more powerful but shorter-ranged weapons.
+
+Sub-Categories:
+* Strikers are Mechs that combine heavy-hitting, usually short-ranged weapons with mobility; they could be described as more heavily armed skirmishers. Often employed to hunt down enemy Missile Boats and Snipers, or as flankers, or as assassins to chase down damaged enemy Mechs to finish them off, but lacking the durability to stand up to much return fire.
+* Brawlers on the other hand sacrifice mobility for durability. Their role is to get up close and brawl with the enemy, defeating them through superior short-range firepower and heavy armour.
+* Ambush Brawlers or Ambushers are at the opposite end of the spectrum from Strikers. They focus almost solely on heavy firepower at the expense of everything else. This makes them tactically inflexible but very powerful defensive units suited for hiding in places where they can ambush and dispatch foes.
+
+### Long-Range Mechs
+
+Mechs primarily armed for long-range combat only, lacking defensive close-range weapons and usually not suited to direct engagement with the enemy. Their role is supportive and best used in conjunction with more durable Mechs who will take the brunt of the enemy's attention while they provide extra firepower from the rear.
+
+Sub-Categories:
+* Missile Boats as the name suggests use missiles as their primary method of dealing damage, usually with LRMs. When paired with force multipliers like Artemis or TAG lasers, they can dish out enormous damage, but generally Missile Boats are vulnerable to fast heavy-hitting units like Skirmishers and Strikers.
+* Snipers are armed with direct-fire weapons (PPCs, Lasers, Gauss Rifles). Unlike Missile Boats, this means they have to get within visual range of the enemy, putting them at a slight disadvantage, and do not have as many force multipliers to boost their performance. 
+* Borrowing from an ancient Terran title, Scout-Snipers are somewhat of a cross between Skirmishers and Snipers in that they are generally light, fast Mechs with long-range weapons. They provide supportive long-range fire against enemies while using their mobility to escape return fire, but are even more susceptible to interception by Skirmishers and Strikers.
 
 
 ## Unit Statistics

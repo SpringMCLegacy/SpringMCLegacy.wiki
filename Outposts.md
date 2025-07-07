@@ -12,7 +12,7 @@ Outposts serve as supportive structures, each having their own specific use and 
 > A lightweight gantry with robotic armatures to allow the repair and re-arming of your Mechs. Upgrading to an Advanced Mechbay allows the installation of Mech Upgrades and swapping Omnimech configs.
 
 ### Garrison
-> A heavily-armoured but unarmed bunker used to secure beacons, which must be destroyed by the enemy before the beacon can be taken from you. Can be upgraded by deploying area-denial mines around the beacon.
+> A heavily-armoured but unarmed bunker used to secure beacons, which must be destroyed by the enemy before the beacon can be taken from you. Can be upgraded with a squad of defensive Battle Armour troops and a Laser Anti-Missile System.
 
 ### Automated Turret Control 
 > A short-range control station that can be used to control unmanned defensive turrets. The turrets themselves can be selected from the Turret Control building and will deploy from orbit. Can be upgraded to expand the number of turrets it can control. A [list of turrets can be found here](https://github.com/SpringMCLegacy/SpringMCLegacy/wiki/Turrets).
@@ -30,7 +30,7 @@ Outposts serve as supportive structures, each having their own specific use and 
 > An outpost dedicated to surveillance, it starts with a simple Beagle Active Probe, which can be upgraded to a Bloodhound Active Probe as well as a map-wide Seismic Detector.
 
 ### EWAR Facility
-> A simple facility housing a Guardian ECM to shroud the area around a Beacon with radar-jamming cover. Can be upgraded with an Angel ECM Suite.
+> A simple facility housing a Guardian ECM to shroud the area around a Beacon with radar-jamming cover. Can be upgraded with an Angel ECM Suite and increased range.
 
 ### C3 Network Hub
 > An outpost that increases the number of Mechs able to be controlled by you, the Commander. By default the limit is 4; building this outpost will increase it to 8, which can then be upgraded to 12.

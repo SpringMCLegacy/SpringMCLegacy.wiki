@@ -95,6 +95,12 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 ### **Angel ECM**
 > MECHS WITH GUARDIAN ECM ONLY. Protected against Bloodhound, including when used in conjunction with Stealth Armour, and will no longer "ping" when in proximity to enemy ECM. _[Not implemented]_
 
+### **C3 Unit**
+> Mech can triangulate targeting telemetry with other nearby C3 units, improving accuracy slightly (5%) for every nearby C3 unit. _[Not implemented]_
+
+### **C3i Unit** <img width="143" height="15" alt="image" src="https://github.com/user-attachments/assets/4eda5575-23f4-478f-a0a4-069aa94a6a87" />
+> MECHS WITH C3 UNIT ONLY. Increases range of C3 effect and accuracy buff (7.5%) per unit. _[Not implemented]_
+
 ### **Disruption Field Booster**
 > MECHS WITH ECM ONLY. 20% increase to disruption field range.
 

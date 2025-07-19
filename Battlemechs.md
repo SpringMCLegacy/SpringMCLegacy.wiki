@@ -104,12 +104,12 @@ Beyond their basic shape, Mechs can also have special equipment incorporated int
 * Coolant Flush is a piece of equipment that allows a Mech to flush out its superheated liquid cooling to instantly lower its heat, but can only be done a couple of times in emergency situations.
 * Beagle Active Probe (BAP!) is an advanced radar system that can detect ECM (but not the units being hidden inside it) and stealthy Mechs. 
 
-### Upgrades
+### Modifications
 
-Mechs can have Upgrades permanently install in order to increase their performance. There are a wide variety of Upgrades, allowing you a bit of customization to focus your Mech for a specific role beyond their default capabilities. Upgrades can improve some physical aspect of your Mech, such as increasing its jump range or running speed. Or they can improve an attribute of equipment, like increasing sensor range. Or they can add a whole new ability, like Coolant Flush. 
+Mechs can have Mods installed in order to increase their performance. There are a wide variety of Mods, allowing you a bit of customization to focus your Mech for a specific role beyond their default capabilities. Mods can improve some physical aspect of your Mech, such as increasing its jump range or running speed. Or they can improve an attribute of equipment, like increasing sensor range. Or they can add a whole new ability, like Coolant Flush. 
 
-Mechs will need to be in a Mechbay or your DropShip to install Upgrades. Upgrades will require Salvage currency, not C-Bills, to install.
+Mechs will need to be in a Mechbay to install Mods, and they will require Salvage currency, not C-Bills, to install.
 
 ### Omnitech Customization
 
-Certain Mechs, known as Omnimechs, are even more advanced than regular Mechs in that they were designed to be able to quickly refit - swap out weapons and equipment - to adapt to different circumstances. Unlike normal Mechs, which can install permanent upgrades but not actually change their loadouts, Omnimechs can use Salvage to swap to different configurations of the same model. So, for example, a Mad Cat Prime could swap to a Mad Cat A, without needing to sell the whole Mech and buy a new one. Like Upgrades, swapping Omni configurations requires loading the Mech into a Mechbay or your Dropship.
+Certain Mechs, known as Omnimechs, are even more advanced than regular Mechs in that they were designed to be able to quickly refit - swap out weapons and equipment - to adapt to different circumstances. Unlike normal Mechs, which can install Mods but not actually change their loadouts, Omnimechs can use Salvage to swap to different configurations of the same model. So, for example, a Mad Cat Prime could swap to a Mad Cat A, without needing to sell the whole Mech and buy a new one. Like Mods, swapping Omni configurations requires loading the Mech into a Mechbay.

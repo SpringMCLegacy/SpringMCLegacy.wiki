@@ -12,32 +12,4 @@ This work is heavily, heavily in progress, and is knee-deep in the SpringRTS dev
 
 This is a small hobby project by Flozi and Zverofaust to create an enjoyable RTS on the SpringRTS engine set in and inspired by the Battletech/Mechcommander/Mechwarrior franchise. We do not own anything here, not even our own thoughts, and we make no money from this. we are doing this as a hobby because we are anti-social nerds.
 
-Here is some information you may find useful:
-
-## Directory
-
-Mechanics/Systems:
-
-* [[Getting Started]] (Start here!)
-
-* [[Factions]]
-
-* [[Dropships|Dropships]]
-
-* [[Outposts]]
-
-* [[Battlemechs]]
-
-* [[Vehicles]]
-
-* [[Weapons]]
-
-* [[Special Equipment]]
-
-* [[Upgrades and Omnimechs]]
-
-* [[Pilot Perks]]
-
-* [[Economy]]
-
-* [[List of Mechs]]
+On the right you'll find a menu of different sections of information.

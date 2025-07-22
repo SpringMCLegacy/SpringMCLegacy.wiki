@@ -37,12 +37,6 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 ### **Jumpjets**
 > Allows a Mech to "jump" from one place to a next over intervening terrain.
 
-### **Narc Launcher**
-> Technically a weapon, it fires a homing beacon that attaches to targets and broadcasts it as if it were spotted. When attached, target behaves as if it were being marked by a TAG laser (see below).
-
-### **TAG Laser**
-> Also technically a weapon, fires a powerful laser designator that allows lock-on missiles to accurately home in on anything it hits, ignoring ECM and other disruptions. Will also allow Arrow missiles to lock-on and track a target.
-
 ### **Light and Extra-Light (XL) Engines**
 > Lighter weight engines that allow Mechs to save weight while maintaining the same speed profile, or (more commonly) trade-in for a more powerful engine of the same weight.
 

@@ -28,6 +28,9 @@ Energy Weapons are weapons that utilize a Mech's internal power systems - fusion
 ### Beam Lasers
 > Beam Lasers fire a steady beam of laser energy at targets to deal damage, which is applied for the duration of the beam. There are Light, Medium and Large Beam Laser types, with each gradually increasing in range and damage (as well as heat generated). Furthermore, there are also 'Extended Range' versions of each size of laser. These have more range and generate more heat, but deal the same amount of damage.
 
+### TAG Lasers
+> Technically a type of laser, TAG, or Target Acquisition Gear, fires a special targeting laser that doesn't deal damage, but serves as a tracking laser for LRMs and Arrow IV missiles equipped with Smart-Guided warheads.
+
 ### Heavy Lasers
 > Heavy Lasers are a Clan-developed variant of Beam Laser that pack more punch but generate more heat and suffer from accuracy delay issues. In-game these will utilize a beamTime-type weapon instead of burst-type. 
 
@@ -120,7 +123,7 @@ There are a dizzying amount of missile launcher types in the game. They both req
 > The Arrow IV is a huge artillery missile. In it's base form it launches unguided rockets with high area damage, good for attacking stationary targets. They can be further upgraded with modifications, such as a Homing warhead that allows it to be guided to targets by a TAG designator; Cluster warheads that burst in mid-air and shower the target area with submunitions; or Thunder warheads that also burst in mid-air but shower the target with mines.
 
 ### Narc Launcher
-> Though not technically a damage-dealing weapon in its base form, Narc Launchers fire a missile that plants a homing beacon on struck targets. It does, however, have a number of modifications to adapt to different situations, such as a high-explosive warhead, a White Phosphorous Warhead (WP) warhead that can rapidly overheat target Mechs, and others. See the [[Mech Mods page|Mech-Mods-and-Omnimechs#narc-launcher]] for more information.
+> Narc Launchers fire a single missile that plants a homing beacon on struck targets. While it deals no damage by default, it does have a number of modifications to adapt to different situations, such as a high-explosive warhead, a White Phosphorous Warhead (WP) warhead that can rapidly overheat target Mechs, and others. See the [[Mech Mods page|Mech-Mods-and-Omnimechs#narc-launcher]] for more information.
 
 ## Special Weapons
 

@@ -58,7 +58,7 @@ Ballistic Weapons take the form of more traditional cannons, though also include
 ### Autocannons
 > Autocannons fire shells with high-explosive armour-piercing (HEAP) warheads. They come in a variety of sizes as denoted by the number after _AC/_, with larger sizes having lower range. Because they fire a conventional explosive round, their damage output remains consistent at all ranges.
 
-> Many varieties of Autocannon exist:
+**Many varieties of Autocannon exist:**
 
 ### Ultra Autocannons
 > Ultra is a term used for Autocannons with faster-firing mechanisms; these generally fire at twice the rate, but as they generate the same amount of heat per shot, also generate twice the heat (and use up twice the ammunition).

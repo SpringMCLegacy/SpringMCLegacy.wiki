@@ -142,4 +142,6 @@ These Special Weapons generally aren't carried by any Mechs but may be seen on v
 > Launched only from the Tactical Cruise Missile Launcher outpost, these stockpiled tactical missiles can cause devastating damage anywhere on the map in very short order. Their sheer size makes them resistant against standard Anti-Missile Systems; only the advanced LAMS can hope to bring them down.
 
 
+## Alternate Ammunition
+
 

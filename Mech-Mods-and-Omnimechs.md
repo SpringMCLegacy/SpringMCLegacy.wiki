@@ -22,22 +22,22 @@ In the cases of both Mods and Omnimech configuration swaps, Salvage is the curre
 
 _These pieces of equipment are too integral to the design of a Battlemech to be added or removed in a Mechbay; they require extensive factory refits and shuffling of internal equipment. Integral Equipment, as explained above, will use up one of the 6 Mod slots that Mechs can use._
 
-### **Beagle Active Probe**
-> An advanced sensor suite that will show enemy units in radar range as translucent models rather than blips. 
+### **Active Probe**
+> An advanced sensor suite that will show enemy units in radar range as translucent models rather than blips. The most common type is called the _Beagle_.
 
 ### Endo-Steel Structure
 > An advanced lightweight material used in the construction of Mech frames, leaving more weight for carrying weapons and equipment but slowing repair speeds. _[Not implemented]_
 
-### **Guardian ECM**
-> Electronic Counter-Measure that projects a sensor-disruption field, hiding anything inside from enemy sensors, including Beagle Active Probes.
+### **ECM**
+> Electronic Counter-Measure that projects a sensor-disruption field, hiding anything inside from enemy sensors. The most common type of called _Guardian_.
 
 ### **Jumpjets**
 > Allows a Mech to "jump" from one place to a next over intervening terrain.
 
-### **Light and Extra-Light (XL) Engines**
+### **Light and eXtra-Light (XL) Engines**
 > Lighter weight engines that allow Mechs to save weight while maintaining the same speed profile, or (more commonly) trade-in for a more powerful engine of the same weight.
 
-# Equipment available as Mods.
+# Customizable Mods
 
 ![Tactical Mods](https://i.imgur.com/07H2t8B.png)
 

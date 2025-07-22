@@ -39,8 +39,6 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 
 # Customizable Mods
 
-![Tactical Mods](https://i.imgur.com/07H2t8B.png)
-
 ## Chassis Mods
 
 ### **Actuator Enhancement System (AES)**
@@ -61,7 +59,9 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 ### **Coolant Pods**
 > Coolant Pods are a self-contained backup storage of extra exotic coolant that can be injected into the Mech to offer an immediate emergency cooldown. Gives Mechs the "Coolant Flush" ability that instantly decreases heat levels, with a 5-second cooldown.
 
-## Engine
+*** 
+
+## Engine Mods
 
 ### **Directional Thrusters**
 > MECHS WITH JUMP-JETS ONLY. Allows Mechs to adjust their heading mid-air after a jump, removing the need to turn and face its jump location. Incompatible with Improved Jump Jets.
@@ -78,7 +78,9 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 ### **Triple-Strength Myomer (TSM)**
 > Allows Mech to move slightly faster when heat levels are above 50%, and increases melee damage by 50% (if ever implemented). Incompatible with MASC.  _[Not implemented]_
 
-## Electronics
+*** 
+
+## System Mods
 
 ### **Bloodhound Active Probe**
 > MECHS WITH BEAGLE ACTIVE PROBE ONLY. Sensor upgrade that can penetrate Guardian ECM and detect units with Stealth armour. _[Not implemented]_
@@ -103,38 +105,10 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 
 ***
 
-![Defensive Mods](https://i.imgur.com/hyTUTss.png)
-
-## Armour
-_Only one armour type can be taken at a time._
-
-### **Ferro-Fibrous Armour**
-> A general 12% increase in damage resistance against all forms of damage.
-
-### **Hardened Armour**
-> 25% increased defense against all damage and nullifies the double-damage done by Autocannon Armour Piercing ammo and SRM Tandem-Charge warheads, but speed, acceleration and leg turn rate reduced by 20%. 
-
-### **Heat-Dissipating Armour**
-> Makes the unit immune to heat damage from weapons like Flamers and PPCs.
-
-### **Reactive Armour**
-> 25% increased defense against all missiles. 
-
-### **Reflec Armour**
-> 25% increased defense against damage from energy weapons - Lasers, PPCs and Plasma weapons.
-
-### **Stealth Armour** ![](https://i.imgur.com/hZokMeD.png)
-> Requires an ECM suite (Guardian or Angel) to function. When Stealth Armor is activated, the Mech is invisible to enemy sensors, including Beagle Active Probes (but not Bloodhounds), can not be targeted by lock-on weapons, and any unit that shoots at it will suffer 25% accuracy reduction. However, the Mech will generate a moderate amount of heat, and will have its own sensors disabled (and thus be unable to use lock-on weapons itself). Deactivating the armour will return the Mech to "normal".
-
-***
-
-![Offensive Mods](https://i.imgur.com/8oCZ0GQ.png)
-
-## Weapons/Targeting
-_Many of these systems are incompatible with other, similar systems; Artemis IV, which makes missiles more accurate, is incompatible with ER LRMs, which have longer range. When a new upgrade is installed, any incompatible upgrades will be automatically removed._
+## Weapon Mods
 
 ### **CASE**
-> AKA Cellular Ammunition Storage Equipment. Prevents extra damage to Mech from losing a weapon arm. Mech will take no damage when it loses an arm with a weapon.  _[Not implemented]_
+> AKA Cellular Ammunition Storage Equipment. Prevents extra damage to Mech from losing a weapon arm. Mech will take no damage when it loses an arm with a weapon.
 
 ### **Apollo Fire Control System** ![](https://i.imgur.com/9V2viw3.png)
 > MRMs only. Increases accuracy in a similar manner to Artemis and Targeting Computers.
@@ -159,6 +133,29 @@ _Many of these systems are incompatible with other, similar systems; Artemis IV,
 
 ### **Targeting Computer**
 > Increases the accuracy of all ballistic and energy direct-fire weapons by 25%.
+
+***
+
+## Armour Mods
+_Only one armour type can be taken at a time._
+
+### **Ferro-Fibrous Armour**
+> A general 12% increase in damage resistance against all forms of damage.
+
+### **Hardened Armour**
+> 25% increased defense against all damage and nullifies the double-damage done by Autocannon Armour Piercing ammo and SRM Tandem-Charge warheads, but speed, acceleration and leg turn rate reduced by 20%. 
+
+### **Heat-Dissipating Armour**
+> Makes the unit immune to heat damage from weapons like Flamers and PPCs.
+
+### **Reactive Armour**
+> 25% increased defense against all missiles. 
+
+### **Reflec Armour**
+> 25% increased defense against damage from energy weapons - Lasers, PPCs and Plasma weapons.
+
+### **Stealth Armour** ![](https://i.imgur.com/hZokMeD.png)
+> Requires an ECM suite (Guardian or Angel) to function. When Stealth Armor is activated, the Mech is invisible to enemy sensors, including Beagle Active Probes (but not Bloodhounds), can not be targeted by lock-on weapons, and any unit that shoots at it will suffer 25% accuracy reduction. However, the Mech will generate a moderate amount of heat, and will have its own sensors disabled (and thus be unable to use lock-on weapons itself). Deactivating the armour will return the Mech to "normal".
 
 ***
 

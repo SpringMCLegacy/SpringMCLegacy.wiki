@@ -1,8 +1,8 @@
 "Mods" is a catchall term for any special modules, changes or pieces of equipment that can be bought and installed onto your Mechs to greatly boost performance, add new abilities or change some aspect of a Mech. They are installed via an Upgraded Mechbay; loading a Mech into a Bay will show a menu of available mods that can be added to the Mech.
 
-These mods differ from the hardwired, factory-built equipment Mechs come with, like Active Probes or ECM.
+Many Mechs come with pre-installed Mods. With the exception of Integrated Equipment (see below), these Mods can be removed and replaced at will. Stripping pre-built Mods off a Mech can be a way to recycle Salvage.
 
-Not all mods are available to all Mechs. Mods that upgrade a piece of equipment a Mech doesn't have won't be available. Furthermore, some mods are unique to a specific faction, particularly alternate ammunition types.
+**Every Mech can be equipped with a maximum of 6 Mods.** Integrated Equipment also take up a Mod slot and, since they can't be removed, effectively lower the maximum mods a Mech can equip (for example, a Mech with Jump jets will only be able to equip 5 Mods).
 
 ## Omnimechs and 'Omnitech'
 
@@ -10,7 +10,7 @@ Omnimechs are a special type of Mech that are designed to be highly modular and 
 
 Each Omnimech has a number of "configurations" that players can swap between. The Avatar, for example, has its base "Prime" configuration, as well as "A", "B" and "C" configurations, all of which have very different weapon loadouts, capabilities, and battlefield roles. 
 
-The downside to this system is that Omnimechs can not make use of certain mods; they can not change their structural, chassis or engine components.
+The downside to this system is that **Omnimechs have access to a more limited selection of Mods**; they can not change their chassis, engine or armor equipment.
 
 Omni configurations can be changed in an upgraded Mechbay - Players will see a menu showing the different configurations that their Mech can reconfigure into. Swapping configurations costs Salvage.
 
@@ -20,10 +20,7 @@ In the cases of both Mods and Omnimech configuration swaps, Salvage is the curre
 
 # Integral Equipment
 
-_These pieces of equipment are too integral to the design of a Battlemech to be added in a Mechbay; they require extensive factory refits and shuffling of internal equipment, and thus are only available on Mech variants factory-built to include them - in other words, the only way Mechs can have these is if they come pre-built with them._
-
-### **Anti-Missile System**
-> Technically a weapon; a small CISW that fires streams of small projectiles at incoming missile threats.
+_These pieces of equipment are too integral to the design of a Battlemech to be added or removed in a Mechbay; they require extensive factory refits and shuffling of internal equipment. Integral Equipment, as explained above, will use up one of the 6 Mod slots that Mechs can use._
 
 ### **Beagle Active Probe**
 > An advanced sensor suite that will show enemy units in radar range as translucent models rather than blips. 
@@ -44,7 +41,7 @@ _These pieces of equipment are too integral to the design of a Battlemech to be 
 
 ![Tactical Mods](https://i.imgur.com/07H2t8B.png)
 
-## Chassis
+## Chassis Mods
 
 ### **Actuator Enhancement System (AES)**
 > Increases rotational speed of torso and arms.

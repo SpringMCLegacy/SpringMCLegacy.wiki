@@ -1,4 +1,4 @@
-Mods are special modules, enhancements or pieces of equipment that can be bought and installed onto your Mechs to greatly boost performance or add new abilities. They are installed via an Upgraded Field Mechbay; loading a Mech into a Bay will show a menu of available mods that can be added to the Mech.
+"Mods" is a catchall term for any special modules, changes or pieces of equipment that can be bought and installed onto your Mechs to greatly boost performance, add new abilities or change some aspect of a Mech. They are installed via an Upgraded Mechbay; loading a Mech into a Bay will show a menu of available mods that can be added to the Mech.
 
 These mods differ from the hardwired, factory-built equipment Mechs come with, like Active Probes or ECM.
 
@@ -10,9 +10,9 @@ Omnimechs are a special type of Mech that are designed to be highly modular and 
 
 Each Omnimech has a number of "configurations" that players can swap between. The Avatar, for example, has its base "Prime" configuration, as well as "A", "B" and "C" configurations, all of which have very different weapon loadouts, capabilities, and battlefield roles. 
 
-The downside to this system is that Omnimechs can not make use of certain mods; they can not change their structural/chassis or engine components.
+The downside to this system is that Omnimechs can not make use of certain mods; they can not change their structural, chassis or engine components.
 
-Omni configurations can be changed in an upgraded Field Mechbay - Players will see a menu showing the different configurations that their Mech can reconfigure into. Swapping configurations costs Salvage.
+Omni configurations can be changed in an upgraded Mechbay - Players will see a menu showing the different configurations that their Mech can reconfigure into. Swapping configurations costs Salvage.
 
 ## Salvage
 
@@ -20,7 +20,7 @@ In the cases of both Mods and Omnimech configuration swaps, Salvage is the curre
 
 # Integral Equipment
 
-_These pieces of equipment are too integral to the design of a Battlemech to be added in a field Mechbay; they require extensive factory refits and shuffling of internal equipment, and thus are only available on Mech variants factory-built to include them - in other words, the only way Mechs can have these is if they come pre-built with them._
+_These pieces of equipment are too integral to the design of a Battlemech to be added in a Mechbay; they require extensive factory refits and shuffling of internal equipment, and thus are only available on Mech variants factory-built to include them - in other words, the only way Mechs can have these is if they come pre-built with them._
 
 ### **Anti-Missile System**
 > Technically a weapon; a small CISW that fires streams of small projectiles at incoming missile threats.

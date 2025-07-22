@@ -48,6 +48,9 @@ Energy Weapons are weapons that utilize a Mech's internal power systems - fusion
 ### Plasma Rifle
 > Plasma Rifles fire a spinning toroid of superheated plasma as a projectile. With dealing roughly the equivalent damage output as an AC/10 and at similar ranges, it also imparts a huge amount of thermal heat to targets. 
 
+### Laser Anti-Missile System (LAMS)
+> Like the regular Anti-Missile System, the LAMS instead uses a very rapid firing pulse laser to intercept incoming guided missiles.
+
 ## Ballistic Weapons
 
 Ballistic Weapons take the form of more traditional cannons, though also includes more exotic designs like Gauss Rifles. These weapons require ammunition to fire in the form of shells, slugs, cartridges and so on. This is a tradeoff, as ballistic weapons generate far less heat than energy weapons, meaning they can apply sustained damage output - until they run out of ammo.
@@ -86,6 +89,10 @@ Ballistic Weapons take the form of more traditional cannons, though also include
 
 ### Machineguns
 > Heavy MGs fill a niche role in MCL. They are very good at dealing damage to vehicles, infantry and other soft targets, but are pretty bad at everything else. However, they basically have an infinite amount of ammunition.
+
+### Anti-Missile System (AMS)
+> Technically a weapon, the AMS is a small CISW-equivalent that fires streams of tiny slug projectiles at incoming guided missiles. While not 100% effective, they do reduce the amount of damage from a salvo of missiles.
+
 
 ## Missile Weapons
 

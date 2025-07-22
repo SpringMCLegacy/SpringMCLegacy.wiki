@@ -45,6 +45,9 @@ Energy Weapons are weapons that utilize a Mech's internal power systems - fusion
 ### Flamers
 > The Flamers equipped by Battlemechs are not the simple fuel-fed flamethrowers used in conventional modern armies. Mech _Flamers_ are actually weapons that directly tap into a Mech's reactor to discharge an intensely hot jet of superheated plasma directly from its core. It is very short ranged, does only moderate damage, but can heat up enemy Mechs and force them into shutdowns or meltdowns very quickly.
 
+### Plasma Rifle
+> Plasma Rifles fire a spinning toroid of superheated plasma as a projectile. With dealing roughly the equivalent damage output as an AC/10 and at similar ranges, it also imparts a huge amount of thermal heat to targets. 
+
 ## Ballistic Weapons
 
 Ballistic Weapons take the form of more traditional cannons, though also includes more exotic designs like Gauss Rifles. These weapons require ammunition to fire in the form of shells, slugs, cartridges and so on. This is a tradeoff, as ballistic weapons generate far less heat than energy weapons, meaning they can apply sustained damage output - until they run out of ammo.

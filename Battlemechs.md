@@ -91,25 +91,7 @@ Mechs generate a lot of heat with everything they do - moving, firing weapons, j
 
 Your Mechs' heat levels can be seen in their Unit Card. Every time a Mech does anything, it generates heat. Weapons fire generates the most, but actions like jumping, sprinting and moving also generate some. At the same time, your Mech is constantly dissipating heat at a sustained rate, but often Mechs will generate heat faster than they can dissipate it. Trying to operate effectively while keeping heat to a minimum is called "Heat Management". When a Mech starts to get too hot and approaches its "Heat Threshold", ie the maximum amount of heat it can generate before bad things start to happen, it will begin automatically slowing down its fire rate to compensate. If it reaches its maximum threshold it will enter into emergency shutdown to prevent its internals from melting. This leaves it immobile and vulnerable for a short period of time. 
 
-### Special Equipment
+### Customization: Modifications & Omnimechs
 
-Beyond their basic shape, Mechs can also have special equipment incorporated into their design. This equipment will either unlock a special active ability that players can control or trigger, or a passive ability that is always in effect. This equipment includes:
+Mechs can have Modifications (Mods) installed in order to increase (or modify) their performance, while Omnimechs allow quick swapping to entirely different loadouts on the fly. For a full rundown on Mods and Omnimechs, check out the [Mods & Omnimechs](https://github.com/SpringMCLegacy/SpringMCLegacy/wiki/Mech-Mods-and-Omnimechs) on the Wiki.
 
-* Jump Jets allow Mechs to make big jumps to cross gaps, easily pass over terrain or make a quick getaway. Some Mechs can jump further than others.
-* MASC (Myomer Accelerator Signal Circuitry) allows a Mech to 'Sprint' short distances, but will damage their legs if done too much.
-* AMS or Anti-Missile Systems can intercept incoming enemy missiles (like a real-life CISW like the Phalanx).
-* ECM or Electronic CounterMeasures emit a sensor-disrupting field that hides everything inside from enemy radar and prevents them from being locked by homing missiles.
-* Narc Launchers fire a small homing beacon that will broadcast their target for a certain period of time before expiring, but is cancelled out by ECM.
-* TAG Lasers are a special weapon that does no damage, but targets hit by it can be homed in on by missiles even if its inside an ECM field. 
-* Coolant Flush is a piece of equipment that allows a Mech to flush out its superheated liquid cooling to instantly lower its heat, but can only be done a couple of times in emergency situations.
-* Beagle Active Probe (BAP!) is an advanced radar system that can detect ECM (but not the units being hidden inside it) and stealthy Mechs. 
-
-### Modifications
-
-Mechs can have Mods installed in order to increase their performance. There are a wide variety of Mods, allowing you a bit of customization to focus your Mech for a specific role beyond their default capabilities. Mods can improve some physical aspect of your Mech, such as increasing its jump range or running speed. Or they can improve an attribute of equipment, like increasing sensor range. Or they can add a whole new ability, like Coolant Flush. 
-
-Mechs will need to be in a Mechbay to install Mods, and they will require Salvage currency, not C-Bills, to install.
-
-### Omnitech Customization
-
-Certain Mechs, known as Omnimechs, are even more advanced than regular Mechs in that they were designed to be able to quickly refit - swap out weapons and equipment - to adapt to different circumstances. Unlike normal Mechs, which can install Mods but not actually change their loadouts, Omnimechs can use Salvage to swap to different configurations of the same model. So, for example, a Mad Cat Prime could swap to a Mad Cat A, without needing to sell the whole Mech and buy a new one. Like Mods, swapping Omni configurations requires loading the Mech into a Mechbay.

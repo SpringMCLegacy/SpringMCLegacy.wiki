@@ -25,7 +25,7 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 > A light reconnaissance car armed with a single Medium Beam Laser.
 
 ### APC
-![Packrat](https://github.com/user-attachments/assets/d7e04f47-19d8-41ea-abae-2873568788cc)
+![Heavy APC](https://github.com/user-attachments/assets/d7e04f47-19d8-41ea-abae-2873568788cc)
 
 > Carries a squad of 5 Battle Armor troops that hop out to do most of the fighting when facing enemies.
 
@@ -116,9 +116,13 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 > An assault-class MBT armed with a Gauss Rifle, LBX-10, LRM-10, two Medium Pulse Lasers and two Streak SRM-2s and an anti-missile system -- dangerous at any range.
 
 ### Gurteltier Superheavy Battle Tank ![](https://i.imgur.com/9nKsieF.png)
+![Gurteltier](https://github.com/user-attachments/assets/055261fe-deb5-4cfe-ac99-7ef7317bafdf)
+
 > An assault-class MBT armed with a Gauss Rifle, PPC, and MML-7 launcher. 
 
 ### Narukami Superheavy Battle Tank ![](https://i.imgur.com/9V2viw3.png)
+![Narukami](https://github.com/user-attachments/assets/83751c11-3ef5-401e-bac2-aae85638695a)
+
 > Assault-class MBT armed with a Gauss Rifle, two PPCs and two anti-missile systems.
 
 ### Po II Superheavy Battle Tank ![](https://i.imgur.com/hZokMeD.png)

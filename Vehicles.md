@@ -83,6 +83,8 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 > A sister design of the Patton, but swaps out the AC/10 for a short-ranged but more powereful AC/20.
 
 ### Tokugawa Heavy Battle Tank ![](https://i.imgur.com/9V2viw3.png)
+![Tokugawa](https://github.com/user-attachments/assets/2d8eeb8a-39d2-4d29-aaea-f380e1331ae4)
+
 > MBT armed with an LBX-10 autocannon, SRM-6 and two Medium Pulse Lasers.
 
 ### Po Heavy Battle Tank ![](https://i.imgur.com/hZokMeD.png) ![](https://i.imgur.com/xOLw4LP.png)

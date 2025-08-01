@@ -24,8 +24,13 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 ### Skulker Recon Car
 > A light reconnaissance car armed with a single Medium Beam Laser.
 
+### APC
+![Packrat](https://github.com/user-attachments/assets/d7e04f47-19d8-41ea-abae-2873568788cc)
+
+> Carries a squad of 5 Battle Armor troops that hop out to do most of the fighting when facing enemies.
+
 ### Packrat Armored Car
-![Packrat](https://github.com/user-attachments/assets/fb3ccd65-9150-43f1-b183-d9d5db7d0aec)'
+![Packrat](https://github.com/user-attachments/assets/fb3ccd65-9150-43f1-b183-d9d5db7d0aec)
 > A light armored car armed with a turret-mounted SRM-6. 
 
 ### Galleon Light Tank ![](https://i.imgur.com/9V2viw3.png) ![](https://i.imgur.com/xOLw4LP.png)

@@ -86,6 +86,7 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 > MBT armed with an LBX-10 autocannon, SRM-6 and two Medium Pulse Lasers.
 
 ### Po Heavy Battle Tank ![](https://i.imgur.com/hZokMeD.png) ![](https://i.imgur.com/xOLw4LP.png)
+![Po](https://github.com/user-attachments/assets/3e4431d6-b12d-44a8-9b1e-f8add9fbbc85)
 > MBT armed with an AC/10 and a pair of machineguns.
 
 ### SRM Carrier

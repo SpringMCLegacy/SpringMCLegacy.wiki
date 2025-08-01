@@ -88,11 +88,16 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 ### Po Heavy Battle Tank ![](https://i.imgur.com/hZokMeD.png) ![](https://i.imgur.com/xOLw4LP.png)
 > MBT armed with an AC/10 and a pair of machineguns.
 
+### SRM Carrier
+![SRMCarrier](https://github.com/user-attachments/assets/7191c117-fbb4-4587-bdd0-92d19eb250af)
+> Armed with 10 SRM-6, this vehicle packs a punch at close range. Built on same chassis as LRM Carrier.
+
 ### Pilum Heavy LRM Tank ![](https://i.imgur.com/7FSB2G2.png)
 > Armed with two Artemis-boosted LRM-15s and a pair of Medium Pulse Lasers and Streak SRM-2s.
 
 ### LRM Carrier
-> Armed with three LRM-20s, very dangerous at long range but defenseless up close.
+![LRMCarrier](https://github.com/user-attachments/assets/fad4d0cd-1374-44c3-b6de-54cbc153a2d2)
+> Armed with three LRM-20s, very dangerous at long range but defenseless up close. Built on same chassis as SRM Carrier.
 
 ### Ballista Artillery Tank
 ![Ballista](https://github.com/user-attachments/assets/68511154-75c8-4dbf-b8a8-7f6831f5d215)

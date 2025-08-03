@@ -77,9 +77,13 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 > A heavy tank armed with an AC/10 an an SRM-4.
 
 ### Patton Heavy Battle Tank ![](https://i.imgur.com/9nKsieF.png)
+![Patton](https://github.com/user-attachments/assets/25af1ffd-9492-4a11-bd69-39d79a6078aa)
+
 > A heavy MBT armed with an AC/10 and LRM-5.
+![Rommel](https://github.com/user-attachments/assets/dd70d485-128a-42db-a016-cd3f1b9d2d2e)
 
 ### Rommel Heavy Battle Tank ![](https://i.imgur.com/9nKsieF.png)
+
 > A sister design of the Patton, but swaps out the AC/10 for a short-ranged but more powereful AC/20.
 
 ### Tokugawa Heavy Battle Tank ![](https://i.imgur.com/9V2viw3.png)

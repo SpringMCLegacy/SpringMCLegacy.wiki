@@ -22,11 +22,11 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 > Unarmed but capable of blistering speeds, this vehicle's sole purpose is scouting.
 
 ### Skulker Recon Car
+![Skulker](https://github.com/user-attachments/assets/e088c576-8b52-436a-93c4-47ce14a423a9)
 > A light reconnaissance car armed with a single Medium Beam Laser.
 
 ### APC
 ![Heavy APC](https://github.com/user-attachments/assets/d7e04f47-19d8-41ea-abae-2873568788cc)
-
 > Carries a squad of 5 Battle Armor troops that hop out to do most of the fighting when facing enemies.
 
 ### Packrat Armored Car

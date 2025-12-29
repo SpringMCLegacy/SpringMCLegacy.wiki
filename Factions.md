@@ -2,6 +2,18 @@ The universe of Battletech is full of interesting factions and characters, polit
 
 ![image](https://github.com/user-attachments/assets/1f75cc46-2d4e-42bd-9990-7e3dd7794b0e)
 
+# TL;DR
+
+It is the 31st century. Humanity has lived among the stars for over 800 years, and it has waged war among the starts for 799 of those years. A series of particularly violent centuries - the Age of War - culminated in the veritable union of all humanity under the benevolent patronage of the Terran Hegemony and it's Star League in 2596. The following Golden Age lasted another 150 years before a traitorous coup shattered the dream of unity. Defeated at great cost, this conflict caused irrevocable harm to the Hegemony and empowered the selfish nobles of the Great Houses, all of them eager to fill the vacuum as the central authority of the galaxy and extend their lordship across all humanity. 
+
+With no central political authority on Terra and unwilling to be pawns for the catastrophic wars to come, the bulk of the military forces of the Star League - what remained after years of brutal fighting - opted to leave. The Star League Defense Force embarked on their Great Exodus in 2874, and 150 years of unrestrained total war engulfed the galaxy in flames. Countless worlds and billions upon billions of lives were extinguished, torched by nuclear fire, biological nightmares and chemical warfare. Industrial economies collapsed and technological decline followed suit. 
+
+By the 31st century, the constant state of wars finally started to wain and some semblance of stability settled over the Inner Sphere. In 3050 however, a mysterious, technologically superior force launched an invasion of the Inner Sphere from the direction that the ancient Star League Defense Forces had embarked on their Exodus. Now called the Clans, the SLDF had evolved over the preceding centuries into a militaristic quasi-tribal society. Rather than stagnate and fracture as the Inner Sphere had done, they had advanced their technological and military capabilities under a unified military command. Despite these advances, the Clans were not without their weaknesses, as centuries of military traditions and doctrine had morphed into almost ritualistic dogma in Clan society. This allowed the Inner Sphere to negotiate that outcome of the invasion be decided by a series of competitive wargames on the world of Tukayyid in 3052. If the Clans were victorious, the Inner Sphere would voluntarily cede Terra to them, as well as administrative control over the communications and travel infrastructure of the galaxy. If the Inner Sphere was victorious, the Clans would agree to halt their invasion for 15 years.
+
+By a hair, Inner Sphere forces prevailed in the Battle of Tukayyid. The invasion was stopped, if only temporarily, though the Clans did not cede any of the territory they had conquered. The political makeup of the Inner Sphere - and the Clans - was forever changed.
+
+It is now the year 3067. Much has happened since the Battle of Tukayyid, which I will not explain here. If you wish to learn more, I suggest [checking out the History page on Sarna.net.](https://www.sarna.net/wiki/History)
+
 We couldn't possibly hope to represent each and every political entity in MCL. Instead, you'll find the 5 major Inner Sphere factions:
 * [Federated Suns](Factions#federated-suns)
 * [Lyran Alliance](Factions#lyran-alliance)

@@ -2,7 +2,9 @@
 
 ![Image by Shimmering-Sword @ DeviantArt](http://i.imgur.com/2VqTu99.jpg)
 
-I have no idea how to build Wikis, but hopefully this will be a useful place to find information about the MechCommander: Legacy project for Spring RTS. 
+Welcome, Mechcommander.
+
+In MechCommander Legacy, you play as a titular Mech Commander, commanding officer of an elite force of the galaxy's finest warriors - Mechwarriors. Galactic human civilization has endured centuries of conflict, bloodshed and catastrophe. Pledge for one of the Great Houses, defeat your enemies, and help humanity ascend. 
 
 **DEVELOPMENT/PLAYABILITY STATUS PREAMBLE**
 

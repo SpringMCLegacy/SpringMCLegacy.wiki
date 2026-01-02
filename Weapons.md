@@ -48,9 +48,6 @@ Energy Weapons are weapons that utilize a Mech's internal power systems - fusion
 ### Plasma Rifle
 > Plasma Rifles fire a spinning toroid of superheated plasma as a projectile. With dealing roughly the equivalent damage output as an AC/10 and at similar ranges, it also imparts a huge amount of thermal heat to targets. 
 
-### Laser Anti-Missile System (LAMS)
-> Like the regular Anti-Missile System, the LAMS instead uses a very rapid firing pulse laser to intercept incoming guided missiles.
-
 ## Ballistic Weapons
 
 Ballistic Weapons take the form of more traditional cannons, though also includes more exotic designs like Gauss Rifles. These weapons require ammunition to fire in the form of shells, slugs, cartridges and so on. This is a tradeoff, as ballistic weapons generate far less heat than energy weapons, meaning they can apply sustained damage output - until they run out of ammo.
@@ -89,10 +86,6 @@ Ballistic Weapons take the form of more traditional cannons, though also include
 
 ### Machineguns
 > Heavy MGs fill a niche role in MCL. They are very good at dealing damage to vehicles, infantry and other soft targets, but are pretty bad at everything else. However, they basically have an infinite amount of ammunition.
-
-### Anti-Missile System (AMS)
-> Technically a weapon, the AMS is a small CISW-equivalent that fires streams of tiny slug projectiles at incoming guided missiles. While not 100% effective, they do reduce the amount of damage from a salvo of missiles.
-
 
 ## Missile Weapons
 
@@ -137,7 +130,13 @@ There are a dizzying amount of missile launcher types in the game. They both req
 
 ## Special Weapons
 
-These Special Weapons generally aren't carried by any Mechs but may be seen on vehicles or, more often, as static weapons platforms. Also included here are defensive technologies that don't fit anywhere else.
+These weapons don't easily fit into other categories and are a class of their own.
+
+### Anti-Missile System (AMS)
+> Technically a weapon, the AMS is a small CISW-equivalent that fires streams of tiny projectiles at incoming guided missiles. While not 100% effective, they will significantly lower the number of missiles that make it to their target. There is also a Heavy Anti-Missile System (HAMS) that is much larger and mounted on a specialized turret.
+
+### Laser Anti-Missile System (LAMS)
+> The most advanced missile protection, this large array uses sophisticated tracking technology and a tight-beam, high-powered pulse laser to rapidly target and destroy incoming missiles. 
 
 ### Thumper Artillery Cannon
 > The Thumper is the smallest artillery piece. Like all artillery, while each individual shot is inaccurate, if able to keep up a constant bombardment it can cause devastating damage over time to a target location.

@@ -1,22 +1,15 @@
-Turrets are deployed via the [Automated Turret Control](https://github.com/SpringMCLegacy/SpringMCLegacy/wiki/Outposts#automated-turret-control) Outpost. There are three Tiers: Light, Medium and Heavy, with each Successor State having their own unique Heavy Turret.
+Turrets are deployed via the [Automated Turret Control](https://github.com/SpringMCLegacy/SpringMCLegacy/wiki/Outposts#automated-turret-control) Outpost. There are two tiers, Light and Heavy, with each Great House having a unique Heavy Turret exclusive to them.
 
 ### Light Turrets
-* Twin MPL
-* SRM-6
-* AC/10
-* LBL
-* PPC
-* LRM-10
-* AMS (Anti-Missile System)
 
-### Medium Turrets
-
-* Quad AC-2 (AA)
+* Quad AC-2 (Flak)
 * Twin AC/10
 * Twin PPC
 * AC/20
 * Quad LPL
-* Mortar
+* TAG Laser
+* HAMS (Heavy Anti-Missile System)
+* Mortar Launcher
 
 ### Heavy Turrets
 

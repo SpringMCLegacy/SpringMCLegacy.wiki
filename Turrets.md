@@ -4,13 +4,13 @@ Turrets are deployed via the [Automated Turret Control](https://github.com/Sprin
 
 * Quad AC-2 (Flak)
 * Twin AC/10
-* Twin PPC
 * AC/20
 * LRM-20
-* Quad LPL
 * TAG Laser
 * HAMS (Heavy Anti-Missile System)
 * Mortar Launcher
+* _Twin PPC (Possibly cut)_
+* _Quad LPL (Possibly cut)_
 
 ### Heavy Turrets
 

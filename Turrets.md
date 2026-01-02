@@ -6,6 +6,7 @@ Turrets are deployed via the [Automated Turret Control](https://github.com/Sprin
 * Twin AC/10
 * Twin PPC
 * AC/20
+* LRM-20
 * Quad LPL
 * TAG Laser
 * HAMS (Heavy Anti-Missile System)

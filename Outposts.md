@@ -11,6 +11,9 @@ Outposts serve as supportive structures, each having their own specific use and 
 ### Field Mechbay
 > A lightweight gantry with robotic armatures to allow the repair and re-arming of your Mechs. Upgrading to an Advanced Mechbay allows the installation of Mech Upgrades and swapping Omnimech configs.
 
+### Aerofighter Control Tower
+> The Aerofighter Control Tower is where Aerofighter assets can be requisitioned and then deployed on sorties to the battlefield. There are four role-types of Aerofighter: Interceptors, Dogfighters, Attackers and Tactical Heavies. More info can be found on the Aerofighters page.
+
 ### Garrison
 > A heavily-armoured but unarmed bunker used to secure beacons, which must be destroyed by the enemy before the beacon can be taken from you. Can be upgraded with a squad of defensive Battle Armour troops and a Laser Anti-Missile System.
 

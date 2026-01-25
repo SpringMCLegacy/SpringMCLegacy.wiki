@@ -5,9 +5,6 @@ Outposts serve as supportive structures, each having their own specific use and 
 ### Vehicle Landing Pad
 > A durable landing pad designed to handle the disembarkation of friendly militia forces - building one will send in allied AI-controlled vehicles to help you on the battlefield. The pad can be upgraded to allow for heavier vehicles. _Note: We may want to introduce some ability to purchase vehicles in groups, or this could be an upgrade._
 
-### Hover Landing Pad
-> As above, but for hovercraft.
-
 ### Field Mechbay
 > A lightweight gantry with robotic armatures to allow the repair and re-arming of your Mechs. Upgrading to an Advanced Mechbay allows the installation of Mech Upgrades and swapping Omnimech configs.
 

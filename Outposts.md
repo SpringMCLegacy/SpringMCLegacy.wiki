@@ -3,7 +3,11 @@ Outposts are pre-fabricated structures that can be deployed at captured Beacons.
 Outposts serve as supportive structures, each having their own specific use and role. Each can be upgraded, similar to Mechs, to expand their functionality.
 
 ### Vehicle Landing Pad
-> A durable landing pad designed to handle the disembarkation of friendly militia forces - building one will send in allied AI-controlled vehicles to help you on the battlefield. The pad can be upgraded to allow for heavier vehicles. _Note: We may want to introduce some ability to purchase vehicles in groups, or this could be an upgrade._
+> A durable landing pad designed to handle the disembarkation of friendly militia, planetary defense or solahma forces - building one will allow AI-controlled allied ground units to deploy to the battlefield. 
+> Upgrades:
+* Heavy Vehicles
+* House "Special" Vehicles
+
 
 ### Field Mechbay
 > A lightweight gantry with robotic armatures to allow the repair and re-arming of your Mechs. Upgrading to an Advanced Mechbay allows the installation of Mech Upgrades and swapping Omnimech configs.
@@ -20,11 +24,11 @@ Outposts serve as supportive structures, each having their own specific use and 
 ### Orbital Uplink
 > An outpost which handles communications with orbital assets. Can call for an orbital bombardment strike. Can be upgraded with calls for Aero sorties against point targets and the Avenger assault dropship for a devastating strafing run.
 
-### Sniper Artillery Platform
-> A heavy long-range artillery platform that can lob shells across vast swathes of the map. Big brother to the lighter "Thumper" artillery turret.
+### Long Tom Artillery Platform
+> A heavy long-range artillery platform that can lob shells across vast swathes of the map. Big brother to the lighter "Sniper" and "Thumper" artillery pieces. Can be upgraded with faster reloading servos, and copperhead (laser guided) or Davy Crockett-M (nuclear) rounds.
 
 ### Tactical Cruise Missile Launcher
-> This Outpost is wholly dedicated to the stockpiling and launch of Tactical Cruise Missiles, missiles so big they make Arrows look like spitballs.
+> This Outpost is wholly dedicated to the stockpiling and launch of Tactical Cruise Missiles, missiles so big they make Arrows look like spitballs. 
 
 ### Remote Sensor Tower
 > An outpost dedicated to surveillance, it starts with a simple Beagle Active Probe, which can be upgraded to a Bloodhound Active Probe as well as a map-wide Seismic Detector.

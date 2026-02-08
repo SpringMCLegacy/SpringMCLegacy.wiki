@@ -6,15 +6,15 @@ Outposts serve as supportive structures, each having their own specific use and 
 > A durable landing pad designed to handle the disembarkation of friendly militia, planetary defense or solahma forces - building one will allow AI-controlled allied ground units to deploy to the battlefield.
  
 Upgrades: `Tier I: Heavy Vehicles`
-`Tier IIHouse "Special" Vehicles`
+`Tier II: House "Special" Vehicles`
 
 
 ### Field Mechbay
 > A lightweight gantry with robotic armatures to allow the repair and re-arming of your Mechs, as well as selling them for C-Bills.
 
 Upgrades:
-* Tier I: Fortified Casemate
-* Tier II: Ability to Scrap Mechs (convert to salvage) and apply Omnimech changes (unlocked by default for Clan mechs)
+`* Tier I: Fortified Casemate`
+`* Tier II: Ability to Scrap Mechs (convert to salvage) and apply Omnimech changes (unlocked by default for Clan mechs)`
 
 ### Aerofighter Control Tower
 > The Aerofighter Control Tower is where Aerofighter assets can be requisitioned and then deployed on sorties to the battlefield. There are four role-types of Aerofighter: Interceptors, Dogfighters, Attackers, Tactical Heavies, Gunships and Assault Dropships. More info can be found on the Aerofighters page.

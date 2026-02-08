@@ -1,6 +1,18 @@
-The primary type of unit players will control are small teams (lances) of Battlemechs, highly advanced, bipedal war engines bristling with weapons and capability. That doesn't mean that conventional vehicles won't play a role, however.
+The primary type of unit players will control are small teams (lances) of Battlemechs, highly advanced, bipedal war engines bristling with weapons and capability. There are some non-Mech Vehicles the player can control - Support Vehicles.
 
-Vehicle Landing Pads can be brought down on captured Navbeacon Outpost slots, which will allow a steady stream of allied conventional forces to be ferried to the battlefield via landing craft. These vehicles won't be under the direct control of the player; they will move across the battlefield attacking enemy and protecting friendly facilities. 
+### Support Vehicles
+
+These Support Vehicles support Battlemech lances in a number of ways depending on their type. They do not take up C3 space, but will take up Tonnage, and only one of each type can be fielded at any one time. Support Vehicles are lightly armoured and completely unarmed. They include: 
+
+- Ammo Truck: Basically unchanged for millennia, the humble ammo truck allows Mechs to replenish their ammo on the field without needing to return to a Mechbay.
+- Repair Vehicle: Equipped with a deployable gantry and automated robotic armatures, the Repair Vehicle can repair damaged Mechs on the go, though slower than an actual Mechbay.
+- Salvage Vehicle: The sole purpose of the Salvage Vehicle or Salvager is to scour the battlefield for wrecks, components and material to salvage.
+- Mobile Recovery Vehicle (MRV): MRV's are large tracked vehicles designed to recover wrecked Mechs and return them to Salvage Yards for repair.
+
+
+### Militia Vehicles & Vehicle Landing Pads
+
+Vehicle Landing Pads can be brought down on captured Navbeacon Outpost slots, which will allow a steady stream of allied conventional forces to be ferried to the battlefield via landing craft. These vehicles won't be under the direct control of the player; they will move across the battlefield on their own accord, attacking enemies they encounter and protecting friendly facilities. 
 
 ### Farming C-Bills
 

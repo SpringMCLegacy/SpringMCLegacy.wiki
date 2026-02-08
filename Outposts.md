@@ -6,8 +6,8 @@ Outposts serve as supportive structures, each having their own specific use and 
 > A durable landing pad designed to handle the disembarkation of friendly militia, planetary defense or solahma forces - building one will allow AI-controlled allied ground units to deploy to the battlefield.
  
 `Upgrades:`
-`* Heavy Vehicles`
-`* House "Special" Vehicles`
+`Tier I: Heavy Vehicles`
+`Tier IIHouse "Special" Vehicles`
 
 
 ### Field Mechbay

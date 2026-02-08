@@ -5,7 +5,7 @@ Outposts serve as supportive structures, each having their own specific use and 
 ### Vehicle Landing Pad
 > A durable landing pad designed to handle the disembarkation of friendly militia, planetary defense or solahma forces - building one will allow AI-controlled allied ground units to deploy to the battlefield.
  
-Upgrades:
+`Upgrades:`
 * Heavy Vehicles
 * House "Special" Vehicles
 

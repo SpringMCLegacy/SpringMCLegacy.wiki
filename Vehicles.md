@@ -115,6 +115,9 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 ![LRMCarrier](https://github.com/user-attachments/assets/fad4d0cd-1374-44c3-b6de-54cbc153a2d2)
 > Armed with three LRM-20s, very dangerous at long range but defenseless up close. Built on same chassis as SRM Carrier.
 
+### Partisan Anti-Aircraft Tank
+> Armed with sensor-linked quad anti-aircraft AC/5s, the Partisan can make quick work out of anything airborne. 
+
 ### Ballista Artillery Tank
 ![Ballista](https://github.com/user-attachments/assets/68511154-75c8-4dbf-b8a8-7f6831f5d215)
 > Armed with a mid-range artillery cannon, the Ballista can pose a threat to enemy infrastructure from well outside detection range, making them high priority targets to hunt down.
@@ -151,3 +154,6 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 
 ### Ontos Superheavy Tank ![](https://i.imgur.com/xOLw4LP.png)
 > Paying homage to an ancient and obscure Terran vehicle, the Ontos is a medium-range beatstick with 8 Medium Lasers and an LRM-10 rack.
+
+### Soarece Superheavy Tank ![](https://i.imgur.com/xOLw4LP.png)
+> The largest and heaviest vehicle on the battlefield, the 140-ton Soarece is armed with an AC/20, AC/10 and anti-aircraft AC/2, and boasts 40 tons of armour.

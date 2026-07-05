@@ -116,6 +116,8 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 > Armed with three LRM-20s, very dangerous at long range but defenseless up close. Built on same chassis as SRM Carrier.
 
 ### Partisan Anti-Aircraft Tank
+![Partisan](https://github.com/user-attachments/assets/ceca9fea-6947-4c6d-91b3-e14b4aa4742e)
+
 > Armed with sensor-linked quad anti-aircraft AC/5s, the Partisan can make quick work out of anything airborne. 
 
 ### Ballista Artillery Tank

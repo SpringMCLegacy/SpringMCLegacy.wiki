@@ -72,44 +72,41 @@ Here is a brief summary of what kinds of vehicles you'll find on the battlefield
 
 ### Myrmidon Medium Fire Support Tank
 ![Myrmidon](https://github.com/user-attachments/assets/ed196d2c-68ea-47c4-b021-b76cebe90aac)
-> Medium tank armed with a PPC and defensive SRM-6.
+> Medium tank armed with a PPC and defensive SRM-6, virtually matching the firepower of the Manticore MBT but with much less protection.
 
-### Bulldog Medium Battle Tank
+### Bulldog Medium Tank
 ![Bulldog](https://github.com/user-attachments/assets/85c5de8e-2d84-4c45-b2a3-8b99734f9864)
 > Medium tank armed with a Large Beam Laser and two SRM-4s.
 
-### Goblin Medium Assault Tank
-> Armed with a Large Pulse Laser and SRM-6, and protected by AMS, this medium tank is designed for close-range engagements.
-
 ### Manticore Heavy Battle Tank
-> Heavy Main Battle Tank armed with a PPC, LRM-10 and SRM-6 for all-round balanced power.
+> The ubiquitous Main Battle Tank of the Inner Sphere, armed with a PPC, LRM-10 and SRM-6.
 
 ### Tiger Heavy Battle Tank ![](https://i.imgur.com/7FSB2G2.png)
 ![Tiger](https://github.com/user-attachments/assets/30abdc3a-b21a-461f-8cbe-7b350d6fddf1)
-> A heavy tank armed with an AC/10 an an SRM-4.
+> A Davion heavy tank armed with an AC/10 an an SRM-4.
+
+### Pilum Heavy LRM Tank ![](https://i.imgur.com/7FSB2G2.png)
+> Davion fire support vehicle Armed with two Artemis-boosted LRM-15s and a pair of Medium Pulse Lasers and Streak SRM-2s.
 
 ### Patton Heavy Battle Tank ![](https://i.imgur.com/9nKsieF.png)
 ![Patton](https://github.com/user-attachments/assets/25af1ffd-9492-4a11-bd69-39d79a6078aa)
-> A heavy MBT armed with an AC/10 and LRM-5.
+> A Lyran heavy MBT armed with an AC/10 and LRM-5.
 
 ### Rommel Heavy Battle Tank ![](https://i.imgur.com/9nKsieF.png)
 ![Rommel](https://github.com/user-attachments/assets/dd70d485-128a-42db-a016-cd3f1b9d2d2e)
-> A sister design of the Patton, but swaps out the AC/10 for a short-ranged but more powereful AC/20.
+> A sister design of the Patton, swapping the AC/10 for a shorter-ranged but more powerful AC/20.
 
 ### Tokugawa Heavy Battle Tank ![](https://i.imgur.com/9V2viw3.png)
 ![Tokugawa](https://github.com/user-attachments/assets/2d8eeb8a-39d2-4d29-aaea-f380e1331ae4)
-> MBT armed with an LBX-10 autocannon, SRM-6 and two Medium Pulse Lasers.
+> Kuritan MBT armed with an LBX-10 autocannon, SRM-6 and two Medium Pulse Lasers.
 
 ### Po Heavy Battle Tank ![](https://i.imgur.com/hZokMeD.png) ![](https://i.imgur.com/xOLw4LP.png)
 ![Po](https://github.com/user-attachments/assets/3e4431d6-b12d-44a8-9b1e-f8add9fbbc85)
-> MBT armed with an AC/10 and a pair of machineguns.
+> Capellan MBT armed with an AC/10 and a pair of machineguns.
 
 ### SRM Carrier
 ![SRMCarrier](https://github.com/user-attachments/assets/7191c117-fbb4-4587-bdd0-92d19eb250af)
 > Armed with 10 SRM-6, this vehicle packs a punch at close range. Built on same chassis as LRM Carrier.
-
-### Pilum Heavy LRM Tank ![](https://i.imgur.com/7FSB2G2.png)
-> Armed with two Artemis-boosted LRM-15s and a pair of Medium Pulse Lasers and Streak SRM-2s.
 
 ### LRM Carrier
 ![LRMCarrier](https://github.com/user-attachments/assets/fad4d0cd-1374-44c3-b6de-54cbc153a2d2)

@@ -8,15 +8,25 @@ These Support Vehicles support Battlemech lances in a number of ways depending o
 
 - **J-27 Ordnance Transport**: Basically unchanged for millennia, the humble ammo truck allows Mechs to replenish their ammo on the field without needing to return to a Mechbay.
 
+***
+
 <img width="96" height="96" alt="Savior" src="https://github.com/user-attachments/assets/21ea101d-b37f-42dd-bff5-a3a1fbc0a6f5" />
 
 - **Savior Mobile Repair Vehicle**: Equipped with a deployable gantry and automated robotic armatures, the Repair Vehicle can repair damaged Mechs on the go, though slower than an actual Mechbay.
 
+***
+
+<img width="96" height="96" alt="Salvager" src="https://github.com/user-attachments/assets/4a5f1f97-96ce-477e-9fef-b57785fe4f65" />
+
 - **Salvage Vehicle**: The sole purpose of the Salvage Vehicle or Salvager is to scour the battlefield for wrecks, components and material to salvage.
+
+***
 
 <img width="96" height="96" alt="Oppie" src="https://github.com/user-attachments/assets/e353e3c4-a4d5-4cc4-bbac-b755b336bb01" />
 
 - **Oppenheimer Battlemech Recovery Vehicle (BRV)**: BRV's are large tracked vehicles designed to recover wrecked Mechs and return them to Salvage Yards for repair.
+
+***
 
 
 ### Militia Vehicles & Vehicle Landing Pads

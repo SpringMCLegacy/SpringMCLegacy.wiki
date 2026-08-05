@@ -5,14 +5,17 @@ The primary type of unit players will control are small teams (lances) of Battle
 These Support Vehicles support Battlemech lances in a number of ways depending on their type. They do not take up C3 space, but will take up Tonnage, and only one of each type can be fielded at any one time. Support Vehicles are lightly armoured and completely unarmed. They include: 
 
 <img width="96" height="96" alt="J-27" src="https://github.com/user-attachments/assets/d2301752-3b35-42df-a05c-db8a5b7c0a48" />
+
 - **J-27 Ordnance Transport**: Basically unchanged for millennia, the humble ammo truck allows Mechs to replenish their ammo on the field without needing to return to a Mechbay.
 
 <img width="96" height="96" alt="Savior" src="https://github.com/user-attachments/assets/21ea101d-b37f-42dd-bff5-a3a1fbc0a6f5" />
+
 - **Savior Mobile Repair Vehicle**: Equipped with a deployable gantry and automated robotic armatures, the Repair Vehicle can repair damaged Mechs on the go, though slower than an actual Mechbay.
 
 - **Salvage Vehicle**: The sole purpose of the Salvage Vehicle or Salvager is to scour the battlefield for wrecks, components and material to salvage.
 
 <img width="96" height="96" alt="Oppie" src="https://github.com/user-attachments/assets/e353e3c4-a4d5-4cc4-bbac-b755b336bb01" />
+
 - **Oppenheimer Battlemech Recovery Vehicle (BRV)**: BRV's are large tracked vehicles designed to recover wrecked Mechs and return them to Salvage Yards for repair.
 
 

@@ -9,12 +9,12 @@ Turrets are deployed via the [Automated Turret Control](https://github.com/Sprin
 * TAG Laser
 * HAMS (Heavy Anti-Missile System)
 * Mortar Launcher
-* _Twin PPC (Possibly cut)_
-* _Quad LPL (Possibly cut)_
+* Twin PPC
+* Quad LPL
 
 ### Heavy Turrets
 
-* Thumper Artillery
+* Sniper Artillery
 * ADA Launcher
 * Arrow IV Launcher
 * LAMS (Laser Anti-Missile System)
